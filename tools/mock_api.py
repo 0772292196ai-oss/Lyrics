@@ -2,8 +2,11 @@
 """Local mock of the Nigun backend (worker/worker.js) for browser QA. Python stdlib only.
 
   python tools/mock_api.py                       # http://localhost:8090  (data in _dev/mock_api.db)
-  python tools/mock_api.py --db :memory: --sql-shim --port 8090   # also exposes /__d1 so the browser test
-                                                 # page can run the REAL worker.js against this SQLite DB
+  python tools/mock_api.py --db :memory: --sql-shim --serve-site --port 8090
+      --sql-shim   exposes /__d1 so tools/test_backend.html can run the REAL worker.js against this SQLite DB
+      --serve-site serves the repo as a CROSS-ORIGIN dev site at http://127.0.0.1:8090/site/ (API = http://localhost:8090):
+                   index.html is patched on the fly (CSP incl. the API + Google, backend enabled via /site/__dev.js).
+                   Nothing in the repo is modified.
 
 Same routes, same JSON shapes, same CORS + Bearer behaviour and the very same SQL strings as worker.js
 (they are extracted from it), so the client (js/api.js) can be tested end-to-end without Cloudflare.
@@ -298,6 +301,12 @@ def validate_entity(entity, d, partial=False):
 # ---------------------------------------------------------------- request context + helpers
 ADMINS = set()
 ORIGINS = []
+import mimetypes
+DEV_CSP = ("default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com https://accounts.google.com/gsi/client; "
+           "frame-src https://www.youtube-nocookie.com https://www.youtube.com https://accounts.google.com/gsi/; "
+           "img-src 'self' https://i.ytimg.com https://*.googleusercontent.com data:; style-src 'self' https://fonts.googleapis.com https://accounts.google.com/gsi/style; "
+           "font-src https://fonts.gstatic.com; connect-src 'self' https://www.youtube.com http://localhost:%(port)d https://accounts.google.com/gsi/; "
+           "object-src 'none'; base-uri 'self'; form-action 'self'")
 
 
 def now_s():
@@ -951,6 +960,7 @@ class Handler(BaseHTTPRequestHandler):
     server_version = 'NigunMock/1'
     db = None
     sql_shim = False
+    site = False
 
     def log_message(self, fmt, *a):
         if not getattr(self.server, 'quiet', False):
@@ -966,6 +976,8 @@ class Handler(BaseHTTPRequestHandler):
             self.wfile.write(body)
 
     def handle_any(self):
+        if self.site and self.command == 'GET' and (self.path.startswith('/site/') or self.path == '/site'):
+            return self.serve_site()
         origin = self.headers.get('Origin')
         cors = cors_for(origin)
         if self.command == 'OPTIONS':
@@ -990,6 +1002,31 @@ class Handler(BaseHTTPRequestHandler):
             import traceback
             traceback.print_exc()
             return self.send(500, {**BASE_HEADERS, **cors}, dumps({'error': {'code': 'server_error', 'message': 'שגיאת שרת'}}).encode())
+
+    def serve_site(self):
+        """--serve-site: static dev copy of the repo under /site/, with index.html patched (nothing is written to disk)."""
+        rel = unquote(urlparse(self.path).path[len('/site/'):] if self.path.startswith('/site/') else '')
+        port = self.server.server_address[1]
+        if rel in ('', 'index.html'):
+            html = (ROOT / 'index.html').read_text(encoding='utf8')
+            html = re.sub(r'(<meta http-equiv="Content-Security-Policy" content=")[^"]*(")', lambda m: m.group(1) + DEV_CSP % {'port': port} + m.group(2), html)
+            html = html.replace('src="js/main.js"', 'src="__dev.js"')
+            return self.send(200, {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store'}, html.encode())
+        if rel == '__dev.js':
+            js = ("import config from './js/config.js';
+config.apiBase = 'http://localhost:%d';
+"
+                  "config.googleClientId = 'dev-client-id.apps.googleusercontent.com';
+await import('./js/main.js');
+" % port)
+            return self.send(200, {'Content-Type': 'text/javascript; charset=utf-8', 'Cache-Control': 'no-store'}, js.encode())
+        f = (ROOT / rel).resolve()
+        if ROOT not in f.parents or not f.is_file() or any(part.startswith(('.', '_dev')) for part in f.relative_to(ROOT).parts):
+            return self.send(404, {'Content-Type': 'text/plain'}, b'not found')
+        ctype = mimetypes.guess_type(str(f))[0] or 'application/octet-stream'
+        if ctype.startswith('text/') or ctype in ('application/javascript', 'application/json'):
+            ctype += '; charset=utf-8'
+        return self.send(200, {'Content-Type': ctype, 'Cache-Control': 'no-store'}, f.read_bytes())
 
     def d1_shim(self, raw):
         """Dev-only SQL endpoint so tools/test_backend.html can run the real worker.js against this SQLite DB."""
@@ -1021,9 +1058,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--port', type=int, default=8090)
     ap.add_argument('--db', default=str(ROOT / '_dev' / 'mock_api.db'))
-    ap.add_argument('--origins', default='http://localhost:8080,http://127.0.0.1:8080,http://localhost:8081,http://localhost:8082')
+    ap.add_argument('--origins', default='http://localhost:8080,http://127.0.0.1:8080,http://localhost:8081,http://localhost:8082,http://127.0.0.1:8090')
     ap.add_argument('--admin', default='admin@example.test', help='comma separated admin e-mails (dev login)')
     ap.add_argument('--sql-shim', action='store_true', help='expose /__d1 (dev only) for tools/test_backend.html')
+    ap.add_argument('--serve-site', action='store_true', help='serve the repo at http://127.0.0.1:PORT/site/ (cross-origin dev copy)')
     ap.add_argument('--quiet', action='store_true')
     a = ap.parse_args()
     ORIGINS[:] = [o.strip().rstrip('/') for o in a.origins.split(',') if o.strip()]
@@ -1032,6 +1070,7 @@ def main():
         Path(a.db).parent.mkdir(parents=True, exist_ok=True)
     Handler.db = DB(a.db)
     Handler.sql_shim = a.sql_shim
+    Handler.site = a.serve_site
     srv = ThreadingHTTPServer(('127.0.0.1', a.port), Handler)
     srv.quiet = a.quiet
     print(f'mock API on http://localhost:{a.port}  origins={ORIGINS}  admins={sorted(ADMINS)}  sql_shim={a.sql_shim}', flush=True)
