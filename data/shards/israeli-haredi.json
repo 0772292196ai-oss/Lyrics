@@ -1,0 +1,1656 @@
+{
+ "artists": [
+  {
+   "id": "moshe-klein",
+   "name": "משה קליין",
+   "nameEn": "Moshe Klein",
+   "aliases": [
+    "Moshe Klein",
+    "משה קליין הזמר"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "shmulik-sukkot",
+   "name": "שמוליק סוכות",
+   "nameEn": "Shmulik Sukkot",
+   "aliases": [
+    "שמוליק סוקות",
+    "Shmulik Sukot",
+    "Shmuel Sukkot"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "kobi-brumer",
+   "name": "קובי ברומר",
+   "nameEn": "Kobi Brumer",
+   "aliases": [
+    "קובי ברומר",
+    "Kobi Brummer",
+    "Kobi Bruemer"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "ahrele-samet",
+   "name": "אהרל'ה סמט",
+   "nameEn": "Ahrele Samet",
+   "aliases": [
+    "אהרלה סאמעט",
+    "אהרל'ה סאמעט",
+    "Aharele Samet",
+    "Aharon Samet"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "dudi-kalish",
+   "name": "דודי קאליש",
+   "nameEn": "Dudi Kalish",
+   "aliases": [
+    "דודי קליש",
+    "Dudy Kalish",
+    "Dudi Kalisch",
+    "Dudy Kalisch"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "pini-einhorn",
+   "name": "פיני איינהורן",
+   "nameEn": "Pini Einhorn",
+   "aliases": [
+    "פיני אינהורן",
+    "Pinny Einhorn",
+    "Pini Einhorn"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "yoeli-dikman",
+   "name": "יואלי דיקמן",
+   "nameEn": "Yoeli Dikman",
+   "aliases": [
+    "יואלי דיקמן",
+    "Yoely Dickman",
+    "Yoeli Dickman"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "naftali-kempeh",
+   "name": "נפתלי קמפה",
+   "nameEn": "Naftali Kempeh",
+   "aliases": [
+    "נפתלי קמפה",
+    "Naftali Kempe"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "motty-steinmetz",
+   "name": "מוטי שטיינמץ",
+   "nameEn": "Motty Steinmetz",
+   "aliases": [
+    "שטיינמץ",
+    "Shteinmetz"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  }
+ ],
+ "albums": [],
+ "songs": [
+  {
+   "id": "moshe-klein-shir-pashut",
+   "title": "שיר פשוט",
+   "titleEn": "Shir Pashut",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2021,
+   "youtubeId": "pDNkx_wpS98",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין - שיר פשוט הקליפ הרשמי | Moshe Klein - Simple Song Official Music Video",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-simcha-shlema",
+   "title": "שמחה שלימה",
+   "titleEn": "Simcha Shlema",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "F1uSWeENdP0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין - שמחה שלימה הקליפ הרשמי | Moshe Klein Simcha Shlema Music Video (Prod. By Shmulik Berger)",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-adon-olam",
+   "title": "אדון עולם",
+   "titleEn": "Adon Olam",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "OwEnHFvOc4A",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין & משה דוויק - אדון עולם הקליפ הרשמי | Official Music Video",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-od-lo-meuchar",
+   "title": "עוד לא מאוחר",
+   "titleEn": "Od Lo Meuchar",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "SPo_GeWh3iY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין - עוד לא מאוחר - הקליפ הרשמי |Moshe Klein - Od Lo Meuhar - Music Video",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-yeshuot",
+   "title": "ישועות",
+   "titleEn": "Yeshuot",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "m_gT1O0IIeM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין - ישועות | Moshe Klein - Yeshu'ot",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-bein-kochavim",
+   "title": "בין כוכבים",
+   "titleEn": "Bein Kochavim",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "kbnkutpD_OM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין - בין כוכבים במופע השקת האלבום | Moshe Klein - Bein Cochavim",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-tair-et-darki",
+   "title": "תאיר את דרכי",
+   "titleEn": "Tair Et Darki",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ZKdr9Ysvkgs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין - תאיר את דרכי | Moshe Klein - Tair Et Darki",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-nitzotz-yehudi",
+   "title": "ניצוץ יהודי",
+   "titleEn": "Nitzotz Yehudi",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "XiL14xa2ZE8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "ניצוץ יהודי",
+    "ytChannel": "משה קליין - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-avarti-bachoshech",
+   "title": "עברתי בחושך",
+   "titleEn": "Avarti Bachoshech",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2023,
+   "youtubeId": "7KQ_Nay8EL8",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שמוליק סוכות - עברתי בחושך | Shmulik Sukkot - Avarti Bachoshech",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-roeh-oti",
+   "title": "רואה אותי",
+   "titleEn": "Roeh Oti",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "A1pCOV5oc3s",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שמוליק סוכות - רואה אותי | Shmulik Sukkot - Roeh Oti",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-hayeled-hazeh",
+   "title": "הילד הזה",
+   "titleEn": "Hayeled Hazeh",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "pivS2gRjG7U",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שמוליק סוכות - הילד הזה | Shmulik Sukkot - Hayeled Hazeh",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-nishar-rak-halev",
+   "title": "נשאר רק הלב",
+   "titleEn": "Nishar Rak Halev",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "6D7qWZDIjjY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שמוליק סוכות - נשאר רק הלב | Shmulik Sukkot - Nish'ar Rak Halev",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-vihiyu-rachamecha",
+   "title": "ויהיו רחמיך",
+   "titleEn": "Vihiyu Rachamecha",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "SdLHswcek_U",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שמוליק סוכות - ויהיו רחמיך | Shmulik Sukkot - Veyihiyu Rachamecha",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-al-tistater",
+   "title": "אל תסתתר",
+   "titleEn": "Al Tistater",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "8XtfbDT9Xd8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שמוליק סוכות - אל תסתתר | Shmulik Sukkot - Al Tistater",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-abba-tov",
+   "title": "אבא טוב",
+   "titleEn": "Abba Tov",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "hKS4XWBHbN8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שמוליק סוכות - אבא טוב | Shmulik Sukkot - Aba Tov",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-hakadosh-baruch-hu-iti",
+   "title": "הקב\"ה איתי",
+   "titleEn": "HaKadosh Baruch Hu Iti",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "Mwmi5lKOdfQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "הקב\"ה איתי",
+    "ytChannel": "שמוליק סוכות - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "kobi-brumer-hashem-yishmor",
+   "title": "השם ישמור",
+   "titleEn": "Hashem Yishmor",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "4z3pqgJ9WcM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "השם ישמור I קובי ברומר 💚 Hashem Yishmor I Kobi Brummer",
+    "ytChannel": "קובי ברומר | Kobi Brummer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "kobi-brumer-am-hanetzach",
+   "title": "עם הנצח",
+   "titleEn": "Am Hanetzach",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "b-ZG5KBWTHE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "קובי ברומר - עם הנצח | Kobi Brummer - Am Hanetzach",
+    "ytChannel": "קובי ברומר | Kobi Brummer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "kobi-brumer-manginat-halev",
+   "title": "מנגינת הלב",
+   "titleEn": "Manginat Halev",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "E_hNM7wbRJ8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מנגינת הלב I קובי ברומר 💜 Manginat Halev I Kobi Brummer",
+    "ytChannel": "קובי ברומר | Kobi Brummer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "kobi-brumer-yalla-lirkod",
+   "title": "יאללה לרקוד",
+   "titleEn": "Yalla Lirkod",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "ZqVU7tA2qq4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "קובי ברומר - יאללה לרקוד |  Kobi Brummer - Yalla Lirkod",
+    "ytChannel": "קובי ברומר | Kobi Brummer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "kobi-brumer-lirot-beshuvecha",
+   "title": "לראות בשובך",
+   "titleEn": "Lirot Beshuvecha",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "imhxYg_eowE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "קובי ברומר - לראות בשובך | Kobi Brummer - Lirot Beshuvha",
+    "ytChannel": "קובי ברומר | Kobi Brummer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "kobi-brumer-osek-batorah",
+   "title": "עוסק בתורה",
+   "titleEn": "Osek Batorah",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ASF-WUxCrxw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "עוסק בתורה I קובי ברומר 🔶 Osek Batora I Kobi Brummer",
+    "ytChannel": "קובי ברומר | Kobi Brummer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "kobi-brumer-baderech-elecha",
+   "title": "בדרך אליך",
+   "titleEn": "Baderech Elecha",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "xRdPKa2gghE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "בדרך אליך",
+    "ytChannel": "קובי ברומר - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "ahrele-samet-hashir-vehashevach",
+   "title": "השיר והשבח",
+   "titleEn": "Hashir Vehashevach",
+   "artistIds": [
+    "ahrele-samet"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "QGnyyOHHHXs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "אהרלה סאמעט - השיר והשבח | Aharale Samet - Hashir Vehashevach",
+    "ytChannel": "ישיבות 'תפארת ישראל' - הערוץ הרשמי",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "ahrele-samet-modim",
+   "title": "מודים",
+   "titleEn": "Modim",
+   "artistIds": [
+    "ahrele-samet"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "Hdl0YEiAIQY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "אהרלה סאמעט - מודים | Aharale Samet - Modim",
+    "ytChannel": "ישיבות 'תפארת ישראל' - הערוץ הרשמי",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "motty-steinmetz-u-mitkadesh",
+   "title": "ומתקדש",
+   "titleEn": "U'mitkadesh",
+   "artistIds": [
+    "motty-steinmetz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "q-JK6ghfHdE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מוטי שטיינמץ I ומתקדש-הקליפ הרשמי Motty Steinmetz I U'mitkadesh -The Official Clip I",
+    "ytChannel": "מוטי שטיינמץ | Motty Steinmetz",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "motty-steinmetz-keily-ata",
+   "title": "קלי אתה",
+   "titleEn": "Keily Ata",
+   "artistIds": [
+    "motty-steinmetz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "mylfA_fHDX4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מוטי שטיינמץ I קלי אתה Motty Steinmetz I Keily Ata I",
+    "ytChannel": "מוטי שטיינמץ | Motty Steinmetz",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "motty-steinmetz-lemaan-yedou",
+   "title": "למען ידעו",
+   "titleEn": "Lemaan Yedou",
+   "artistIds": [
+    "motty-steinmetz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "bG3QSC4DuMc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מוטי שטיינמץ ומקהלת נשמה I \"למען ידעו\" Motty Steinmetz & Neshama Choir I \"Lemaan Yedou\" I",
+    "ytChannel": "מוטי שטיינמץ | Motty Steinmetz",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "motty-steinmetz-tzfat",
+   "title": "צפת",
+   "titleEn": "Tzfat",
+   "artistIds": [
+    "motty-steinmetz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "BxLoFMMAcRc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מוטי שטיינמץ I צפת Tzfat I Motty Steinmetz I",
+    "ytChannel": "מוטי שטיינמץ | Motty Steinmetz",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "dudi-kalish-kesher-tfilin",
+   "title": "קשר תפילין",
+   "titleEn": "Kesher Tfilin",
+   "artistIds": [
+    "dudi-kalish"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "WrRokT1BpxE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Kesher Tfilin - Dudi Kalisch ft. Child Solo Ishai Gross | קשר תפילין - דודי קאליש, ילד הפלא ישי גראס",
+    "ytChannel": "Yossi Shick Label",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "dudi-kalish-zachor",
+   "title": "זכור",
+   "titleEn": "Zachor",
+   "artistIds": [
+    "dudi-kalish"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "y0o9AwEhEok",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "דודי קאליש בחתונה בלונדון - זכור | Dudi Kalish - zechor",
+    "ytChannel": "דודי קאליש - המעריצים",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "pini-einhorn-ve-ilu-pinu",
+   "title": "ואילו פינו",
+   "titleEn": "Ve'ilu Pinu",
+   "artistIds": [
+    "pini-einhorn"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "CUS-30fKFl4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "פיני איינהורן × יצחק בן ארזה - ואילו פינו | Pini Einhorn × Yitzhak Benarza - V'ilu Finu",
+    "ytChannel": "פיני איינהורן Pini Einhorn",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "pini-einhorn-yad-beyad",
+   "title": "יד ביד",
+   "titleEn": "Yad Beyad",
+   "artistIds": [
+    "pini-einhorn"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "5w_JroBsmws",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "פיני איינהורן - יד ביד | Pini Einhorn - Yad Beyad",
+    "ytChannel": "פיני איינהורן Pini Einhorn",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "pini-einhorn-nechama",
+   "title": "נחמה",
+   "titleEn": "Nechama",
+   "artistIds": [
+    "pini-einhorn"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "8nSrI81NctU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "פיני איינהורן - נחמה | Pini Einhorn - COMFORT",
+    "ytChannel": "פיני איינהורן Pini Einhorn",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "pini-einhorn-taamin",
+   "title": "תאמין",
+   "titleEn": "Taamin",
+   "artistIds": [
+    "pini-einhorn"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "CEqjhiIHUrw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "תאמין - פיני איינהורן | Pini Einhorn - Taamin Official Music Video",
+    "ytChannel": "פיני איינהורן Pini Einhorn",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yoeli-dikman-ve-afil-techinati",
+   "title": "ואפיל תחינתי",
+   "titleEn": "Ve'afil Techinati",
+   "artistIds": [
+    "yoeli-dikman"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "Cbsk6zcYLKc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "יואלי דיקמן - \"ואפיל תחינתי\"  הקליפ הרשמי | Yoeli Dikman - Veapil Techinati   Official Music Video",
+    "ytChannel": "יואלי דיקמן | Yoeli Dikman",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yoeli-dikman-nofel-vekam",
+   "title": "נופל וקם",
+   "titleEn": "Nofel Vekam",
+   "artistIds": [
+    "yoeli-dikman"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "FQpieEK1HNw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "יואלי דיקמן - נופל וקם | Yoeli Dikman - Nofel Ve’kam",
+    "ytChannel": "יואלי דיקמן | Yoeli Dikman",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "naftali-kempeh-ushpizin",
+   "title": "אושפיזין",
+   "titleEn": "Ushpizin",
+   "artistIds": [
+    "naftali-kempeh"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "H7jf2UPFA2c",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "נפתלי קמפה - אושפיזין | Naftali Kempeh - Ushpizin",
+    "ytChannel": "נפתלי קמפה | Naftali Kempeh",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "naftali-kempeh-yesh-inyan",
+   "title": "יש עניין",
+   "titleEn": "Yesh Inyan",
+   "artistIds": [
+    "naftali-kempeh"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "15HBrgWPGoY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "נפתלי קמפה - יש עניין | Naftali Kempeh - Yesh Inyan - The Music Video",
+    "ytChannel": "נפתלי קמפה | Naftali Kempeh",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-tmp1",
+   "title": "TMP1",
+   "titleEn": "tmp1",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "KSmkAuIX_6o",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "בניני האומה LIVE | שמוליק סוכות & יואלי דיקמן - תדבר איתו | Shmulik Sukkot",
+    "ytChannel": "שמוליק סוכות | Shmulik Sukkot",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-tmp2",
+   "title": "TMP2",
+   "titleEn": "tmp2",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "hjkTAr6gAa4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "בנייני האומה Live | פיני איינהורן & אהרלה נחשוני - יד ביד - Pini Einhorn & Arale Nachshoni",
+    "ytChannel": "פיני איינהורן Pini Einhorn",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-tmp3",
+   "title": "TMP3",
+   "titleEn": "tmp3",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "7YTC8003jyg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "תדבר איתו",
+    "ytChannel": "שמוליק סוכות - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shmulik-sukkot-tmp4",
+   "title": "TMP4",
+   "titleEn": "tmp4",
+   "artistIds": [
+    "shmulik-sukkot"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "bU0hDGSZskw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "תדבר איתו",
+    "ytChannel": "שמוליק סוכות - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "naftali-kempeh-tmp5",
+   "title": "TMP5",
+   "titleEn": "tmp5",
+   "artistIds": [
+    "naftali-kempeh"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "3mXQ_oF_rM4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Sheyafutzu - לכשיפוצו | Naftali Kempeh - נפתלי קמפה | TYH Nation",
+    "ytChannel": "Thank You Hashem / Music",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "naftali-kempeh-tmp6",
+   "title": "TMP6",
+   "titleEn": "tmp6",
+   "artistIds": [
+    "naftali-kempeh"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "5Xi0t2CjRjg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "דואט המאה: נפתלי קמפה ושמילי אונגר מרעידים את המדינה! ״ג׳ – הזכות להיות חרדים״ (הקליפ הרשמי) 🎶",
+    "ytChannel": "גדולי הדור – ערוץ תנועת דגל התורה | Gedolei Hador",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "naftali-kempeh-tmp7",
+   "title": "TMP7",
+   "titleEn": "tmp7",
+   "artistIds": [
+    "naftali-kempeh"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "B-Qo1gzNgTI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "קרבני אליך - נפתלי קמפה LIVE - יהודה גלילי והמנגנים - Korveini Eilecha - Naftali Kempeh",
+    "ytChannel": "נפתלי קמפה | Naftali Kempeh",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "pini-einhorn-tmp8",
+   "title": "TMP8",
+   "titleEn": "tmp8",
+   "artistIds": [
+    "pini-einhorn"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "jA3ZM1InEKQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "פיני איינהורן, אהרלה נחשוני, נשמה: קרליבחופה | Pini Einhorn, Nachshoni, Neshama: CarlebaChuppah",
+    "ytChannel": "פיני איינהורן Pini Einhorn",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "naftali-kempeh-tmp9",
+   "title": "TMP9",
+   "titleEn": "tmp9",
+   "artistIds": [
+    "naftali-kempeh"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ukRlH4ZmxqE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "\"הדור נאה\" - נפתלי קמפה מארח את עמיחי פלסר (בחסות תנובה) \"Naftali Kempeh - \"Hadur Naeh",
+    "ytChannel": "נפתלי קמפה | Naftali Kempeh",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yoeli-dikman-tmp10",
+   "title": "TMP10",
+   "titleEn": "tmp10",
+   "artistIds": [
+    "yoeli-dikman"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "9zrVt8BZDeY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "יואלי דיקמן - חלום לגדול  \n Yoeli Dikman - A Dream To Grow",
+    "ytChannel": "יואלי דיקמן | Yoeli Dikman",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-tmp11",
+   "title": "TMP11",
+   "titleEn": "tmp11",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ysASvhd8_to",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין & ישראל סוסנה - שיר פשוט | היכל הפיס בני ברק",
+    "ytChannel": "משה קליין | Moshe Klein",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-tmp12",
+   "title": "TMP12",
+   "titleEn": "tmp12",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "B75ZLPSYDgc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "משה קליין - שיר פשוט | LIVE בקול חי מיוזיק",
+    "ytChannel": "קול חי מיוזיק",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "dudi-kalish-tmp13",
+   "title": "TMP13",
+   "titleEn": "tmp13",
+   "artistIds": [
+    "dudi-kalish"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "H9iSw7Jj8cA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Dudy Kalish, Leiby Weider and Yedidim Choir | דודי קליש, לייבי ווידער ומקהלת ידידים שרים לחנים חדשים",
+    "ytChannel": "Yedidim Choir & Productions ",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "dudi-kalish-tmp14",
+   "title": "TMP14",
+   "titleEn": "tmp14",
+   "artistIds": [
+    "dudi-kalish"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "WZNd4z2ZLJk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שיר הקדשה ליום הנישואין - תודה | דוד",
+    "ytChannel": "אולפני קולות | Kolot By Oren cohen",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "dudi-kalish-tmp15",
+   "title": "TMP15",
+   "titleEn": "tmp15",
+   "artistIds": [
+    "dudi-kalish"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ISfZx5Wg2Ko",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "דודי קאליש & אהרן רזאל - אחותנו | Dudi Kalish & Aaron Razel - Achotenu",
+    "ytChannel": "בחזית",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "dudi-kalish-tmp16",
+   "title": "TMP16",
+   "titleEn": "tmp16",
+   "artistIds": [
+    "dudi-kalish"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "8OyJGD2Dtwg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "דודי קאליש & שמחה פרידמן & חונה דייטש - מחרוזת שירי שבת לייב | חתונה בכפר חב\"ד",
+    "ytChannel": "מענדי קורנט",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "pini-einhorn-tmp17",
+   "title": "TMP17",
+   "titleEn": "tmp17",
+   "artistIds": [
+    "pini-einhorn"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "zpNfzsjK12c",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שיר הניצחון - שוקי סלומון & פיני אינהורן I הפקה מוסיקלית: שמוליק ברגר",
+    "ytChannel": "Shuki Salomon",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "ahrele-samet-tmp18",
+   "title": "TMP18",
+   "titleEn": "tmp18",
+   "artistIds": [
+    "ahrele-samet"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "3NAwj5ijfV8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "אהרל'ה סמט    יענקי לנדאו   נחמן צוקר  נחמן הלביץ עם השיר למה יאמרו הגויים",
+    "ytChannel": "פאר המוזיקה",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "ahrele-samet-tmp19",
+   "title": "TMP19",
+   "titleEn": "tmp19",
+   "artistIds": [
+    "ahrele-samet"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "AmLg4lQNCuQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "אהרלה סמט ואידיש נחת - דרשו - אבינו אב הרחמן | Ahrele Samet - Yiddish Nachas - Dirshu Siyum Hashas",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "ahrele-samet-tmp20",
+   "title": "TMP20",
+   "titleEn": "tmp20",
+   "artistIds": [
+    "ahrele-samet"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "sCPOkEollbU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מחרוזת רגש ושמחה - אהרלה סאמעט, פלקוביץ, אילוביץ | Areleh Samet, Motty ilowitz, Levy Falkowitz",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "moshe-klein-tmp21",
+   "title": "TMP21",
+   "titleEn": "tmp21",
+   "artistIds": [
+    "moshe-klein"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "FuGQuot_LbA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מחרוזת הלהיטים הגדולים של משה קליין | 60 דקות",
+    "ytChannel": "הפלייליסט שלכם",
+    "checkedAt": "2026-12-01"
+   }
+  }
+ ],
+ "playlists": []
+}

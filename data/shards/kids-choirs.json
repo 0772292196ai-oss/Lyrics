@@ -1,0 +1,1681 @@
+{
+ "artists": [
+  {
+   "id": "uncle-moishy",
+   "name": "הדוד משה והמצווה מן",
+   "nameEn": "Uncle Moishy & the Mitzvah Men",
+   "aliases": [
+    "הדוד משה",
+    "אנקל מוישי",
+    "Uncle Moishy",
+    "Moshe Tannenbaum",
+    "Mitzvah Men"
+   ],
+   "type": "group",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "malchus-choir",
+   "name": "מקהלת מלכות",
+   "nameEn": "Malchus Choir",
+   "aliases": [
+    "מלכות",
+    "מקהלת מלכות",
+    "Malchus"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "new-york-boys-choir",
+   "name": "מקהלת נ.י. בויז",
+   "nameEn": "New York Boys Choir",
+   "aliases": [
+    "NYBC",
+    "New York Boys Choir",
+    "מקהלת ניו יורק"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "hershy-segal",
+   "name": "הרשי סגל",
+   "nameEn": "Hershy Segal",
+   "aliases": [
+    "הערשי סגל",
+    "Hershy Segal"
+   ],
+   "type": "solo",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "pinchas-bichler",
+   "name": "פנחס ביכלר",
+   "nameEn": "Pinchas Bichler",
+   "aliases": [
+    "פנחס ביכלר",
+    "Pinchas Bichler"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "shir-hallel-choir",
+   "name": "מקהלת הילדים שיר הלל",
+   "nameEn": "Shir Hallel Children's Choir",
+   "aliases": [
+    "שיר הלל",
+    "מקהלת שיר הלל"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "tzivos-hashem-choir",
+   "name": "מקהלת צבאות השם",
+   "nameEn": "Tzivos Hashem Choir",
+   "aliases": [
+    "צבאות השם",
+    "Tzivos Hashem"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids",
+    "chabad"
+   ]
+  },
+  {
+   "id": "miami-boys-choir",
+   "name": "פרחי מיאמי",
+   "nameEn": "Miami Boys Choir",
+   "aliases": [
+    "מקהלת מיאמי",
+    "MBC"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "yeshiva-boys-choir",
+   "name": "מקהלת ישיבה בויז",
+   "nameEn": "Yeshiva Boys Choir",
+   "aliases": [
+    "YBC",
+    "מקהלת ישיבה"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "ari-kraus",
+   "name": "ארי קראוס",
+   "nameEn": "Ari Kraus",
+   "aliases": [
+    "ארי קראוס"
+   ],
+   "type": "solo",
+   "tags": [
+    "kids"
+   ]
+  }
+ ],
+ "albums": [
+  {
+   "id": "miami-boys-choir-shabbos-yerushalayim",
+   "title": "Shabbos Yerushalayim",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "year": 1988
+  },
+  {
+   "id": "miami-boys-choir-the-simcha-song",
+   "title": "The Simcha Song",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "year": 1998
+  },
+  {
+   "id": "miami-boys-choir-ut-ut",
+   "title": "Ut Ut",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "year": 2015
+  },
+  {
+   "id": "miami-boys-choir-moshiach",
+   "title": "Moshiach",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "year": 2007
+  },
+  {
+   "id": "miami-boys-choir-light-up-the-nights",
+   "title": "Chanukah - Light Up the Nights",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "year": 1997
+  }
+ ],
+ "songs": [
+  {
+   "id": "miami-boys-choir-shabbos-yerushalayim",
+   "title": "שבת ירושלים",
+   "titleEn": "Shabbos Yerushalayim",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-shabbos-yerushalayim",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "shabbat",
+    "yerushalayim"
+   ],
+   "kind": "kids",
+   "year": 1988,
+   "youtubeId": "so7AsXdOemA",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Shabbos Yerushalayim",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-veliyerushalayim",
+   "title": "ולירושלים עירך",
+   "titleEn": "Veliyerushalayim",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-shabbos-yerushalayim",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "kids",
+   "year": 1988,
+   "youtubeId": "Z6eXgSWLE84",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Veliyerushalayim",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-neum-hashem",
+   "title": "נאום ה'",
+   "titleEn": "Neum Hashem",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-shabbos-yerushalayim",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1988,
+   "youtubeId": "tKmbUCXM1Yc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Neum Hashem",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-shir-hamaalos",
+   "title": "שיר המעלות",
+   "titleEn": "Shir Hamaalos",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-shabbos-yerushalayim",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1988,
+   "youtubeId": "VeTVHbPrKX0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Shir Hamaalos",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-refaeinu",
+   "title": "רפאנו",
+   "titleEn": "Refaeinu",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-shabbos-yerushalayim",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1988,
+   "youtubeId": "hWXSUBDPd4U",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Refa'einu",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-the-simcha-song",
+   "title": "The Simcha Song",
+   "titleEn": "The Simcha Song",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-the-simcha-song",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1998,
+   "youtubeId": "lyeZzDsxsAE",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Simcha Song",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-sholom",
+   "title": "שלום",
+   "titleEn": "Sholom",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-the-simcha-song",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1998,
+   "youtubeId": "fpbg5omEZQQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Sholom",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-od-yeshama",
+   "title": "עוד ישמע",
+   "titleEn": "Od Yeshama",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-the-simcha-song",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "kids",
+   "year": 1998,
+   "youtubeId": "5udRM88bqis",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Od Yeshama",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-yosis",
+   "title": "ישיש",
+   "titleEn": "Yosis",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-the-simcha-song",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1998,
+   "youtubeId": "6kAtrrP32eM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yosis",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-shma-bni",
+   "title": "שמע בני",
+   "titleEn": "Shma Bni",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-the-simcha-song",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1998,
+   "youtubeId": "MpOU0MIJxgc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Shma B'ni",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-adon-olam",
+   "title": "אדון עולם",
+   "titleEn": "Adon Olam",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-the-simcha-song",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "kids",
+   "year": 1998,
+   "youtubeId": "pDXyPaH5V5k",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Adon Olam",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-tehilas-hashem",
+   "title": "תהילת ה'",
+   "titleEn": "Tehilas Hashem",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-the-simcha-song",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 1998,
+   "youtubeId": "Ry1A4c4M2dM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Tehilas Hashem",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-the-simcha-song-live-1997",
+   "title": "The Simcha Song (Live 1997)",
+   "titleEn": "The Simcha Song (Live 1997)",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "live",
+   "year": 1997,
+   "youtubeId": "8y0DQ3U1UlM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "From The Vault: The Simcha Song (Live Version) - Miami Boys Choir 1997",
+    "ytChannel": "Yerachmiel Begun & The Miami Boys Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-b-simchah-rabah",
+   "title": "בשמחה רבה",
+   "titleEn": "B'simchah Rabah",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-ut-ut",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2015,
+   "youtubeId": "knCH9V2dJYE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "B'simchah Rabah",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-leibedik",
+   "title": "לייבעדיק",
+   "titleEn": "Leibedik",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-ut-ut",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2015,
+   "youtubeId": "ORUIEZBvoP8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Leibedik",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-lo-bashamayim",
+   "title": "לא בשמים",
+   "titleEn": "Lo Bashamayim",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-ut-ut",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2015,
+   "youtubeId": "0LMqviQypgQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Lo Bashamayim",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-kol-kol-kol",
+   "title": "קול קול קול",
+   "titleEn": "Kol Kol Kol",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-ut-ut",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2015,
+   "youtubeId": "M_uKDI8qSTc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Kol Kol Kol",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-he-will-answer-us",
+   "title": "He Will Answer Us",
+   "titleEn": "He Will Answer Us",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-ut-ut",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2015,
+   "youtubeId": "Ib_xXjFnbgY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "He Will Answer Us",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-moshiach",
+   "title": "משיח",
+   "titleEn": "Moshiach",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-moshiach",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2007,
+   "youtubeId": "kjtktvLyu_g",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Moshiach",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-yerushalayim-moshiach-album",
+   "title": "ירושלים (משיח)",
+   "titleEn": "Yerushalayim (Moshiach album)",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-moshiach",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "kids",
+   "year": 2007,
+   "youtubeId": "LCZeIfkfxY8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yerushalayim",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-revach-miami",
+   "title": "רווח - מיאמי",
+   "titleEn": "Revach - Miami",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-moshiach",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2007,
+   "youtubeId": "nWI_Gy7qhlw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Revach - Miami",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-achas-vaani-zo-akti",
+   "title": "אחת - ואני - זעקתי",
+   "titleEn": "Achas - Vaani - Zo'akti",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-moshiach",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2007,
+   "youtubeId": "bB10vD_BThI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Achas - Vaani - Zo'akti",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-light-up-the-nights",
+   "title": "Light Up the Nights",
+   "titleEn": "Light Up the Nights",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-light-up-the-nights",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": 1997,
+   "youtubeId": "MxacREIhVwY",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Light Up the Nights",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-ma-oz-tzur",
+   "title": "מעוז צור",
+   "titleEn": "Ma Oz Tzur",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-light-up-the-nights",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": 1997,
+   "youtubeId": "ZuyUHL7Vz0c",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Ma Oz Tzur",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-chanukah",
+   "title": "Chanukah",
+   "titleEn": "Chanukah",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-light-up-the-nights",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": 1997,
+   "youtubeId": "CJzda1HUYJU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Chanukah",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-al-hanisim",
+   "title": "על הנסים",
+   "titleEn": "Al Hanisim",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-light-up-the-nights",
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": 1997,
+   "youtubeId": "Qifd2D-AlgA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Al Hanisim",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-light-up-the-nights-live",
+   "title": "Light Up the Nights (Live)",
+   "titleEn": "Light Up the Nights (Live)",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "live",
+   "year": 1997,
+   "youtubeId": "orGQspg1Mpw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Chanukah Light Up The Nights - Miami Boys Choir",
+    "ytChannel": "Yerachmiel Begun & The Miami Boys Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-this-chanukah",
+   "title": "This Chanukah",
+   "titleEn": "This Chanukah",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "ghauzXY2F_4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "MIAMI BOYS CHOIR - THIS CHANUKAH (OFFICIAL MUSIC VIDEO) פרחי מיאמי",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-hashivainu",
+   "title": "השיבנו",
+   "titleEn": "Hashivainu",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "CbDItldvb-0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "MCE: The Miami Boys Choir Experience - Hashivainu (Official Music Video)",
+    "ytChannel": "Yerachmiel Begun & The Miami Boys Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-yovoh",
+   "title": "יבוא",
+   "titleEn": "Yovoh",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "b-O7r2nTGxA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yovoh",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-kol-hamispallel-remix",
+   "title": "קול המתפלל (רי-מיקס)",
+   "titleEn": "Kol Hamispallel (Remix)",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "KV8pHJ0RUK4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"Kol Hamispallel re-mix\" (OFFICIAL)",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-mi-chamocha-mi-x6",
+   "title": "מי כמוך",
+   "titleEn": "Mi Chamocha (Mi X6)",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "EGlkUyjxnpM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"Mi X6\" (מי כמוך)",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-shabichi-ybc-iii",
+   "title": "שבחי",
+   "titleEn": "Shabichi (YBC III)",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2010,
+   "youtubeId": "ASGUt49arbE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Shabichi",
+    "ytChannel": "The Yeshiva Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-ess-ponecha-a-cappella",
+   "title": "את פניך (אקפלה)",
+   "titleEn": "Ess Ponecha (A Cappella)",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "e_BrIN-JF6E",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"Ess Ponecha\" (Home Edition) A Cappella",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-we-love-doing-mitzvos",
+   "title": "We Love Doing Mitzvos",
+   "titleEn": "We Love Doing Mitzvos",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "4dxTiMYhMyo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Uncle Moishy Sings \"We Love Doing Mitzvos\"",
+    "ytChannel": "Tzivos Hashem",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-hashem-is-here-hashem-is-there",
+   "title": "Hashem Is Here, Hashem Is There",
+   "titleEn": "Hashem Is Here Hashem Is There",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "14FB4Ixtwmw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Uncle Moishy Sings \"Hashem Is Here, Hashem Is There\"",
+    "ytChannel": "Tzivos Hashem",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-pizza-song",
+   "title": "Pizza Song",
+   "titleEn": "Pizza Song",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "_QvBLOZSuXc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Uncle Moishy - Pizza Song",
+    "ytChannel": "Geshmak Jew",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-we-are-so-special",
+   "title": "We Are So Special",
+   "titleEn": "We Are So Special",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2021,
+   "youtubeId": "S4bo2A2xcoU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "We Are So Special!",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-clap-clap",
+   "title": "Clap! Clap!",
+   "titleEn": "Clap Clap",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "37XQSE2du4c",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Clap! Clap!",
+    "ytChannel": "Suki & Ding & Uncle Moishy - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-hachnasos-orchim",
+   "title": "הכנסת אורחים",
+   "titleEn": "Hachnasos Orchim",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "66xQ61WeZdQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Hachnasos Orchim",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-mitzvos-from-head-to-toe",
+   "title": "Mitzvos From Head To Toe",
+   "titleEn": "Mitzvos From Head To Toe",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "HGGBO2S-rCw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Mitzvos From Head To Toe",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-together-once-again",
+   "title": "Together Once Again",
+   "titleEn": "Together Once Again",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "ieCRs13Q9gQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Together Once Again",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-hey-dum-deedle-dee-dum",
+   "title": "Hey, Dum Deedle Dee Dum",
+   "titleEn": "Hey Dum Deedle Dee Dum",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "_OFDT4yHX28",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Uncle Moishy Sings \"Hey. Dum Deedle, Dee Dum\"",
+    "ytChannel": "Tzivos Hashem",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "uncle-moishy-feel-the-simcha-in-the-air",
+   "title": "Feel The Simcha In The Air",
+   "titleEn": "Feel The Simcha In The Air",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "tAiYm5Xmz08",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Uncle Moishy - Feel The Simcha In The Air - OFFICIAL ALBUM SAMPLER - (Chanukah)",
+    "ytChannel": "Doni Gross",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-kol-olam",
+   "title": "קולעוילם",
+   "titleEn": "Kol Olam",
+   "artistIds": [
+    "malchus-choir",
+    "pinchas-bichler",
+    "hershy-segal"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "Na9BaMutQ8Q",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "קוֹלַעוֹילֶם - מקהלת מלכות, פנחס ביכלר, הערשי סגל - הללו בתוף ומחול  | Malchus Choir",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-melech-berachamav",
+   "title": "מלך ברחמיו",
+   "titleEn": "Melech Berachamav",
+   "artistIds": [
+    "malchus-choir",
+    "ari-kraus"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "dou5806oQi8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מלך ברחמיו - ארי קראוס, מקהלת מלכות, חסידימלעך | Malchus Choir, Ari Kraus",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-latkes-nacht",
+   "title": "לאטקעס נאכט",
+   "titleEn": "Latkes Nacht",
+   "artistIds": [
+    "malchus-choir",
+    "hershy-segal"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "98zbfdwHEl4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "לאטקעס נאכט - מקהלת מלכות, הרשי סגל וחברים - מחרוזת חנוכה #2 | Malchus Choir",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "new-york-boys-choir-light-up",
+   "title": "Light Up",
+   "titleEn": "Light Up",
+   "artistIds": [
+    "new-york-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "QGO0ujes63M",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Hanukkah - New York Boys Choir - Light Up",
+    "ytChannel": "yitzybald",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "new-york-boys-choir-spin-that-dreidel",
+   "title": "Spin That Dreidel",
+   "titleEn": "Spin That Dreidel",
+   "artistIds": [
+    "new-york-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "rHX0xS_IPF0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "New York Boys Choir - \"Spin That Dreidel\" (feat. Avremi G.)",
+    "ytChannel": "yitzybald",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-ya-aleh-v-yovoh",
+   "title": "יעלה ויבוא",
+   "titleEn": "Ya'aleh V'yovoh",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "stA4jWKY-uo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Ya'aleh V'yovoh",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-devai-haser",
+   "title": "דבאי חסר",
+   "titleEn": "Devai Haser",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "VABbQK-NmOQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Devai Haser",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-asher-bara",
+   "title": "אשר ברא",
+   "titleEn": "Asher Bara",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "s33rBUjSfOE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Asher Bara",
+    "ytChannel": "The Miami Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-m-hairah-ayom",
+   "title": "מאירה ואיום",
+   "titleEn": "M'hairah & Ayom",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "ZLzDAqZEn7I",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "M'hairah & Ayom - The Miami Boys Choir",
+    "ytChannel": "Yerachmiel Begun & The Miami Boys Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-oh-hashem",
+   "title": "Oh Hashem",
+   "titleEn": "Oh Hashem",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "ZEtK9yWjs5o",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Oh Hashem - Miami Boys Choir",
+    "ytChannel": "Yerachmiel Begun & The Miami Boys Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-daddy-come-home-ybc-audio",
+   "title": "Daddy Come Home",
+   "titleEn": "Daddy Come Home (YBC audio)",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "AO9rg4Zmb1A",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Daddy Come Home (YBC) | Short Film",
+    "ytChannel": "Mendel Katz",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shir-hallel-choir-im-hashem",
+   "title": "אם השם",
+   "titleEn": "Im Hashem",
+   "artistIds": [
+    "shir-hallel-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "9O_AQQ8xabk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת הילדים 'שיר הלל' - אם השם | The Children's Choir 'Shir Halel' - Im Hashem",
+    "ytChannel": "בחזית",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shir-hallel-choir-al-tipol-hebrew",
+   "title": "אל תיפול (בעברית)",
+   "titleEn": "Al Tipol (Hebrew)",
+   "artistIds": [
+    "shir-hallel-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "83etsS05_Gc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת הילדים 'שיר הלל' וילדי ת''ת 'תפארת הרא''ם' - אל תיפול (בעברית) | Shir Halel - al tipol",
+    "ytChannel": "בחזית",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "tzivos-hashem-choir-12-pesukim-for-children",
+   "title": "12 הפסוקים לילדים",
+   "titleEn": "12 Pesukim for Children",
+   "artistIds": [
+    "tzivos-hashem-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "chabad"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "kFu3PEIDC0I",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "12 הפסוקים לילדים - שיר וקליפ בביצוע מקהלת צבאות השם the 12 pesukim song",
+    "ytChannel": "ערוץ אלף",
+    "checkedAt": "2026-12-01"
+   }
+  }
+ ],
+ "playlists": []
+}

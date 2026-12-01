@@ -1,0 +1,753 @@
+{
+ "artists": [
+  {
+   "id": "yosef-karduner",
+   "name": "יוסף קרדונר",
+   "nameEn": "Yosef Karduner",
+   "aliases": [
+    "קרדונר",
+    "Karduner"
+   ],
+   "type": "solo",
+   "tags": [
+    "breslov",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "aryeh-kunstler",
+   "name": "אריה קונסטלר",
+   "nameEn": "Aryeh Kunstler",
+   "aliases": [
+    "קונסטלר"
+   ],
+   "type": "solo",
+   "tags": [
+    "breslov"
+   ]
+  },
+  {
+   "id": "benny-friedman",
+   "name": "בני פרידמן",
+   "nameEn": "Benny Friedman",
+   "aliases": [
+    "Benny Friedman"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "lipa-schmeltzer",
+   "name": "ליפא שמלצר",
+   "nameEn": "Lipa Schmeltzer",
+   "aliases": [
+    "ליפא",
+    "Lipa"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "yeshiva-boys-choir",
+   "name": "מקהלת ישיבה בויז",
+   "nameEn": "Yeshiva Boys Choir",
+   "aliases": [
+    "YBC",
+    "מקהלת ישיבה"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "abie-rotenberg",
+   "name": "אבי רוטנברג",
+   "nameEn": "Abie Rotenberg",
+   "aliases": [
+    "ג'ורניז",
+    "Journeys"
+   ],
+   "type": "composer",
+   "tags": [
+    "boidem",
+    "litvish"
+   ]
+  },
+  {
+   "id": "mbd",
+   "name": "מרדכי בן דוד",
+   "nameEn": "Mordechai Ben David",
+   "aliases": [
+    "MBD",
+    "מבד"
+   ],
+   "type": "solo",
+   "tags": [
+    "boidem",
+    "chassidic"
+   ]
+  }
+ ],
+ "albums": [],
+ "songs": [
+  {
+   "id": "aryeh-kunstler-keli",
+   "title": "קלי",
+   "titleEn": "Keli",
+   "artistIds": [
+    "aryeh-kunstler",
+    "yosef-karduner"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "vJx1mRFQCkE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Keli - Aryeh Kunstler ft. Yosef Karduner (Official Lyric Video) | קלי – אריה קונסטלר ויוסף קרדונר",
+    "ytChannel": "Aryeh Kunstler",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yosef-karduner-tachziku-atzmechem-beyachad",
+   "title": "תחזיקו עצמכם ביחד",
+   "titleEn": "Tachziku Atzmechem Beyachad",
+   "artistIds": [
+    "yosef-karduner"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "HCtQZG85EdQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Tajziku Atzmejem Beyajad | Manténganse unidos - תחזיקו עצמכם ביחד | 🎙️ Yosef Karduner - יוסף קרדונר",
+    "ytChannel": "Et Zamir - Tiempo Para Cantar Oficial",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yosef-karduner-hodu-l-hashem-ki-tov",
+   "title": "הודו לה' כי טוב",
+   "titleEn": "Hodu L'Hashem Ki Tov",
+   "artistIds": [
+    "yosef-karduner"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "jKk-Hb3DGXM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Hodu L'Hashem Ki Tov | Yosef Karduner",
+    "ytChannel": "Yosef Karduner",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yosef-karduner-da",
+   "title": "דע",
+   "titleEn": "Da",
+   "artistIds": [
+    "yosef-karduner"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "_OiyqtJ0ETY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Da",
+    "ytChannel": "Yosef Karduner - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-ul-shalom",
+   "title": "ולשלום",
+   "titleEn": "Ul'Shalom",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "Q4xfXwFeqGE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"UL'SHALOM\" (Official Audio)",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-ah-ah-ah-ashrei",
+   "title": "אה אה אה (אשרי)",
+   "titleEn": "Ah Ah Ah Ashrei",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2011,
+   "youtubeId": "q58RZtR9EXs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Ah Ah Ah (Ashrei)",
+    "ytChannel": "The Yeshiva Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-yihalilu",
+   "title": "יהללו",
+   "titleEn": "Yihalilu",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": 2014,
+   "youtubeId": "XegdMzFVq3I",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yihalilu",
+    "ytChannel": "The Yeshiva Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-ad-olam",
+   "title": "עד עולם",
+   "titleEn": "Ad Olam",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "oLboQ9r7U98",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Ad Olam",
+    "ytChannel": "The Yeshiva Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-adir",
+   "title": "אדיר",
+   "titleEn": "Adir",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "sneLnXjvsHY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"Adir\"",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-those-were-the-nights-of-chanukah",
+   "title": "Those Were The Nights of Chanukah",
+   "titleEn": "Those Were The Nights of Chanukah",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "TfnZ3eiXxMk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"Those Were The Nights (of Chanukah)\"",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-baruch-hashem-ybc",
+   "title": "ברוך השם",
+   "titleEn": "Baruch Hashem YBC",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "hZ81LamrpZA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Baruch Hashem",
+    "ytChannel": "The Yeshiva Boys Choir - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "mbd-hold-on",
+   "title": "Hold On",
+   "titleEn": "Hold On",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1984,
+   "youtubeId": "La3gnxKjGd8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Hold On",
+    "ytChannel": "Mordechai Ben David - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "mbd-layehudim",
+   "title": "ליהודים",
+   "titleEn": "LaYehudim",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ljh2CUpQSHg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "LaYehudim - ליהודים",
+    "ytChannel": "Mordechai Ben David - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "mbd-l-keil",
+   "title": "לקל",
+   "titleEn": "L'keil",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "piFD6tcOCo8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "L'keil - לקל",
+    "ytChannel": "Mordechai Ben David - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "mbd-yedid-nefesh-mbd",
+   "title": "ידיד נפש",
+   "titleEn": "Yedid Nefesh MBD",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "UclUbDuzztw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yedid Nefesh - ידיד נפש",
+    "ytChannel": "Mordechai Ben David - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "mbd-mbd-kumzits-1",
+   "title": "קומזיץ א",
+   "titleEn": "MBD Kumzits 1",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "live",
+   "year": 2002,
+   "youtubeId": "luCCcoIlH_A",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מרדכי בן דוד קומזיץ א | מוריה (מונה רוזנבלום) | MBD Kumzits 1",
+    "ytChannel": "MBD Official מרדכי בן דוד",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "abie-rotenberg-mama-rochel",
+   "title": "מאמא רחל",
+   "titleEn": "Mama Rochel",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ppzFrsmNpLA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Mama Rochel",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "abie-rotenberg-the-band",
+   "title": "הלהקה",
+   "titleEn": "The Band",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "xwFIZgiOwZY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Band",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "abie-rotenberg-theres-no-place-like-home",
+   "title": "There's No Place Like Home",
+   "titleEn": "Theres No Place Like Home",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "g08z2Fm4qyw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "There's No Place Like Home",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "abie-rotenberg-who-i-am",
+   "title": "Who I Am",
+   "titleEn": "Who I Am",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "XBBX95G1nKU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Who I Am",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "lipa-schmeltzer-i-need-my-afikoman",
+   "title": "I Need My Afikoman",
+   "titleEn": "I Need My Afikoman",
+   "artistIds": [
+    "lipa-schmeltzer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "xLi2TFXqJU8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Lipa Schmeltzer X Sruly Green - i need my Afikoman (Official Audio) ",
+    "ytChannel": "Lipa Schmeltzer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "lipa-schmeltzer-gevaldig-shbegevaldig",
+   "title": "גוואלדיג שבגוואלדיג",
+   "titleEn": "Gevaldig Shbegevaldig",
+   "artistIds": [
+    "lipa-schmeltzer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "1idRnfnjADg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Gevaldig Sh'begevaldig - Lipa",
+    "ytChannel": "Lipa Schmeltzer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "lipa-schmeltzer-hold-on-tight-lipa",
+   "title": "Hold On Tight",
+   "titleEn": "Hold On Tight Lipa",
+   "artistIds": [
+    "lipa-schmeltzer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "VgJIWhiRJlQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "HOLD ON TIGHT - Lipa Schmeltzer & Some Talented Riders  (Official Music Video)",
+    "ytChannel": "Lipa Schmeltzer",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "benny-friedman-kol-haneshama-sheli-preview",
+   "title": "כל הנשמה שלי - תצוגה מקדימה",
+   "titleEn": "Kol Haneshama Sheli Preview",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2016,
+   "youtubeId": "sq7eI38Qlh4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Benny Friedman - Kol Haneshama Sheli Audio Preview",
+    "ytChannel": "Benny Friedman",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "benny-friedman-yesh-tikvah-track",
+   "title": "יש תקווה (אלבום)",
+   "titleEn": "Yesh Tikvah Track",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2012,
+   "youtubeId": "r23JVV0vUDQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yesh Tikvah",
+    "ytChannel": "Benny Friedman - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  }
+ ],
+ "playlists": []
+}

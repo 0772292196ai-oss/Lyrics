@@ -1,0 +1,1184 @@
+{
+ "artists": [
+  {
+   "id": "yumi-lowy",
+   "name": "יומי לואי",
+   "nameEn": "Yumi Lowy",
+   "aliases": [
+    "יומי לואי",
+    "Yumi Loewy",
+    "Yumi Lowi"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "zanvil-weinberger",
+   "name": "זאנוויל ויינברגר",
+   "nameEn": "Zanvil Weinberger",
+   "aliases": [
+    "זאנוויל וינברגר",
+    "זנוויל ויינברגר",
+    "Zanvil Weinberger"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "chasidimlach-choir",
+   "name": "מקהלת חסידימלעך",
+   "nameEn": "Chasidimlach Choir",
+   "aliases": [
+    "חסידימלעך",
+    "Chassidimlach",
+    "Chasidimlech"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "neimos-choir",
+   "name": "מקהלת נעימות",
+   "nameEn": "Neimos Choir",
+   "aliases": [
+    "נעימות",
+    "Neimos",
+    "Neimos Choir"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
+   ]
+  },
+  {
+   "id": "mezamrim-choir",
+   "name": "מקהלת מזמרים",
+   "nameEn": "Mezamrim Choir",
+   "aliases": [
+    "מזמרים",
+    "Mezamrim"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
+   ]
+  },
+  {
+   "id": "zemiros-choir",
+   "name": "מקהלת זמירות",
+   "nameEn": "Zemiros Choir",
+   "aliases": [
+    "זמירות",
+    "Zemiros Group",
+    "The Zemiros Group"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
+   ]
+  },
+  {
+   "id": "yingerlich-choir",
+   "name": "מקהלת ינגערליך",
+   "nameEn": "Yingerlich Boys Choir",
+   "aliases": [
+    "ינגערליך",
+    "יינגערליך",
+    "Yingerlich"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "benzi-klatzkin",
+   "name": "בנצי קלצקין",
+   "nameEn": "Benzi Klatzkin",
+   "aliases": [
+    "בנצי קלצקין",
+    "Benzi Klatskin"
+   ],
+   "type": "solo",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "ari-kraus",
+   "name": "ארי קראוס",
+   "nameEn": "Ari Kraus",
+   "aliases": [
+    "ארי קראוס"
+   ],
+   "type": "solo",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "motty-vizel",
+   "name": "מוטי ויזל",
+   "nameEn": "Motty Vizel",
+   "aliases": [
+    "מוטי ויזל",
+    "Motty Wizel"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "baruch-vizel",
+   "name": "ברוך ויזל",
+   "nameEn": "Baruch Vizel",
+   "aliases": [
+    "ברוך ויזל",
+    "Baruch Wizel"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "meir-goldstein",
+   "name": "מאיר גולדשטיין",
+   "nameEn": "Meir Goldstein",
+   "aliases": [
+    "מאיר גולדשטיין"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "fried",
+   "name": "אברהם פריד",
+   "nameEn": "Avraham Fried",
+   "aliases": [
+    "אברהם פריד",
+    "Fried",
+    "Avrohom Fried"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "miami-boys-choir",
+   "name": "פרחי מיאמי",
+   "nameEn": "Miami Boys Choir",
+   "aliases": [
+    "מקהלת מיאמי",
+    "MBC"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "yeshiva-boys-choir",
+   "name": "מקהלת ישיבה בויז",
+   "nameEn": "Yeshiva Boys Choir",
+   "aliases": [
+    "YBC",
+    "מקהלת ישיבה"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "yedidim-choir",
+   "name": "מקהלת ידידים",
+   "nameEn": "Yedidim Choir",
+   "aliases": [
+    "ידידים"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
+   ]
+  },
+  {
+   "id": "shira-choir",
+   "name": "מקהלת שירה",
+   "nameEn": "Shira Choir",
+   "aliases": [
+    "שירה"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
+   ]
+  },
+  {
+   "id": "beri-weber",
+   "name": "בערי וובר",
+   "nameEn": "Beri Weber",
+   "aliases": [
+    "בערי ווובר"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "yoeli-falkowitz",
+   "name": "יואלי פלקוביץ",
+   "nameEn": "Yoeli Falkowitz",
+   "aliases": [
+    "יואלי פלקוביץ"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "motty-steinmetz",
+   "name": "מוטי שטיינמץ",
+   "nameEn": "Motty Steinmetz",
+   "aliases": [
+    "שטיינמץ",
+    "Shteinmetz"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "dudi-kalish",
+   "name": "דודי קאליש",
+   "nameEn": "Dudi Kalish",
+   "aliases": [
+    "דודי קליש",
+    "Dudy Kalish",
+    "Dudi Kalisch",
+    "Dudy Kalisch"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "pini-einhorn",
+   "name": "פיני איינהורן",
+   "nameEn": "Pini Einhorn",
+   "aliases": [
+    "פיני אינהורן",
+    "Pinny Einhorn",
+    "Pini Einhorn"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "malchus-choir",
+   "name": "מקהלת מלכות",
+   "nameEn": "Malchus Choir",
+   "aliases": [
+    "מלכות",
+    "מקהלת מלכות",
+    "Malchus"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "lev-tahor",
+   "name": "להקת לב טהור",
+   "nameEn": "Lev Tahor",
+   "aliases": [
+    "לב טהור",
+    "Lev Tahor Band"
+   ],
+   "type": "group",
+   "tags": [
+    "boidem",
+    "litvish"
+   ]
+  }
+ ],
+ "albums": [
+  {
+   "id": "lev-tahor-lev-tahor-3",
+   "title": "Lev Tahor 3 - An Acapella Experience",
+   "artistIds": [
+    "lev-tahor"
+   ],
+   "year": 2004
+  },
+  {
+   "id": "miami-boys-choir-around-the-campfire",
+   "title": "Around the Campfire - The Acapella Album",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "year": 2003
+  },
+  {
+   "id": "yeshiva-boys-choir-amein",
+   "title": "Amein (A Cappella)",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "year": 2012
+  }
+ ],
+ "songs": [
+  {
+   "id": "yumi-lowy-vayaged-moshe-acapella",
+   "title": "ויגד משה (אקפלה)",
+   "titleEn": "Vayaged Moshe - Acapella",
+   "artistIds": [
+    "yumi-lowy",
+    "yedidim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2015,
+   "youtubeId": "1DycPskTli0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Acapella: Yumi Lowy and Yedidim Choir - Vayaged Moshe | יומי לאווי ומקהלת ידידים - ויגד משה",
+    "ytChannel": "Yedidim Choir & Productions ",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shira-choir-sefor-acapella",
+   "title": "ספור (אקפלה)",
+   "titleEn": "Sefor - Acapella",
+   "artistIds": [
+    "shira-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2013,
+   "youtubeId": "ULm5kGIQnRc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Shira Choir Singing \"Sefor\" (Acapella)",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "shira-choir-shira-goes-classical-vocal",
+   "title": "מקהלת שירה בקלאסיקה ווקאלית",
+   "titleEn": "Shira Goes Classical - Vocal",
+   "artistIds": [
+    "shira-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "_uLKWBXlwjg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Shira Goes Classical (Live in Studio) - מקהלת שירה בקלאסיקה ווקאלית",
+    "ytChannel": "The Shira Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yingerlich-choir-laasos-acapella",
+   "title": "לעשות (אקפלה)",
+   "titleEn": "Laasos - Acapella",
+   "artistIds": [
+    "yingerlich-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "qA3v8PHLwsg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Laasos Acapella (Yingerlich) | Simcha Jacoby | לעשות\" ווקאלי | שמחה יעקבי\"",
+    "ytChannel": "Simcha Jacoby שמחה יעקבי",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yumi-lowy-ki-hamitzva-vaydeber-moshe-acapella",
+   "title": "כי המצוה / וידבר משה (אקפלה)",
+   "titleEn": "Ki Hamitzva / Vaydeber Moshe - Acapella",
+   "artistIds": [
+    "yumi-lowy",
+    "mezamrim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2014,
+   "youtubeId": "adS0c_j-2rM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yumi Lowy & Mezamrim Choir - Ki Hamitzva/Vaydeber Moshe - Acapella - וידבּר משׁה",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yoeli-falkowitz-vaydeber-moshe-acappella",
+   "title": "וידבר משה - אקפלה",
+   "titleEn": "Vaydeber Moshe - Acappella",
+   "artistIds": [
+    "yoeli-falkowitz",
+    "neimos-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "IFeALIOk5as",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Neimos Choir With Yoel Falkowitz - Acappella",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yoeli-falkowitz-b-shue-a-capella",
+   "title": "בשעה - אקפלה",
+   "titleEn": "B'shue - A Capella",
+   "artistIds": [
+    "yoeli-falkowitz",
+    "neimos-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2011,
+   "youtubeId": "2i_O9E0AyKQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Yoely Falkowitz Performing with The Neimos Choir - A Capella",
+    "ytChannel": "ItsGevaldig",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "fried-just-be-yourself-vocal",
+   "title": "תהיה רק עצמך - ווקאלי",
+   "titleEn": "Just Be Yourself - Vocal",
+   "artistIds": [
+    "fried",
+    "zemiros-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "MA_POr7M8xk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "תהיה רק עצמך אברהם פריד ולהקת זמירות ווקאלי -Just Be Yourself   Avraham Fried & Zemiros Choir",
+    "ytChannel": "Skatech Annabeth Jackson",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-ein-keloheinu-vocal",
+   "title": "אין כאלוקינו - ווקאלי",
+   "titleEn": "Ein Keloheinu - Vocal",
+   "artistIds": [
+    "malchus-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "xNwQ9PcuGcs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת מלכות – אין כאלוקינו. כך יוצרים ווקאלי! | Malchus Choir, vocal",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-a-shabbos-in-mezhibuzh-vocal",
+   "title": "א שבת אין מעזיבוז - ווקאלי",
+   "titleEn": "A Shabbos in Mezhibuzh - Vocal",
+   "artistIds": [
+    "malchus-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "mabbPxz5mGY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת מלכות א שבת אין מעז'יבוז ווקאלי |  Malchus Choir A Shabbos In Mezibuz Acapella",
+    "ytChannel": "מקהלת מלכות הערוץ הרשמי | Malchus Choir The Official Channel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-kabbalas-hatorah-vocal",
+   "title": "קבלת התורה - ווקאלי",
+   "titleEn": "Kabbalas HaTorah - Vocal",
+   "artistIds": [
+    "malchus-choir",
+    "zanvil-weinberger"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "vOMmU2vUJQU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת מלכות & זאנוויל ויינברגר - קבלת התורה - ווקאלי | Malchus Choir & Zanvil Weinberger - Vocal",
+    "ytChannel": "בחזית",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-mi-shebeirach-vocal",
+   "title": "מי שברך - ווקאלי",
+   "titleEn": "Mi Shebeirach - Vocal",
+   "artistIds": [
+    "malchus-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "lj34ML0931o",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת 'מלכות' מגישה ביצוע ווקאלי מרהיב: מי שברך | Malchus Choir Vocal - Mi Shebeirach",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-shochen-ad-vocal",
+   "title": "שוכן עד - ווקאלי",
+   "titleEn": "Shochen Ad - Vocal",
+   "artistIds": [
+    "malchus-choir",
+    "benzi-klatzkin"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "yjD6vJEPhkE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת מלכות, ילד הפלא בנצי קלצקין - שוכן עד - ווקאלי - קוֹלַעוֹילֶם | Malchus Choir",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-shivneh-vocal",
+   "title": "שיבנה - ווקאלי",
+   "titleEn": "Shivneh - Vocal",
+   "artistIds": [
+    "malchus-choir",
+    "zanvil-weinberger",
+    "chasidimlach-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "hUnUvMYl2kk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שיבנה - מקהלת מלכות, זאנוויל ויינברגר, מקהלת חסידימלעך - ווקאלי | Malchus, Zanvil, vocal",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-adir-vocal",
+   "title": "אדיר - ווקאלי",
+   "titleEn": "Adir - Vocal",
+   "artistIds": [
+    "malchus-choir",
+    "dudi-kalish",
+    "meir-goldstein"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "Zo6UTFEEWSc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "דודי קאליש, מאיר גולדשטיין, מקהלת מלכות - אדיר - ווקאלי | Malchus Choir",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-noch-ein-shabbos-vocal",
+   "title": "נאך איין שבת - ווקאלי",
+   "titleEn": "Noch Ein Shabbos - Vocal",
+   "artistIds": [
+    "malchus-choir",
+    "baruch-vizel",
+    "motty-vizel"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "k89JnoRGJMY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת מלכות, ברוך ויזל, מוטי ויזל - נאך איין שבת - ווקאלי | Malchus Choir, Baruch Vizel, Motty Vizel",
+    "ytChannel": "בחזית",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-amar-rabbi-akiva-vocal",
+   "title": "אמר רבי עקיבא - ווקאלי",
+   "titleEn": "Amar Rabbi Akiva - Vocal",
+   "artistIds": [
+    "malchus-choir",
+    "zanvil-weinberger"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "zL_Cb1If1K4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "מקהלת מלכות וזאנוויל ויינברגר 'אמר רבי עקיבא', ווקאלי. קבר רבי עקיבא, טבריה | Z. Weinberger, Malchus",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "malchus-choir-homa-libi-vocal",
+   "title": "הומה ליבי - ווקאלי",
+   "titleEn": "Homa Libi - Vocal",
+   "artistIds": [
+    "malchus-choir",
+    "chasidimlach-choir",
+    "ari-kraus"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "Rfee22TYUcE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "הומה ליבי - מקהלת מלכות, חסידימלעך, ארי קראוס, פנחס ביכלר, יענקי לוינגר וזמרי בעלזא | Malchus, voca",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "lev-tahor-shomer-yisroel",
+   "title": "שומר ישראל",
+   "titleEn": "Shomer Yisroel",
+   "artistIds": [
+    "lev-tahor"
+   ],
+   "albumId": "lev-tahor-lev-tahor-3",
+   "categories": [
+    "vocal",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2004,
+   "youtubeId": "4Q607WdbUS4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Shomer Yisroel",
+    "ytChannel": "Lev Tahor - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "lev-tahor-baruch-hagever",
+   "title": "ברוך הגבר",
+   "titleEn": "Baruch Hagever",
+   "artistIds": [
+    "lev-tahor"
+   ],
+   "albumId": "lev-tahor-lev-tahor-3",
+   "categories": [
+    "vocal",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2004,
+   "youtubeId": "TLXCH1DCDZE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Baruch Hagever",
+    "ytChannel": "Lev Tahor - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "lev-tahor-rachem",
+   "title": "רחם",
+   "titleEn": "Rachem",
+   "artistIds": [
+    "lev-tahor"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "W__XQjSV67g",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Rachem",
+    "ytChannel": "Lev Tahor - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-zachreini",
+   "title": "זכרני",
+   "titleEn": "Zachreini",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-around-the-campfire",
+   "categories": [
+    "vocal",
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "aSTUAsQkcHU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Zachreini",
+    "ytChannel": "Yerachmiel Begun - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "miami-boys-choir-birchas-habayis",
+   "title": "ברכת הבית",
+   "titleEn": "Birchas Habayis",
+   "artistIds": [
+    "miami-boys-choir"
+   ],
+   "albumId": "miami-boys-choir-around-the-campfire",
+   "categories": [
+    "vocal",
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "S5v1T3e0WLE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Birchas Habayis",
+    "ytChannel": "Yerachmiel Begun - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-amein-a-cappella",
+   "title": "אמן (אקפלה)",
+   "titleEn": "Amein - A Cappella",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": "yeshiva-boys-choir-amein",
+   "categories": [
+    "vocal",
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2012,
+   "youtubeId": "uBGLEZCCH7U",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"Amein\" (A Cappella - All Sounds Made By Voice & Mouth)",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "yeshiva-boys-choir-ma-ashiv-a-cappella",
+   "title": "מה אשיב (אקפלה)",
+   "titleEn": "Ma Ashiv - A Cappella",
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "albumId": "yeshiva-boys-choir-amein",
+   "categories": [
+    "vocal",
+    "kids"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2012,
+   "youtubeId": "Tn6ki-8YxH8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "The Yeshiva Boys Choir - \"Ma Ashiv\" (Official Audio) \"מה אשיב\" A Cappella",
+    "ytChannel": "EG Productions",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "beri-weber-esa-einai-acapella",
+   "title": "אשא עיני - אקפלה",
+   "titleEn": "Esa Einai - Acapella",
+   "artistIds": [
+    "beri-weber"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "2BiCfeex7ik",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Beri Weber - Esa Einai",
+    "ytChannel": "Hissane",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "beri-weber-uvneh-yerushalayim-acapella",
+   "title": "ובנה ירושלים - אקפלה",
+   "titleEn": "Uvneh Yerushalayim - Acapella",
+   "artistIds": [
+    "beri-weber"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "contemporary"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "hn-zbRL6v7Y",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Beri Weber - Uvneh Yerushalayim",
+    "ytChannel": "Hissane",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "motty-steinmetz-teno-beni-libcho-vocal",
+   "title": "תנה בני לבך - ווקאלי",
+   "titleEn": "Teno Beni Libcho - Vocal",
+   "artistIds": [
+    "motty-steinmetz"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2024,
+   "youtubeId": "WtUTsKafYJM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "תנה בני לבך I מוטי שטיינמץ ווקאלי Teno Beni Libcho Vocally I Motty Steinmetz I",
+    "ytChannel": "מוטי שטיינמץ | Motty Steinmetz",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "motty-steinmetz-kol-dmei-bonecho-vocal",
+   "title": "קול דמי בניך - ווקאלי",
+   "titleEn": "Kol Dmei Bonecho - Vocal",
+   "artistIds": [
+    "motty-steinmetz"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": 2024,
+   "youtubeId": "HXI3FQECxSw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "קול דמי בניך I מוטי שטיינמץ Kol Dmey Bonecho I Motty Steinmetz I",
+    "ytChannel": "מוטי שטיינמץ | Motty Steinmetz",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "motty-steinmetz-motty-steinmetz-a-cappella-with-malchut-choir",
+   "title": "מוטי שטיינמץ - אקפלה עם מקהלת מלכות",
+   "titleEn": "Motty Steinmetz - A Cappella with Malchut Choir",
+   "artistIds": [
+    "motty-steinmetz",
+    "malchus-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "tiR9gVaDSAI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "MOTTY STEINMETZ - a cappella with Malchut Choir | מוטי שטיינמץ - ווקאלי - \"יהא רעווא\" עם מקהלת מלכות",
+    "ytChannel": "Moonlight Watcher",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "pini-einhorn-nechama-vocal",
+   "title": "נחמה - ווקאלי",
+   "titleEn": "Nechama - Vocal",
+   "artistIds": [
+    "pini-einhorn"
+   ],
+   "albumId": null,
+   "categories": [
+    "vocal",
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "hbw3tV3N6oQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "פיני איינהורן - נחמה - ווקאלי | Pini Einhorn - Nechama - Acapella",
+    "ytChannel": "פיני איינהורן Pini Einhorn",
+    "checkedAt": "2026-12-01"
+   }
+  }
+ ],
+ "playlists": []
+}
