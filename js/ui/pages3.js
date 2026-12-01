@@ -34,14 +34,14 @@ export function addPage() {
   const catOpts = C.categories.map((c) => [c.id, c.name]);
   const drawMine = () => {
     const us = S.get('usongs', []);
-    mine.replaceChildren(h('h2', {}, 'השירים שלי (' + us.length + ')'),
+    mine.replaceChildren(...[h('h2', {}, 'השירים שלי (' + us.length + ')'),
       us.length ? songList(us.map((s) => C.by.song.get(s.id)).filter(Boolean)) : empty('עוד לא הוספתם שירים אישיים.'),
       us.length ? h('div', { class: 'row' }, h('button', { class: 'btn', type: 'button', onclick: () => {
         const out = exportUser(us);
         const box = h('textarea', { 'aria-label': 'JSON לייצוא', readonly: true, value: out });
         mine.append(h('div', { class: 'section' }, h('p', { class: 'muted' }, 'להדביק בקובץ data/catalog.json (השירים בתוך "songs", הזמרים בתוך "artists"), ואז לבדוק עם tools/validate_catalog.py.'), box,
           h('button', { class: 'btn', type: 'button', onclick: () => copyText(out, 'הועתק') }, 'העתק')));
-      } }, 'ייצוא JSON לקטלוג')) : null);
+      } }, 'ייצוא JSON לקטלוג')) : null].filter(Boolean));
   };
   const addForm = async (id) => {
     if (C.songs.some((s) => s.youtubeId === id)) { const ex = C.songs.find((s) => s.youtubeId === id); forms.append(h('p', {}, 'כבר קיים בקטלוג: ', h('a', { class: 'u', href: href.song(ex.id) }, ex.title))); return; }

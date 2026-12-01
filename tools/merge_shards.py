@@ -13,6 +13,8 @@ Rules
     to kept artists (an album without any kept artist is dropped).
   * --only a,b   merge only these shards (isolated test of one segment);  --out PATH  write elsewhere
     (default data/catalog.json);  --dry  print statistics only.
+  * data/blocklist.json  {"ids": [youtubeIds], "notes": {id: reason}}: songs whose youtubeId is listed are skipped
+    (also when they come from base.json) and therefore vanish from playlists too. Optional file.
 Safe to run concurrently: output is identical for identical inputs and is written atomically.
 """
 import json, glob, pathlib, datetime, sys, os, re, argparse
@@ -40,6 +42,16 @@ def main():
     b = load(D / "base.json")
     for k in ("artists", "albums", "songs", "playlists"):
         b.setdefault(k, [])
+    # blocklist: data/blocklist.json {"ids": [youtubeIds], "notes": {id: reason}} -> those videos never enter the catalog
+    blocked = set()
+    try:
+        blocked = set(load(D / "blocklist.json").get("ids", []))
+    except FileNotFoundError:
+        pass
+    except Exception as e:
+        print("NOTE: blocklist.json unreadable, ignored:", e)
+    blocked_hit = []
+    b["songs"] = [s for s in b["songs"] if s["youtubeId"] not in blocked or blocked_hit.append(s["youtubeId"])]
     seen = {k: {x["id"] for x in b[k]} for k in ("artists", "albums", "songs", "playlists")}
     yt_owner = {s["youtubeId"]: s["id"] for s in b["songs"]}
 
@@ -67,6 +79,9 @@ def main():
                 b[k].append(x)
         for x in s.get("songs", []):
             ytid, sid = x["youtubeId"], x["id"]
+            if ytid in blocked:  # playlist references vanish in the finalize step (unknown ids are removed)
+                blocked_hit.append(ytid)
+                continue
             if ytid in yt_owner:
                 remap[sid] = yt_owner[ytid]
                 dups.setdefault(stem, []).append(ytid)
@@ -126,6 +141,8 @@ def main():
         print("dropped unused artists:", dropped_art)
     for stem, lst in dups.items():
         print(f"NOTE: shard {stem}: {len(lst)} song(s) ignored because their youtubeId already exists in an earlier shard, e.g. {lst[:5]}")
+    if blocked_hit:
+        print(f"NOTE: {len(set(blocked_hit))} blocklisted video(s) skipped (data/blocklist.json): {sorted(set(blocked_hit))[:8]}")
     for n in notes:
         print("NOTE:", n)
     if a.dry:

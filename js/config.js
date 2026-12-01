@@ -3,6 +3,6 @@
 export default {
   siteName: 'ניגון',
   googleClientId: '',   // Google OAuth Web client id (see SETUP-CLOUDFLARE.md)
-  apiBase: '',          // '' = disabled; '/api' = same-origin Cloudflare Pages Functions
+  apiBase: '',          // '' = disabled; else the Cloudflare Worker origin, e.g. https://nigun-api.NAME.workers.dev (no trailing slash)
   issuesUrl: '',        // e.g. https://github.com/USER/REPO/issues  (removal requests)
 };

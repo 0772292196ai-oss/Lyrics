@@ -44,13 +44,13 @@ export function songPage({ id }, q) {
   const lyBox = h('div', {});
   const drawLy = () => {
     const t = (S.get('lyrics', {}) || {})[s.id] || s.lyrics;
-    lyBox.replaceChildren(t ? h('div', { class: 'lyrics' }, t) : null,
+    lyBox.replaceChildren(...[t ? h('div', { class: 'lyrics' }, t) : null,
       h('button', { type: 'button', class: 'btn sm', onclick: async () => {
         const ta = h('textarea', { 'aria-label': 'מילים', value: t || '' });
         const r = await modal('מילים (נשמרות רק במכשיר שלכם)', h('div', {}, h('p', { class: 'muted' }, 'הדביקו כאן מילים לשימוש אישי. הן לא נשלחות לשום מקום.'), ta),
           [{ label: 'ביטול', value: '' }, { label: 'שמירה', primary: true, value: 'ok', fn: () => { const all = S.get('lyrics', {}) || {}; if (ta.value.trim()) all[s.id] = ta.value; else delete all[s.id]; S.set('lyrics', all); } }]);
         if (r === 'ok') drawLy();
-      } }, t ? 'עריכת מילים' : 'הוספת מילים אישיות'));
+      } }, t ? 'עריכת מילים' : 'הוספת מילים אישיות')].filter(Boolean));
   };
   drawLy();
   el.append(section('מילים', lyBox));

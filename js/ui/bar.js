@@ -36,6 +36,7 @@ export function initBar() {
   el.dockTitle = $('#dock-title'); el.dockArtist = $('#dock-artist'); el.dockActions = $('#dock-actions');
   $('#dock-toggle').addEventListener('click', () => setExpanded(!dock.classList.contains('expanded')));
   $('#scrim').addEventListener('click', () => setExpanded(false));
+  if (window.ResizeObserver) new ResizeObserver(() => document.documentElement.style.setProperty('--bar-h', (bar.hidden ? 76 : bar.offsetHeight) + 'px')).observe(bar);
   Pl.onChange(update); Pl.onTick(tickUi); update();
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (dock.classList.contains('expanded')) setExpanded(false); else if (qOpen) toggleQueue(); } });
 }
