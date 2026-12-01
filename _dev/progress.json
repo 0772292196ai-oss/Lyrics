@@ -1,0 +1,16 @@
+{
+ "phase": "P2",
+ "percent": 40,
+ "currentTask": "JS ראשוני נכתב, בדיקה בדפדפן",
+ "counts": {
+  "songs": 83,
+  "artists": 28,
+  "albums": 0,
+  "playlists": 0,
+  "idsDropped": 3
+ },
+ "blockers": [
+  "שרת הסינון (נתיב) חוסם youtube.com מפייתון - האימות רץ דרך noembed.com (מעביר oEmbed של יוטיוב)"
+ ],
+ "updatedAt": "2026-12-01T23:09:00"
+}

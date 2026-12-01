@@ -1,0 +1,25 @@
+/* Design tokens. Accent: deep blue (calm, readable, neutral for a religious audience; AA contrast with white). */
+:root{
+  --font:'Heebo','Assistant','Segoe UI','Arial Hebrew',Arial,sans-serif;
+  --fs:1;                       /* text-size multiplier (settings) */
+  --t-xs:calc(.8125rem*var(--fs));--t-sm:calc(.9375rem*var(--fs));--t-md:calc(1rem*var(--fs));
+  --t-lg:calc(1.25rem*var(--fs));--t-xl:calc(1.75rem*var(--fs));--t-2xl:calc(2.25rem*var(--fs));
+  --s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:32px;--s6:48px;--s7:64px;
+  --r-sm:8px;--r-md:12px;--r-lg:20px;--r-pill:999px;
+  --bar-h:76px;--top-h:64px;
+  --bg:#f7f6f3;--surface:#fff;--surface-2:#efede8;--line:#e2dfd8;
+  --text:#1c1f26;--muted:#5b6070;
+  --accent:#2b4a8c;--accent-ink:#fff;--accent-soft:#e6ecf8;--accent-text:#2b4a8c;
+  --danger:#b3261e;--ok:#1b6e3c;
+  --shadow:0 1px 2px rgba(20,24,40,.06),0 6px 20px rgba(20,24,40,.07);
+  --shadow-lg:0 12px 40px rgba(20,24,40,.22);
+  --focus:#1a5fd1;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12141a;--surface:#1b1e27;--surface-2:#252936;--line:#2f3445;
+  --text:#eceef4;--muted:#a3a9bb;--accent:#8fb0ff;--accent-ink:#0d1a38;--accent-soft:#232c45;--accent-text:#a9c2ff;
+  --danger:#ff8a80;--ok:#7fd69b;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.35);--focus:#9ec0ff}}
+:root[data-theme="dark"]{
+  --bg:#12141a;--surface:#1b1e27;--surface-2:#252936;--line:#2f3445;
+  --text:#eceef4;--muted:#a3a9bb;--accent:#8fb0ff;--accent-ink:#0d1a38;--accent-soft:#232c45;--accent-text:#a9c2ff;
+  --danger:#ff8a80;--ok:#7fd69b;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 20px rgba(0,0,0,.35);--focus:#9ec0ff}

@@ -1,0 +1,22 @@
+{"version":1,"updated":"2026-12-01",
+"categories":[
+{"id":"chassidic","name":"חסידי","group":"style"},
+{"id":"contemporary","name":"עכשווי","group":"style"},
+{"id":"litvish","name":"ליטאי / ישיבתי","group":"court"},
+{"id":"chabad","name":"חב\"ד","group":"court"},
+{"id":"breslov","name":"ברסלב","group":"court"},
+{"id":"modzitz","name":"מודזיץ","group":"court"},
+{"id":"sephardi","name":"ספרדי","group":"style"},
+{"id":"boidem","name":"בוידעם (קלאסיקות)","group":"style"},
+{"id":"vocal","name":"ווקאלי","group":"style"},
+{"id":"kids","name":"ילדים ומקהלות","group":"kind"},
+{"id":"nigunim","name":"ניגונים","group":"kind"},
+{"id":"chazzanut","name":"חזנות","group":"kind"},
+{"id":"kumzitz","name":"קומזיץ","group":"occasion"},
+{"id":"shabbat","name":"שבת וזמירות","group":"occasion"},
+{"id":"wedding","name":"חתונה וריקודים","group":"occasion"},
+{"id":"holidays","name":"חגים","group":"occasion"},
+{"id":"chanukah","name":"חנוכה","group":"occasion"},
+{"id":"yerushalayim","name":"ירושלים וגאולה","group":"occasion"}
+],
+"artists":[],"albums":[],"songs":[],"playlists":[]}
