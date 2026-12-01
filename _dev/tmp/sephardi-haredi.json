@@ -1,0 +1,865 @@
+{
+ "version": 1,
+ "updated": "2026-12-01",
+ "categories": [
+  {
+   "id": "chassidic",
+   "name": "חסידי",
+   "group": "style"
+  },
+  {
+   "id": "contemporary",
+   "name": "עכשווי",
+   "group": "style"
+  },
+  {
+   "id": "litvish",
+   "name": "ליטאי / ישיבתי",
+   "group": "court"
+  },
+  {
+   "id": "chabad",
+   "name": "חב\"ד",
+   "group": "court"
+  },
+  {
+   "id": "breslov",
+   "name": "ברסלב",
+   "group": "court"
+  },
+  {
+   "id": "modzitz",
+   "name": "מודזיץ",
+   "group": "court"
+  },
+  {
+   "id": "sephardi",
+   "name": "ספרדי",
+   "group": "style"
+  },
+  {
+   "id": "boidem",
+   "name": "בוידעם (קלאסיקות)",
+   "group": "style"
+  },
+  {
+   "id": "vocal",
+   "name": "ווקאלי",
+   "group": "style"
+  },
+  {
+   "id": "kids",
+   "name": "ילדים ומקהלות",
+   "group": "kind"
+  },
+  {
+   "id": "nigunim",
+   "name": "ניגונים",
+   "group": "kind"
+  },
+  {
+   "id": "chazzanut",
+   "name": "חזנות",
+   "group": "kind"
+  },
+  {
+   "id": "kumzitz",
+   "name": "קומזיץ",
+   "group": "occasion"
+  },
+  {
+   "id": "shabbat",
+   "name": "שבת וזמירות",
+   "group": "occasion"
+  },
+  {
+   "id": "wedding",
+   "name": "חתונה וריקודים",
+   "group": "occasion"
+  },
+  {
+   "id": "holidays",
+   "name": "חגים",
+   "group": "occasion"
+  },
+  {
+   "id": "chanukah",
+   "name": "חנוכה",
+   "group": "occasion"
+  },
+  {
+   "id": "yerushalayim",
+   "name": "ירושלים וגאולה",
+   "group": "occasion"
+  }
+ ],
+ "artists": [
+  {
+   "id": "itzik-eshel",
+   "name": "איציק אשל",
+   "nameEn": "Itzik Eshel",
+   "aliases": [
+    "איציק אשל",
+    "Itsik Eshel",
+    "Itzik Ashel",
+    "Eshel"
+   ],
+   "type": "solo",
+   "tags": [
+    "sephardi",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "avishai-eshel",
+   "name": "אבישי אשל",
+   "nameEn": "Avishai Eshel",
+   "aliases": [
+    "אבישי אשל",
+    "Avichay Eshel",
+    "Avishay Eshel"
+   ],
+   "type": "solo",
+   "tags": [
+    "sephardi"
+   ]
+  },
+  {
+   "id": "haim-israel",
+   "name": "חיים ישראל",
+   "nameEn": "Haim Israel",
+   "aliases": [
+    "חיים ישראל",
+    "Chaim Israel",
+    "Haim Yisrael"
+   ],
+   "type": "solo",
+   "tags": [
+    "sephardi"
+   ]
+  }
+ ],
+ "albums": [],
+ "songs": [
+  {
+   "id": "itzik-eshel-ki-eshmera-shabbat",
+   "title": "כי אשמרה שבת",
+   "titleEn": "Ki Eshmera Shabbat",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "l7unv5xFt7A",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק אשל - כי אשמרה שבת",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-tzur-mishelo-achalnu",
+   "title": "צור משלו אכלנו",
+   "titleEn": "Tzur Mishelo Achalnu",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "4CzDzjCxI7Y",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "צור משלו אכלנו",
+    "ytChannel": "איציק אשל - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-ashir-la-el",
+   "title": "אשיר לאל",
+   "titleEn": "Ashir La'el",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "YkXrdwSeVsM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק אשל - אשיר לאל",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-elecha-ekra-yah",
+   "title": "אליך אקרא י-ה",
+   "titleEn": "Elecha Ekra Yah",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "SjMQplWl8tg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק אשל - אליך אקרא י-ה",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-sameach-bni-bechelkecha",
+   "title": "שמח בני בחלקך",
+   "titleEn": "Sameach Bni Bechelkecha",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "UeaZFZfvbV4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק אשל - שמח בני בחלקך",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-ezreni-el-chai-shalom-livn-dodi",
+   "title": "עזרני אל חי - שלום לבן דודי",
+   "titleEn": "Ezreni El Chai - Shalom Livn Dodi",
+   "artistIds": [
+    "itzik-eshel",
+    "avishai-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "2fKf9fXgFlQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק ואבישי אשל - עזרני אל חי - שלום לבן דודי  itsik eshel",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-bar-yochai",
+   "title": "בר יוחאי",
+   "titleEn": "Bar Yochai",
+   "artistIds": [
+    "itzik-eshel",
+    "avishai-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "LSDICGBZz1w",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק אשל ואבישי אשל - בר יוחאי  itsik eshel",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-el-chovi-selach",
+   "title": "אל חובי סלח",
+   "titleEn": "El Chovi Selach",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "M0iBrS7S8Cc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "אל חובי סלח",
+    "ytChannel": "איציק אשל - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-chavivi",
+   "title": "חביבי",
+   "titleEn": "Chavivi",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "gSpQQWtw6jk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק אשל - חביבי",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-yom-shishi-higia",
+   "title": "יום שישי הגיע",
+   "titleEn": "Yom Shishi Higia",
+   "artistIds": [
+    "itzik-eshel",
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "f161F8OmCw0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק אשל וחיים ישראל - יום שישי הגיע",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-ben-adam-selichot",
+   "title": "בן אדם (סליחות)",
+   "titleEn": "Ben Adam - Selichot",
+   "artistIds": [
+    "itzik-eshel",
+    "avishai-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "TwERiKZ5kxo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Slihot itsik et avichay eshel - Ben adam / סליחות איציק ואבישי אשל - בן אדם",
+    "ytChannel": "mimit26",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-adir-venaor-selichot",
+   "title": "אדיר ונאור (סליחות)",
+   "titleEn": "Adir Venaor - Selichot",
+   "artistIds": [
+    "itzik-eshel",
+    "avishai-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "lGMZX40o8oE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "Slihot itsik et avichay eshel - Adir venaor / איציק ואבישי אשל - אדיר ונאור",
+    "ytChannel": "mimit26",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-adon-haselichot",
+   "title": "אדון הסליחות",
+   "titleEn": "Adon HaSelichot",
+   "artistIds": [
+    "itzik-eshel",
+    "avishai-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "rqPAmBM9DUo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "אדון הסליחות",
+    "ytChannel": "Release - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-oleh-al-hakol",
+   "title": "עולה על הכל",
+   "titleEn": "Oleh Al Hakol",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "hz-hTczSMBg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "עולה על הכל",
+    "ytChannel": "איציק אשל - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-rabenu-hakadosh-rabbi-nachman-7",
+   "title": "רבנו הקדוש - רבי נחמן 7",
+   "titleEn": "Rabenu HaKadosh - Rabbi Nachman 7",
+   "artistIds": [
+    "itzik-eshel",
+    "avishai-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "63R54TBR_kE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "איציק ואבישי אשל רבנו הקדוש - רבי נחמן 7 | Itzik & Avishai Eshel Rabenu HaKadosh",
+    "ytChannel": "הנחמנים עושים שמח HaNachmanim",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-hoshia-na",
+   "title": "הושיעה נא",
+   "titleEn": "Hoshia Na",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "chKaL2PqdLA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "itzik eshel hoshia na איציק אשל הושיעה נא שיר חדש",
+    "ytChannel": "יונתן יעקב בללו",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "itzik-eshel-eli-shebashamayim",
+   "title": "אלי שבשמים",
+   "titleEn": "Eli Shebashamayim",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ljv8w6Awgo8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "אלי שבשמים",
+    "ytChannel": "איציק אשל - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-hashabbat-sheli",
+   "title": "השבת שלי",
+   "titleEn": "HaShabbat Sheli",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "XMZqebxVbOk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל - השבת שלי",
+    "ytChannel": "חיים ישראל | Haim Israel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-elokim-adirim",
+   "title": "אלוקים אדירים",
+   "titleEn": "Elokim Adirim",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "PhPNRJKUAhI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל  - אלוקים אדירים | קסם נעוריי | haim israel - elokim adirim",
+    "ytChannel": "חיים ישראל | Haim Israel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-yerushalem",
+   "title": "ירושלם",
+   "titleEn": "Yerushalem",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "PxLU_faITvM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל - ירושלם",
+    "ytChannel": "חיים ישראל | Haim Israel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-rak-elokim",
+   "title": "רק אלוקים",
+   "titleEn": "Rak Elokim",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "L2jTbRm289U",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל - רק אלוקים",
+    "ytChannel": "חיים ישראל | Haim Israel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-shma-bni-yakar",
+   "title": "שמע בן יקר",
+   "titleEn": "Shma Bni Yakar",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "qGxRiNLTJRI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל - שמע בן יקר",
+    "ytChannel": "חיים ישראל | Haim Israel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-abba",
+   "title": "אבא",
+   "titleEn": "Abba",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "nCfYEOn5m44",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל - אבא | Haim Israel - Abba (Prod. by Yaaqov Lamay)",
+    "ytChannel": "חיים ישראל | Haim Israel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-shifchi-kamayim-libech",
+   "title": "שפכי כמים ליבך",
+   "titleEn": "Shifchi Kamayim Libech",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "cHKBFxj7Q5U",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "שפכי כמים ליבך",
+    "ytChannel": "Haim Israel - Topic",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-mitoch-hahastara",
+   "title": "מתוך ההסתרה",
+   "titleEn": "Mitoch HaHastara",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "PHahznJtYlU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל - מתוך ההסתרה | Haim Israel - Mitoh Haastara",
+    "ytChannel": "חיים ישראל | Haim Israel",
+    "checkedAt": "2026-12-01"
+   }
+  },
+  {
+   "id": "haim-israel-asafti-regaim",
+   "title": "אספתי רגעים",
+   "titleEn": "Asafti Regaim",
+   "artistIds": [
+    "haim-israel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "l3ebGuuyb0U",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-01",
+   "verified": {
+    "ytTitle": "חיים ישראל אספתי רגעים",
+    "ytChannel": "רימון יחסי ציבור",
+    "checkedAt": "2026-12-01"
+   }
+  }
+ ],
+ "playlists": [
+  {
+   "id": "sephardi-haredi-shabbat",
+   "title": "שבת — מזרחי וחסידי",
+   "description": "זמירות ופיוטי שבת בעיבודים מזרחיים של איציק אשל וחיים ישראל.",
+   "songIds": [
+    "itzik-eshel-ki-eshmera-shabbat",
+    "itzik-eshel-tzur-mishelo-achalnu",
+    "itzik-eshel-ezreni-el-chai-shalom-livn-dodi",
+    "itzik-eshel-yom-shishi-higia",
+    "haim-israel-hashabbat-sheli",
+    "itzik-eshel-bar-yochai"
+   ]
+  },
+  {
+   "id": "sephardi-haredi-selichot-bakashot",
+   "title": "סליחות ובקשת רחמים",
+   "description": "סליחות ושירי תחנונים וכיסופים למחילה, בנוסח מזרחי.",
+   "songIds": [
+    "itzik-eshel-ben-adam-selichot",
+    "itzik-eshel-adir-venaor-selichot",
+    "itzik-eshel-adon-haselichot",
+    "itzik-eshel-el-chovi-selach",
+    "itzik-eshel-elecha-ekra-yah",
+    "itzik-eshel-ashir-la-el",
+    "haim-israel-shifchi-kamayim-libech",
+    "haim-israel-rak-elokim"
+   ]
+  },
+  {
+   "id": "sephardi-haredi-emuna",
+   "title": "אמונה ותפילה — מזרחי חסידי",
+   "description": "שירי אמונה, תפילה וביטחון בקצב מזרחי של חיים ישראל ואיציק אשל.",
+   "songIds": [
+    "haim-israel-elokim-adirim",
+    "haim-israel-yerushalem",
+    "haim-israel-shma-bni-yakar",
+    "haim-israel-abba",
+    "haim-israel-mitoch-hahastara",
+    "itzik-eshel-oleh-al-hakol",
+    "itzik-eshel-sameach-bni-bechelkecha",
+    "itzik-eshel-eli-shebashamayim"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "generatedAt": "2026-12-01T23:23:06",
+ "summary": {
+  "artistClusters": 0,
+  "artistClustersHigh": 0,
+  "idConflicts": 0,
+  "songClusters": 10,
+  "sameVideoMultiSource": 1,
+  "albumDupes": 0,
+  "playlistDupes": 0
+ },
+ "artists": [],
+ "artistIdConflicts": [],
+ "songs": [
+  {
+   "canonical": "benny-friedman-yesh-tikvah-track",
+   "canonicalYoutubeId": "r23JVV0vUDQ",
+   "items": [
+    {
+     "songId": "benny-friedman-yesh-tikvah-track",
+     "youtubeId": "r23JVV0vUDQ",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Benny Friedman - Topic",
+     "officialChannel": true,
+     "title": "יש תקווה (אלבום)"
+    },
+    {
+     "songId": "benny-friedman-yesh-tikvah",
+     "youtubeId": "PIPCHjFC9yk",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "MostlyMusicVideos",
+     "officialChannel": false,
+     "title": "יש תקווה"
+    }
+   ]
+  },
+  {
+   "canonical": "miami-boys-choir-yerushalayim",
+   "canonicalYoutubeId": "GNGH6E7-pFQ",
+   "items": [
+    {
+     "songId": "miami-boys-choir-yerushalayim",
+     "youtubeId": "GNGH6E7-pFQ",
+     "kind": "kids",
+     "src": "catalog",
+     "channel": "Yerachmiel Begun & The Miami Boys Choir",
+     "officialChannel": true,
+     "title": "ירושלים"
+    },
+    {
+     "songId": "miami-boys-choir-yerushalayim-moshiach-album",
+     "youtubeId": "LCZeIfkfxY8",
+     "kind": "kids",
+     "src": "shard:kids-choirs",
+     "channel": "The Miami Boys Choir - Topic",
+     "officialChannel": true,
+     "title": "ירושלים (משיח)"
+    }
+   ]
+  },
+  {
+   "canonical": "yeshiva-boys-choir-shabichi-ybc-iii",
+   "canonicalYoutubeId": "ASGUt49arbE",
+   "items": [
+    {
+     "songId": "yeshiva-boys-choir-shabichi-ybc-iii",
+     "youtubeId": "ASGUt49arbE",
+     "kind": "kids",
+     "src": "shard:kids-choirs",
+     "channel": "The Yeshiva Boys Choir - Topic",
+     "officialChannel": true,
+     "title": "שבחי"
+    },
+    {
+     "songId": "yeshiva-boys-choir-shabechi",
+     "youtubeId": "o3NdyguxwFo",
+     "kind": "kids",
+     "src": "catalog",
+     "channel": "ISRAELSHALOMISRAEL7",
+     "officialChannel": false,
+     "title": "שבחי"
+    }
+   ]
+  },
+  {
+   "canonical": "miami-boys-choir-the-simcha-song-live-1997",
+   "canonicalYoutubeId": "8y0DQ3U1UlM",
+   "items": [
+    {
+     "songId": "miami-boys-choir-the-simcha-song-live-1997",
+     "youtubeId": "8y0DQ3U1UlM",
+     "kind": "live",
+     "src": "shard:kids-choirs",
+     "channel": "Yerachmiel Begun & The Miami Boys Choir",
+     "officialChannel": true,
+     "title": "The Simcha Song (Live 1997)"
+    },
+    {
+     "songId": "miami-boys-choir-the-simcha-song",
+     "youtubeId": "lyeZzDsxsAE",
+     "kind": "kids",
+     "src": "shard:kids-choirs",
+     "channel": "The Miami Boys Choir - Topic",
+     "officialChannel": true,
+     "title": "The Simcha Song"
+    }
+   ]
+  },
+  {
+   "canonical": "miami-boys-choir-light-up-the-nights",
+   "canonicalYoutubeId": "MxacREIhVwY",
+   "items": [
+    {
+     "songId": "miami-boys-choir-light-up-the-nights",
+     "youtubeId": "MxacREIhVwY",
+     "kind": "kids",
+     "src": "shard:kids-choirs",
+     "channel": "The Miami Boys Choir - Topic",
+     "officialChannel": true,
+     "title": "Light Up the Nights"
+    },
+    {
+     "songId": "miami-boys-choir-light-up-the-nights-live",
+     "youtubeId": "orGQspg1Mpw",
+     "kind": "live",
+     "src": "shard:kids-choirs",
+     "channel": "Yerachmiel Begun & The Miami Boys Choir",
+     "officialChannel": true,
+     "title": "Light Up the Nights (Live)"
+    }
+   ]
+  },
+  {
+   "canonical": "hasidic-pop-us.tsv:6",
+   "canonicalYoutubeId": "9z-ySxKN-Dw",
+   "items": [
+    {
+     "songId": "hasidic-pop-us.tsv:6",
+     "youtubeId": "9z-ySxKN-Dw",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "אבא אל תבכה (קליפ)"
+    },
+    {
+     "songId": "hasidic-pop-us.tsv:2",
+     "youtubeId": "i9R72YpPq10",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "אבא אל תבכה"
+    }
+   ]
+  },
+  {
+   "canonical": "hasidic-pop-us.tsv:16",
+   "canonicalYoutubeId": "Y89b1bCgyDA",
+   "items": [
+    {
+     "songId": "hasidic-pop-us.tsv:16",
+     "youtubeId": "Y89b1bCgyDA",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "משיח"
+    },
+    {
+     "songId": "hasidic-pop-us.tsv:20",
+     "youtubeId": "kXHc8KRyGjE",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "משיח"
+    }
+   ]
+  },
+  {
+   "canonical": "hasidic-pop-us.tsv:21",
+   "canonicalYoutubeId": "-b9KhGmjEU0",
+   "items": [
+    {
+     "songId": "hasidic-pop-us.tsv:21",
+     "youtubeId": "-b9KhGmjEU0",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "שמע בני"
+    },
+    {
+     "songId": "hasidic-pop-us.tsv:17",
+     "youtubeId": "3UAoxt0O7bA",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "שמע בני"
+    }
+   ]
+  },
+  {
+   "canonical": "hasidic-pop-us.tsv:24",
+   "canonicalYoutubeId": "-cLeROFRWqc",
+   "items": [
+    {
+     "songId": "hasidic-pop-us.tsv:24",
+     "youtubeId": "-cLeROFRWqc",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "אשרינו"
+    },
+    {
+     "songId": "hasidic-pop-us.tsv:25",
+     "youtubeId": "Mbjzo-sTO90",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "אשרינו"
+    }
+   ]
+  },
+  {
+   "canonical": "hasidic-pop-us.tsv:33",
+   "canonicalYoutubeId": "1EuNo_74uDc",
+   "items": [
+    {
+     "songId": "hasidic-pop-us.tsv:33",
+     "youtubeId": "1EuNo_74uDc",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "אשת חיל (שנקר)"
+    },
+    {
+     "songId": "hasidic-pop-us.tsv:34",
+     "youtubeId": "a_0mkxf9zPI",
+     "kind": "studio",
+     "src": "spec:hasidic-pop-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "אשת חיל (וולדנר)"
+    }
+   ]
+  }
+ ],
+ "sameVideo": {
+  "5oAbhwC8LZI": [
+   "shard:holidays-shabbat-wedding:ari-goldwag-chanukah-light",
+   "spec:hasidic-pop-us.tsv:hasidic-pop-us.tsv:68",
+   "spec:holidays-shabbat-wedding.tsv:holidays-shabbat-wedding.tsv:3"
+  ]
+ },
+ "albums": [],
+ "playlists": []
+}

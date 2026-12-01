@@ -1,0 +1,46 @@
+{
+ "generatedAt": "2026-12-01T23:20:58",
+ "catalog": "C:\\Users\\2222\\Pictures\\New folder\\data\\catalog.json",
+ "total": 147,
+ "counts": {
+  "ok": 145,
+  "weak": 2,
+  "unrecognized-channel": 0,
+  "suspicious": 0
+ },
+ "rows": [
+  {
+   "songId": "yeshiva-boys-choir-shabechi",
+   "title": "שבחי",
+   "titleEn": "Shabechi",
+   "artists": [
+    "מקהלת ישיבה בויז"
+   ],
+   "artistIds": [
+    "yeshiva-boys-choir"
+   ],
+   "youtubeId": "o3NdyguxwFo",
+   "ytTitle": "Yeshiva Boy Choir - Shabechi - ISRAEL-SHALOM-ISRAEL -",
+   "ytChannel": "ISRAELSHALOMISRAEL7",
+   "level": "weak",
+   "reason": "only partial name 'yeshiva' found in title"
+  },
+  {
+   "songId": "chabad-rebbe-niggun-uforatzta",
+   "title": "ניגון ופרצת",
+   "titleEn": "Niggun Uforatzta",
+   "artists": [
+    "ניגוני הרבי מליובאוויטש"
+   ],
+   "artistIds": [
+    "chabad-rebbe"
+   ],
+   "youtubeId": "dAAkeiXiN0w",
+   "ytTitle": "Niggun Uforatzta | The Lubavitcher Rebbe",
+   "ytChannel": "Jewish Educational Media | The Lubavitcher Rebbe",
+   "level": "weak",
+   "reason": "only partial name 'lubavitcher' found in title"
+  }
+ ],
+ "possibleMissingCoArtists": []
+}
