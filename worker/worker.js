@@ -409,7 +409,7 @@ async function hOverlay(c) {
     if (cache) c.ectx && c.ectx.waitUntil(cache.put(cacheKey, new Response(body, { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=60', ETag: etag } })));
     else _overlayMem = { at: c.now, body, etag };
   }
-  const h = { ETag: etag, 'Cache-Control': 'public, max-age=30, stale-while-revalidate=300' };
+  const h = { ETag: etag, 'Cache-Control': 'public, max-age=30' };
   if (c.req.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: h });
   return new Response(body, { status: 200, headers: { ...BASE_HEADERS, ...h } });
 }
