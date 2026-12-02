@@ -394,7 +394,7 @@ def overlay_items(rows, meta=False):
 def h_overlay(c):
     body = json.dumps({'version': 1, 'items': overlay_items(c.db.all(SQL['ovAll']))}, ensure_ascii=False, separators=(',', ':'))
     etag = '"' + hashlib.sha1(body.encode()).hexdigest()[:20] + '"'
-    hdr = {'ETag': etag, 'Cache-Control': 'public, max-age=30, stale-while-revalidate=300'}
+    hdr = {'ETag': etag, 'Cache-Control': 'public, max-age=30'}
     if c.headers.get('If-None-Match') == etag:
         return Raw(304, hdr, b'')
     return Raw(200, {**hdr, 'Content-Type': 'application/json; charset=utf-8'}, body.encode())
@@ -1013,12 +1013,8 @@ class Handler(BaseHTTPRequestHandler):
             html = html.replace('src="js/main.js"', 'src="__dev.js"')
             return self.send(200, {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store'}, html.encode())
         if rel == '__dev.js':
-            js = ("import config from './js/config.js';
-config.apiBase = 'http://localhost:%d';
-"
-                  "config.googleClientId = 'dev-client-id.apps.googleusercontent.com';
-await import('./js/main.js');
-" % port)
+            js = ("import config from './js/config.js';\nconfig.apiBase = 'http://localhost:%d';\n"
+                  "config.googleClientId = 'dev-client-id.apps.googleusercontent.com';\nawait import('./js/main.js');\n" % port)
             return self.send(200, {'Content-Type': 'text/javascript; charset=utf-8', 'Cache-Control': 'no-store'}, js.encode())
         f = (ROOT / rel).resolve()
         if ROOT not in f.parents or not f.is_file() or any(part.startswith(('.', '_dev')) for part in f.relative_to(ROOT).parts):

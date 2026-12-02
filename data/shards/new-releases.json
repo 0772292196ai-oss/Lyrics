@@ -1,0 +1,544 @@
+{
+ "artists": [
+  {
+   "id": "zusha",
+   "name": "זושא",
+   "nameEn": "Zusha",
+   "aliases": [
+    "להקת זושא",
+    "Zusha Band",
+    "Zusha"
+   ],
+   "type": "group",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "meshulam-zusha",
+   "name": "משולם זושא",
+   "nameEn": "Meshulam Zusha",
+   "aliases": [
+    "משולם זושא",
+    "Moishy Presberger",
+    "מוישי פרסברגר",
+    "Meshulam Zusha"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "sruly-weinberger",
+   "name": "שרולי וינברגר",
+   "nameEn": "Sruly Weinberger",
+   "aliases": [
+    "שרולי וינברגר",
+    "Sruli Weinberger",
+    "Sruly Weinberger"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "shimi-yuniev",
+   "name": "שימי יונייב",
+   "nameEn": "Shimi Yuniev",
+   "aliases": [
+    "שימי יונייב",
+    "Shimi Yunayev",
+    "Shimmy Yuniev"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "gil-israelov",
+   "name": "גיל ישראלוב",
+   "nameEn": "Gil Israelov",
+   "aliases": [
+    "גיל ישראלוב",
+    "Gil Israelov"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "zevulun-nitanov",
+   "name": "זבולון נתנוב",
+   "nameEn": "Zevulun Nitanov",
+   "aliases": [
+    "זבולון נתנוב",
+    "Zevulun Nitanob"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "eighth-day",
+   "name": "היום השמיני",
+   "nameEn": "8th Day",
+   "aliases": [
+    "היום השמיני",
+    "8th Day",
+    "Hayom Hashmini"
+   ],
+   "type": "group",
+   "tags": [
+    "contemporary",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "yishai-shapira",
+   "name": "ישי שפירא",
+   "nameEn": "Yishai Shapira",
+   "aliases": [
+    "ישי שפירא",
+    "Yishai Shapira"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "srulik-roth",
+   "name": "שרוליק רוט",
+   "nameEn": "Srulik Roth",
+   "aliases": [
+    "שרוליק רוט",
+    "Shrolik Rot",
+    "Srulik Roth"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "sruly-kletzkin",
+   "name": "שרוליק קלצקין",
+   "nameEn": "Sruly Kletzkin",
+   "aliases": [
+    "שרוליק קלצקין",
+    "Srulik Kletzkin",
+    "שרולי קלצקין"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "chaim-horowitz",
+   "name": "חיים הורוויץ",
+   "nameEn": "Chaim Horowitz",
+   "aliases": [
+    "חיים הורוויץ",
+    "חיים הארוויץ",
+    "Chaim Horowitz"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "yitzchok-honig",
+   "name": "יצחק האניג",
+   "nameEn": "Yitzchok Honig",
+   "aliases": [
+    "יצחק האניג",
+    "אייזיק האניג",
+    "Isaac Honig",
+    "Yitzchak Honig"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "fried",
+   "name": "אברהם פריד",
+   "nameEn": "Avraham Fried",
+   "aliases": [
+    "אברהם פריד",
+    "Fried",
+    "Avrohom Fried"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "shloime-gertner",
+   "name": "שלומי גרטנר",
+   "nameEn": "Shloime Gertner",
+   "aliases": [
+    "גרטנר"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "kobi-brumer",
+   "name": "קובי ברומר",
+   "nameEn": "Kobi Brumer",
+   "aliases": [
+    "קובי ברומר",
+    "Kobi Brummer",
+    "Kobi Bruemer"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "ahrele-samet",
+   "name": "אהרל'ה סמט",
+   "nameEn": "Ahrele Samet",
+   "aliases": [
+    "אהרלה סאמעט",
+    "אהרל'ה סאמעט",
+    "Aharele Samet",
+    "Aharon Samet"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "itzik-eshel",
+   "name": "איציק אשל",
+   "nameEn": "Itzik Eshel",
+   "aliases": [
+    "איציק אשל",
+    "Itsik Eshel",
+    "Itzik Ashel",
+    "Eshel"
+   ],
+   "type": "solo",
+   "tags": [
+    "sephardi",
+    "chassidic"
+   ]
+  }
+ ],
+ "albums": [],
+ "songs": [
+  {
+   "id": "zusha-miracles",
+   "title": "ניסים",
+   "titleEn": "Miracles",
+   "artistIds": [
+    "zusha"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "GbhYlxLG_Hg",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Zusha - Miracles (Official Visualizer)",
+    "ytChannel": "Zusha",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "meshulam-zusha-heib-mir",
+   "title": "הייב מיר",
+   "titleEn": "Heib Mir",
+   "artistIds": [
+    "meshulam-zusha"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "ZEFrDg4iTCQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "‏משולם זושא - הייב מיר | Meshulam zusha - Heib Mir",
+    "ytChannel": "משולם זושא | Meshulam Zusha ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "sruly-weinberger-haneros-halalu",
+   "title": "הנרות הללו",
+   "titleEn": "Haneros Halalu",
+   "artistIds": [
+    "sruly-weinberger"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "8Lnh46o_6vg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "שרולי וינברגר - הנרות הללו חנוכה | Sruli Weinberger - Hanerot Halalu chanukah בערי הירשמן",
+    "ytChannel": "שרולי וינברגר | Sruli Weinberger",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-atem-shalom",
+   "title": "אתם שלום",
+   "titleEn": "Atem Shalom",
+   "artistIds": [
+    "fried",
+    "shimi-yuniev",
+    "gil-israelov",
+    "zevulun-nitanov"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "LN4T6W9kC4I",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "אתם שלום - שימי יונייב, אברהם פריד, גיל ישראלוב, וזבולון נתנוב [הקליפ הרשמי]",
+    "ytChannel": "שימי יונייב • Shimi Yunayev",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eighth-day-invei-hagefen",
+   "title": "ענבי הגפן",
+   "titleEn": "Invei Hagefen",
+   "artistIds": [
+    "eighth-day",
+    "shloime-gertner"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "1oNOvW4-ZEc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "\"Invei Hagefen\" - 8th Day & Shloime Gertner ״ענבי הגפן״ - היום השמיני ושלומי גרטנר",
+    "ytChannel": "8thDayBand",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yishai-shapira-chazak-metamid",
+   "title": "חזק מתמיד",
+   "titleEn": "Chazak Metamid",
+   "artistIds": [
+    "yishai-shapira"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "qQPQZE9zIgc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ישי שפירא - חזק מתמיד הקליפ הרשמי (Prod By: Shrikis’) | Ishay Shapira - chazak mitamid official ",
+    "ytChannel": "ישי שפירא | Ishay Shapira",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "srulik-roth-nar-tzu-dir",
+   "title": "נאר צו דיר",
+   "titleEn": "Nar Tzu Dir",
+   "artistIds": [
+    "srulik-roth"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "AduqkN_XEsg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "נאר צו דיר - שרוליק רוט ne'er tzu dir - shrolik rot I",
+    "ytChannel": "שרוליק רוט הערוץ הרשמי",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "itzik-eshel-rabbeinu-shinit-li-et-hachayim",
+   "title": "רבנו שינית לי את החיים",
+   "titleEn": "Rabbeinu Shinit Li Et HaChayim",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi",
+    "breslov"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "6PCfFNwVis8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "איציק אשל - רבנו שינית לי את החיים Itzik Eshel",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "ahrele-samet-tatte",
+   "title": "טאטע",
+   "titleEn": "Tatte",
+   "artistIds": [
+    "ahrele-samet",
+    "sruly-kletzkin"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "3qpENBuvUrc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "אהרלה סאמעט & שרוליק קלצקין - טאטע | Aharale Samet & Srulik Kletzkin - Tatte",
+    "ytChannel": "ישיבות 'תפארת ישראל' - הערוץ הרשמי",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chaim-horowitz-mama-bait",
+   "title": "מאמא בעהט",
+   "titleEn": "Mama Bait",
+   "artistIds": [
+    "chaim-horowitz",
+    "yitzchok-honig"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "_2uq8Nbo7jw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Mama Bait - Chaim Horowitz | מאמע בעהט - חיים הורוויץ",
+    "ytChannel": "Chaim Horowitz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "kobi-brumer-hameorot-hagedolim",
+   "title": "המאורות הגדולים",
+   "titleEn": "HaMeorot HaGedolim",
+   "artistIds": [
+    "kobi-brumer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "UAYT8ggOK4Y",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "קובי ברומר - המאורות הגדולים | Kobi Brummer - Hameorot Hagdolim",
+    "ytChannel": "קובי ברומר | Kobi Brummer",
+    "checkedAt": "2026-12-02"
+   }
+  }
+ ],
+ "playlists": []
+}

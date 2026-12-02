@@ -8,7 +8,7 @@
 .acct .sync-dot.err{background:var(--danger)}
 .acct-info{padding:8px 12px;border-bottom:1px solid var(--line);margin-bottom:4px;font-size:var(--t-sm)}
 .acct-info strong{display:block}
-.gsi-slot{display:flex;justify-content:center;min-height:44px;margin:var(--s3) 0;direction:ltr}
+.gsi-slot{max-height:64px;overflow:hidden;display:flex;justify-content:center;min-height:44px;margin:var(--s3) 0;direction:ltr}
 .dev-login{margin-top:var(--s3);padding:var(--s3);border:1px dashed var(--danger);border-radius:var(--r-md)}
 .dev-login h3{color:var(--danger);font-size:var(--t-sm);margin-bottom:var(--s2)}
 .form-msg{min-height:1.4em;font-size:var(--t-sm)}

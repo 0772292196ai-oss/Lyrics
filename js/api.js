@@ -101,18 +101,19 @@ function rebuild(refresh = true) {
   ctx.C.raw = { ...st.merged, categories: st.merged.categories.filter((c) => !c.hidden) };
   ctx.build();
   try { ctx.buildIndex(); } catch (e) { console.warn(e); }
-  if (refresh) try { ctx.refresh(); } catch { /* router not ready */ }
+  if (refresh && !location.hash.startsWith('#/admin')) try { ctx.refresh(); } catch { /* router not ready; admin views redraw themselves */ }
   return true;
 }
 /** Apply a result item locally right after an admin write (no need to re-download the overlay). */
-export function applyItem(item) { st.items.set(itemKey(item.entity, item.id), item); return rebuild(); }
-export function removeItem(entity, id) { st.items.delete(itemKey(entity, id)); return rebuild(); }
+const persist = () => S.set('overlay', { items: [...st.items.values()] }, true);
+export function applyItem(item) { st.items.set(itemKey(item.entity, item.id), item); persist(); return rebuild(); }
+export function removeItem(entity, id) { st.items.delete(itemKey(entity, id)); persist(); return rebuild(); }
 
 async function loadOverlay() {
   const cached = S.get('overlay', null);
   if (cached && Array.isArray(cached.items)) { st.items = new Map(cached.items.map((i) => [itemKey(i.entity, i.id), i])); rebuild(false); }
   try {
-    const r = await get('/overlay', { auth: false, cache: 'default' });
+    const r = await get('/overlay', { auth: false, cache: 'no-cache' });
     if (r && Array.isArray(r.items)) {
       st.items = new Map(r.items.map((i) => [itemKey(i.entity, i.id), i]));
       S.set('overlay', { items: r.items }, true);

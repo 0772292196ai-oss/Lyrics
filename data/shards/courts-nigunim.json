@@ -1,0 +1,1831 @@
+{
+ "artists": [
+  {
+   "id": "moshe-laufer",
+   "name": "משה לאופר",
+   "nameEn": "Moshe Laufer",
+   "aliases": [
+    "Moshe Laufer"
+   ],
+   "type": "solo",
+   "tags": [
+    "chabad",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "gershon-wachtel",
+   "name": "גרשון וואכטל",
+   "nameEn": "Gershon Wachtel",
+   "aliases": [
+    "גרשון ואכטל"
+   ],
+   "type": "solo",
+   "tags": [
+    "chabad",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "avrami-feldman",
+   "name": "אברמי פלדמן",
+   "nameEn": "Avrami Feldman",
+   "aliases": [
+    "Avrumi Feldman"
+   ],
+   "type": "solo",
+   "tags": [
+    "chabad"
+   ]
+  },
+  {
+   "id": "nemuel-harosh",
+   "name": "נמואל הרוש",
+   "nameEn": "Nemuel Harosh",
+   "aliases": [
+    "Nemuel Harosh"
+   ],
+   "type": "solo",
+   "tags": [
+    "chabad"
+   ]
+  },
+  {
+   "id": "yoel-roth",
+   "name": "הרב יואל רוט",
+   "nameEn": "Rabbi Yoel Roth",
+   "aliases": [
+    "יואל ראטה",
+    "Yoel Rota"
+   ],
+   "type": "solo",
+   "tags": [
+    "chabad",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "chassidei-breslov",
+   "name": "חסידי ברסלב",
+   "nameEn": "Chasidei Breslov",
+   "aliases": [
+    "Breslov Research Institute",
+    "Ashreinu",
+    "אשרינו"
+   ],
+   "type": "group",
+   "tags": [
+    "breslov",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "tzvi-aryeh-rosenfeld",
+   "name": "הרב צבי אריה רוזנפלד",
+   "nameEn": "Rabbi Tzvi Aryeh Rosenfeld",
+   "aliases": [
+    "צבי אריה רוזנפלד"
+   ],
+   "type": "solo",
+   "tags": [
+    "breslov"
+   ]
+  },
+  {
+   "id": "belz-chassidim",
+   "name": "חסידי בעלזא",
+   "nameEn": "Belz (Mostly Music)",
+   "aliases": [
+    "בעלזא",
+    "Belz",
+    "Mostly Music"
+   ],
+   "type": "group",
+   "tags": [
+    "chassidic",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "hamenagnim-orchestra",
+   "name": "תזמורת המנגנים",
+   "nameEn": "Hamenagnim Orchestra",
+   "aliases": [
+    "המנגנים"
+   ],
+   "type": "group",
+   "tags": [
+    "wedding"
+   ]
+  },
+  {
+   "id": "yaakov-kranz",
+   "name": "הרב יעקב קראנץ - הקומזיצער רבי",
+   "nameEn": "Yaakov Kranz (Kumzitzer Rebbe)",
+   "aliases": [
+    "הקומזיצער רבי",
+    "Kumzitzer Rebbe",
+    "Frum Pilot"
+   ],
+   "type": "solo",
+   "tags": [
+    "nigunim",
+    "kumzitz"
+   ]
+  },
+  {
+   "id": "freilach-band",
+   "name": "פריילעך בנד",
+   "nameEn": "Freilach Band",
+   "aliases": [
+    "Freilach Instrumentals"
+   ],
+   "type": "group",
+   "tags": [
+    "wedding",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "neshama-choir",
+   "name": "מקהלת נשמה",
+   "nameEn": "Neshama Choir",
+   "aliases": [
+    "נשמה",
+    "Neshama"
+   ],
+   "type": "choir",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "moshe-dovid-weissmandl",
+   "name": "משה דוד וייסמנדל",
+   "nameEn": "Moshe Dovid Weissmandl",
+   "aliases": [
+    "וייסמאנדל"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "yoeli-davidovich",
+   "name": "יואלי דוידוביץ'",
+   "nameEn": "Yoeli Davidovich",
+   "aliases": [
+    "יואלי דוידוביץ",
+    "Yoely Davidovich"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "avrohom-blesovsky",
+   "name": "ר' אברהם בלסובסקי",
+   "nameEn": "Reb Avrohom Blesovsky",
+   "aliases": [
+    "Blesofsky",
+    "Blesovsky"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "ranenu-choir",
+   "name": "מקהלת רננו חסידים",
+   "nameEn": "Ranenu Chasidim Choir (Vizhnitz Haifa)",
+   "aliases": [
+    "רננו חסידים"
+   ],
+   "type": "choir",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "shaul-yedidya-taub",
+   "name": "האדמו\"ר רבי שאול ידידיה ממודז'יץ",
+   "nameEn": "Rabbi Shaul Yedidya Taub of Modzitz",
+   "aliases": [
+    "הרבי ממודז'יץ",
+    "Modzitzer Rebbe",
+    "Imrei Shaul"
+   ],
+   "type": "composer",
+   "tags": [
+    "modzitz",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "ben-zion-shenker",
+   "name": "בן ציון שנקר",
+   "nameEn": "Ben Zion Shenker",
+   "aliases": [
+    "שנקר",
+    "Shenker"
+   ],
+   "type": "composer",
+   "tags": [
+    "modzitz",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "michael-dushinsky",
+   "name": "הרב מיכאל דושינסקי",
+   "nameEn": "Rabbi Michael Dushinsky",
+   "aliases": [
+    "דושינסקי",
+    "Dushinsky"
+   ],
+   "type": "solo",
+   "tags": [
+    "nigunim"
+   ]
+  },
+  {
+   "id": "shmueli-ungar",
+   "name": "שמילי אונגר",
+   "nameEn": "Shmueli Ungar",
+   "aliases": [
+    "שמואלי אונגר"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "mbd",
+   "name": "מרדכי בן דוד",
+   "nameEn": "Mordechai Ben David",
+   "aliases": [
+    "MBD",
+    "מבד"
+   ],
+   "type": "solo",
+   "tags": [
+    "boidem",
+    "chassidic"
+   ]
+  },
+  {
+   "id": "mordechai-shapiro",
+   "name": "מרדכי שפירא",
+   "nameEn": "Mordechai Shapiro",
+   "aliases": [
+    "שפירא"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "eitan-katz",
+   "name": "איתן כץ",
+   "nameEn": "Eitan Katz",
+   "aliases": [
+    "איתן כץ"
+   ],
+   "type": "solo",
+   "tags": [
+    "nigunim"
+   ]
+  },
+  {
+   "id": "yosef-moshe-kahana",
+   "name": "יוסף משה כהנא",
+   "nameEn": "Yosef Moshe Kahana",
+   "aliases": [
+    "כהנא"
+   ],
+   "type": "solo",
+   "tags": [
+    "nigunim"
+   ]
+  },
+  {
+   "id": "joey-newcomb",
+   "name": "ג'ואי ניוקומב",
+   "nameEn": "Joey Newcomb",
+   "aliases": [
+    "ג'וי ניוקומב"
+   ],
+   "type": "solo",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "chabad-rebbe",
+   "name": "ניגוני הרבי מליובאוויטש",
+   "nameEn": "Niggunim of the Lubavitcher Rebbe",
+   "aliases": [
+    "ליובאוויטש"
+   ],
+   "type": "group",
+   "tags": [
+    "chabad"
+   ]
+  },
+  {
+   "id": "naftali-schnitzler",
+   "name": "נפתלי שניצלר",
+   "nameEn": "Naftali Schnitzler",
+   "aliases": [
+    "שניצלר"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "motty-steinmetz",
+   "name": "מוטי שטיינמץ",
+   "nameEn": "Motty Steinmetz",
+   "aliases": [
+    "שטיינמץ",
+    "Shteinmetz"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "dovid-gabay",
+   "name": "דוד גבאי",
+   "nameEn": "Dovid Gabay",
+   "aliases": [
+    "דוד גבאי",
+    "דוד גאבאי",
+    "Gabay",
+    "David Gabay"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "ahrele-samet",
+   "name": "אהרל'ה סמט",
+   "nameEn": "Ahrele Samet",
+   "aliases": [
+    "אהרלה סאמעט",
+    "אהרל'ה סאמעט",
+    "Aharele Samet",
+    "Aharale Samet",
+    "Aharon Samet"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "malchus-choir",
+   "name": "מקהלת מלכות",
+   "nameEn": "Malchus Choir",
+   "aliases": [
+    "מלכות",
+    "מקהלת מלכות",
+    "Malchus"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "zanvil-weinberger",
+   "name": "זאנוויל ויינברגר",
+   "nameEn": "Zanvil Weinberger",
+   "aliases": [
+    "זאנוויל וינברגר",
+    "זנוויל ויינברגר",
+    "Zanvil Weinberger"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "chasidimlach-choir",
+   "name": "מקהלת חסידימלעך",
+   "nameEn": "Chasidimlach Choir",
+   "aliases": [
+    "חסידימלעך",
+    "Chassidimlach",
+    "Chasidimlech"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "mezamrim-choir",
+   "name": "מקהלת מזמרים",
+   "nameEn": "Mezamrim Choir",
+   "aliases": [
+    "מזמרים",
+    "Mezamrim"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
+   ]
+  }
+ ],
+ "albums": [
+  {
+   "id": "belz-zemiros-shabbos-2",
+   "title": "Zemiros Shabbos 2",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "year": null
+  }
+ ],
+ "songs": [
+  {
+   "id": "chabad-rebbe-niggun-simcha-the-lubavitcher-rebbe",
+   "title": "ניגון שמחה - הרבי מליובאוויטש",
+   "titleEn": "Niggun Simcha - The Lubavitcher Rebbe",
+   "artistIds": [
+    "chabad-rebbe"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "2frPSMVsDi4",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Niggun Simcha | The Lubavitcher Rebbe",
+    "ytChannel": "Jewish Educational Media | The Lubavitcher Rebbe",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chabad-rebbe-niggunim-of-the-rebbeim-daled-bavos",
+   "title": "ניגוני הרבנים: ד' בבות",
+   "titleEn": "Niggunim of the Rebbeim - Daled Bavos",
+   "artistIds": [
+    "chabad-rebbe"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "poV-wo7t-lQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Niggunim of the Rebbeim, Daled Bavos",
+    "ytChannel": "Jewish Educational Media | The Lubavitcher Rebbe",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chabad-rebbe-niggun-beinoni-rebbe-rayatz",
+   "title": "ניגון הבינוני - הרבי הריי\"צ",
+   "titleEn": "Niggun Beinoni - Rebbe Rayatz",
+   "artistIds": [
+    "chabad-rebbe"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "c_Wpfif5bI8",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון חב\"ד - ניגון הבינוני הניגון של הרבי הריי\"צ",
+    "ytChannel": "JEM | הרבי מליובאוויטש",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chabad-rebbe-tzama-lecha-nafshi-the-lubavitcher-rebbe",
+   "title": "צמאה לך נפשי - הרבי מליובאוויטש",
+   "titleEn": "Tzama Lecha Nafshi - The Lubavitcher Rebbe",
+   "artistIds": [
+    "chabad-rebbe"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "yXRmNF2Usuo",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון חב\"ד - צמאה לך נפשי של הרבי מליובאוויטש",
+    "ytChannel": "JEM | הרבי מליובאוויטש",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chabad-rebbe-yehi-shem-hashem-chabad-niggun",
+   "title": "יהי שם ה' מבורך - ניגון חב\"ד",
+   "titleEn": "Yehi Shem Hashem - Chabad Niggun",
+   "artistIds": [
+    "chabad-rebbe"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "nPkJIwEK3c4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "יהי שם ה' מבורך | ניגון חב\"ד | תהילים קי\"ג. Yehi Shem H' - Chabad - Tehilim 113",
+    "ytChannel": "ניגוני הפרק של הרבי",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chabad-rebbe-niggun-rostov-chabad",
+   "title": "ניגון רוסטוב - חב\"ד",
+   "titleEn": "Niggun Rostov - Chabad",
+   "artistIds": [
+    "chabad-rebbe"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "NwA3dIj5XPs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון רוסטוב חב\"ד (הכנה למאמר בר מצווה) - Chabad melodies",
+    "ytChannel": "ניגוני חבד - הערוץ הרשמי",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "nemuel-harosh-niggun-beinoni-nemuel-harosh",
+   "title": "ניגון הבינוני - נמואל הרוש",
+   "titleEn": "Niggun Beinoni - Nemuel Harosh",
+   "artistIds": [
+    "nemuel-harosh"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "jTHYiRqlRlM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון חב\"ד 🪔 ניגון הבינוני הניגון של הרבי הריי\"צ • נמואל הרוש \\\\ צבעים הפקות",
+    "ytChannel": "צבעים הפקות - Tzvaim Productions",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "avrami-feldman-anim-zemirot-chabad-acoustic",
+   "title": "אנעים זמירות - חב\"ד (אקוסטי)",
+   "titleEn": "Anim Zemirot - Chabad (Acoustic)",
+   "artistIds": [
+    "avrami-feldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "G5Jw5MvdvQw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון אנעים זמירות - חב''ד (אקוסטי) Anim Zemirot / אברמי פלדמן🎸",
+    "ytChannel": "Chabad Music - חב׳׳ד מיוזיק",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "gershon-wachtel-tzama-lecha-nafshi",
+   "title": "צמאה לך נפשי",
+   "titleEn": "Tzama Lecha Nafshi",
+   "artistIds": [
+    "gershon-wachtel"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "KWu9sR-Z8ww",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Tzama Lecha Nafshi",
+    "ytChannel": "Gershon Wachtel - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mezamrim-choir-tzamah-lecha-nafshi-chabad",
+   "title": "צמאה לך נפשי (חב\"ד)",
+   "titleEn": "Tzamah Lecha Nafshi (Chabad)",
+   "artistIds": [
+    "mezamrim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "vocal"
+   ],
+   "occasions": [],
+   "kind": "vocal",
+   "year": null,
+   "youtubeId": "qK3xIgG_Oa4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Tzamah Lecha Nafshi (Chabad)",
+    "ytChannel": "Mezamrim Choir - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-laufer-nigun-simcha-chabad",
+   "title": "ניגון שמחה (חב\"ד)",
+   "titleEn": "Nigun Simcha (Chabad)",
+   "artistIds": [
+    "moshe-laufer"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "6Sft3sKEGJA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Nigun Simcha (Chabad)",
+    "ytChannel": "Moshe Laufer - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yosef-moshe-kahana-niggun-hakafos-chabad",
+   "title": "ניגון הקפות חב\"ד",
+   "titleEn": "Niggun Hakafos Chabad",
+   "artistIds": [
+    "yosef-moshe-kahana"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "Fa4si52f8gY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון הקפות חב“ד",
+    "ytChannel": "יוסף משה כהנא - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yosef-moshe-kahana-niggun-hora-karlin",
+   "title": "ניגון הורה - קרלין",
+   "titleEn": "Niggun Hora - Karlin",
+   "artistIds": [
+    "yosef-moshe-kahana"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "aGaNr_NFVs4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Niggun Hora - Karlin",
+    "ytChannel": "יוסף משה כהנא - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yoel-roth-chabad-niggun-the-beinoni",
+   "title": "ניגון חב\"ד - הבינוני",
+   "titleEn": "Chabad Niggun - The Beinoni",
+   "artistIds": [
+    "yoel-roth"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "6uEi7tFieMA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "רבי יואל ראטה שליט\"א ניגון חב\"ד - ה'בינוני\"  | Rabbi Yoel Roth, Chabad Niggun - The Beinoni",
+    "ytChannel": "רבי יואל רוטה מנגן חב\"ד | Rabbi Yoel Roth Chabad",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chassidei-breslov-rebbe-s-niggun-rebbe-nachman",
+   "title": "ניגון הרבי (רבי נחמן)",
+   "titleEn": "Rebbe's Niggun (Rebbe Nachman)",
+   "artistIds": [
+    "chassidei-breslov"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "REdlbrGxK74",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Rebbe's Niggun",
+    "ytChannel": "Rebbe Nachman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "chassidei-breslov-niggun-of-reb-mich-l-zlotchover",
+   "title": "ניגון ר' מיכל מזלוטשוב",
+   "titleEn": "Niggun of Reb Mich'l Zlotchover",
+   "artistIds": [
+    "chassidei-breslov"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "KlMA9sk4Q7M",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Niggun of Reb Mich'l Zlotchover",
+    "ytChannel": "Rebbe Nachman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "tzvi-aryeh-rosenfeld-rebbe-s-nigun-r-tzvi-aryeh-rosenfeld",
+   "title": "ניגון הרבי - ר' צבי אריה רוזנפלד",
+   "titleEn": "Rebbe's Nigun - R' Tzvi Aryeh Rosenfeld",
+   "artistIds": [
+    "tzvi-aryeh-rosenfeld"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "gzFd4eZ9S-o",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Breslov Nigunim - Rabbi Tzvi Aryeh Rosenfeld zl - Rebbe's Nigun",
+    "ytChannel": "Rabbi Nasan Maimon (Breslov Torah)",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-belz-niggun-simcha-veyizku",
+   "title": "ניגון שמחה - בעלזא (ויזכו)",
+   "titleEn": "Belz - Niggun Simcha (Veyizku)",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "vxrVacyyXrU",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Veyizku 3. Niggun Simcha",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-belz-niggun-simcha-zemiros-shabbos-2",
+   "title": "ניגון שמחה - בעלזא (זמירות שבת 2)",
+   "titleEn": "Belz - Niggun Simcha (Zemiros Shabbos 2)",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": "belz-zemiros-shabbos-2",
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "wid_Xd77qOU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Zemiros Shabbos 2 5. Niggun Simcha",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shmueli-ungar-nigun-belz",
+   "title": "ניגון בעלזא",
+   "titleEn": "Nigun Belz",
+   "artistIds": [
+    "shmueli-ungar"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "nVkONwIGxQc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Nigun Belz",
+    "ytChannel": "Shmueli Ungar - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-meein-olam-haba-belz",
+   "title": "מעין עולם הבא - בעלזא",
+   "titleEn": "Meein Olam Haba - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": "belz-zemiros-shabbos-2",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "N8u44QK9ouI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Zemiros Shabbos 2 1. Meein Olam Haba",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-mizmor-shir-belz",
+   "title": "מזמור שיר - בעלזא",
+   "titleEn": "Mizmor Shir - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": "belz-zemiros-shabbos-2",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "U_xKEBO91yc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Zemiros Shabbos 2 3. Mizmor Shir",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-kadshenu-belz",
+   "title": "קדשנו - בעלזא",
+   "titleEn": "Kadshenu - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": "belz-zemiros-shabbos-2",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "ajnQgo0FJHc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Zemiros Shabbos 2 4. Kadshenu",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-ma-yedidus-belz",
+   "title": "מה ידידות - בעלזא",
+   "titleEn": "Ma Yedidus - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": "belz-zemiros-shabbos-2",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "b-2cGY0O0g0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Zemiros Shabbos 2 6. Ma Yedidus",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-yismechu-belz",
+   "title": "יסמחו - בעלזא",
+   "titleEn": "Yismechu - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": "belz-zemiros-shabbos-2",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "Hg2eny1vZ_Q",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Zemiros Shabbos 2 7. Yismechu",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-baruch-kel-elyon-belz",
+   "title": "ברוך קל עליון - בעלזא",
+   "titleEn": "Baruch Kel Elyon - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": "belz-zemiros-shabbos-2",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "vVly2DNHmEs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Zemiros Shabbos 2 8. Baruch Kel Elyon",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-kel-mistater-belz",
+   "title": "קל מסתתר - בעלזא",
+   "titleEn": "Kel Mistater - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "gHjgROaKIyc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Belz - Veyizku 7. Kel Mistater",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "motty-steinmetz-nigun-vizhnitz",
+   "title": "ניגון ויז'ניץ",
+   "titleEn": "Nigun Vizhnitz",
+   "artistIds": [
+    "motty-steinmetz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "cP4BlGYzGfk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון ויז'ניץ",
+    "ytChannel": "Motty Steinmetz - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "ahrele-samet-nigun-viznitz",
+   "title": "ניגון ויז'ניץ",
+   "titleEn": "Nigun Viznitz",
+   "artistIds": [
+    "ahrele-samet"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "OehqiZ77lxw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Nigun Viznitz",
+    "ytChannel": "Areleh Samet - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "joey-newcomb-niggun-vizhnitz",
+   "title": "ניגון ויז'ניץ",
+   "titleEn": "Niggun Vizhnitz",
+   "artistIds": [
+    "joey-newcomb"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "GGZ0KZsVvFc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Niggun Vizhnitz - ניגון ויז׳ניץ",
+    "ytChannel": "Joey Newcomb - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "hamenagnim-orchestra-niggun-vizhnitz",
+   "title": "ניגון ויז'ניץ",
+   "titleEn": "Niggun Vizhnitz",
+   "artistIds": [
+    "hamenagnim-orchestra",
+    "mbd",
+    "dovid-gabay"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "Cj0mvbrjXEs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Niggun Vizhnitz",
+    "ytChannel": "Hamenagnim Orchestra, MBD & Dovid Gabay - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "ranenu-choir-nigun-ranenu-chasidim-vizhnitz-haifa-1979",
+   "title": "ניגון - רננו חסידים (ויז'ניץ חיפה)",
+   "titleEn": "Nigun - Ranenu Chasidim (Vizhnitz Haifa, 1979)",
+   "artistIds": [
+    "ranenu-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": 1979,
+   "youtubeId": "FRmEhZWXftc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון - מקהלת רננו חסידים (1979)",
+    "ytChannel": "מרטין מוסקוביץ - הערוץ הרשמי",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yaakov-kranz-kah-ribon-olam-vizhnitz",
+   "title": "כה ריבון עלם - ויז'ניץ",
+   "titleEn": "Kah Ribon Olam - Vizhnitz",
+   "artistIds": [
+    "yaakov-kranz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "instrumental",
+   "year": null,
+   "youtubeId": "y2_uBr9g13A",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Kah Ribon Olam Vishnitz Arranged and played by the Kumzitzer Rebbe Yaakov Kranz",
+    "ytChannel": "Frum Pilot-Kumzitzer Rebbe",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "malchus-choir-nigun-bobov",
+   "title": "ניגון באבוב",
+   "titleEn": "Nigun Bobov",
+   "artistIds": [
+    "malchus-choir",
+    "zanvil-weinberger",
+    "ahrele-samet"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "H6mdYvy4umM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "מקהלת מלכות, זאנוויל ויינברגר, אהר'לע סאמט - ניגון באבוב | Nigun Bobov - Malchus Choir",
+    "ytChannel": "בחזית",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-niggun-bobov-lo-seivoishi",
+   "title": "ניגון באבוב - לא סבושי",
+   "titleEn": "Niggun Bobov - Lo Seivoishi",
+   "artistIds": [
+    "freilach-band"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "instrumental",
+   "year": null,
+   "youtubeId": "9uV_682h10M",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Freilach Instrumentals: Niggun Bobov - Lo Seivoishi",
+    "ytChannel": "Freilach Band",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eitan-katz-stolin-karlin-nigun-live",
+   "title": "ניגון סטולין קרלין (לייב)",
+   "titleEn": "Stolin Karlin Nigun (Live)",
+   "artistIds": [
+    "eitan-katz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "BZY3yuHE8nQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Stolin Karlin Nigun (Live)",
+    "ytChannel": "Eitan Katz - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mordechai-shapiro-karlin-nigun",
+   "title": "ניגון קרלין",
+   "titleEn": "Karlin Nigun",
+   "artistIds": [
+    "mordechai-shapiro"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "44YUNEEjj3g",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Karlin Nigun",
+    "ytChannel": "Mordechai Shapiro - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "naftali-schnitzler-mazel-tov-karlin",
+   "title": "מזל טוב - קרלין",
+   "titleEn": "Mazel Tov - Karlin",
+   "artistIds": [
+    "naftali-schnitzler"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "WovWbxpHbpw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Mazel Tov - Karlin | מזל טוב - קארלין | Gesher • Naftali Schnitzler | גשר • נפתלי משה שניצלער ",
+    "ytChannel": "Gesher",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "avrohom-blesovsky-karlin-stolin-niggunim-original-reb-avrohom-blesovsky",
+   "title": "ניגוני קרלין-סטולין המקוריים - ר' אברהם בלסובסקי",
+   "titleEn": "Karlin-Stolin Niggunim Original - Reb Avrohom Blesovsky",
+   "artistIds": [
+    "avrohom-blesovsky"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "PfOLUVJ1rqQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Karlin-Stolin Niggunim Original - Reb Avrohom Blesovsky",
+    "ytChannel": "Shmully Blesofsky ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "belz-chassidim-nigun-modzits-belz",
+   "title": "ניגון מודזיץ - בעלזא",
+   "titleEn": "Nigun Modzits - Belz",
+   "artistIds": [
+    "belz-chassidim"
+   ],
+   "albumId": null,
+   "categories": [
+    "modzitz",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "qjSCULlBjBM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Nigun Modzits",
+    "ytChannel": "Belz - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shmueli-ungar-nigun-modzitz",
+   "title": "ניגון מודזיץ",
+   "titleEn": "Nigun Modzitz",
+   "artistIds": [
+    "shmueli-ungar"
+   ],
+   "albumId": null,
+   "categories": [
+    "modzitz",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "8zXlxKHS5YU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Nigun Modzitz",
+    "ytChannel": "Shmueli Ungar - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yaakov-kranz-modzitz-nigun-kumzitzer-rebbe",
+   "title": "ניגון מודזיץ - הקומזיצער רבי",
+   "titleEn": "Modzitz Nigun - Kumzitzer Rebbe",
+   "artistIds": [
+    "yaakov-kranz"
+   ],
+   "albumId": null,
+   "categories": [
+    "modzitz",
+    "nigunim",
+    "kumzitz"
+   ],
+   "occasions": [],
+   "kind": "instrumental",
+   "year": null,
+   "youtubeId": "hXk1pm_K49o",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Modzitz Nigun",
+    "ytChannel": "Frum Pilot-Kumzitzer Rebbe",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "ben-zion-shenker-modzitz-recording-ben-zion-shenker",
+   "title": "הקלטת מודז'יץ - בן ציון שנקר",
+   "titleEn": "Modzitz Recording - Ben Zion Shenker",
+   "artistIds": [
+    "ben-zion-shenker"
+   ],
+   "albumId": null,
+   "categories": [
+    "modzitz",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "M-sUQCwyI78",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Modzitz Recording (Ben Zion Shenker) - (הקלטת מודז'יץ - (בן ציון שנקר",
+    "ytChannel": "ItaliaShelYavan",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shaul-yedidya-taub-shoshanas-yaakov-rabbi-shaul-yedidya-of-modzitz",
+   "title": "שושנת יעקב - האדמו\"ר ר' שאול ידידיה ממודז'יץ",
+   "titleEn": "Shoshanas Yaakov - Rabbi Shaul Yedidya of Modzitz",
+   "artistIds": [
+    "shaul-yedidya-taub"
+   ],
+   "albumId": null,
+   "categories": [
+    "modzitz",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "j2qrc17Ko_8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Rabbi Shaul Yedidya of Modzitz - Shoshanas Yaakov - רבי שאול ידידיה ממודז'יץ - שושנת יעקב",
+    "ytChannel": "ItaliaShelYavan",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shaul-yedidya-taub-habeit-mishamayim-rabbi-shaul-yedidya-of-modzitz",
+   "title": "הבט משמים - האדמו\"ר ר' שאול ידידיה ממודז'יץ",
+   "titleEn": "Habeit Mishamayim - Rabbi Shaul Yedidya of Modzitz",
+   "artistIds": [
+    "shaul-yedidya-taub"
+   ],
+   "albumId": null,
+   "categories": [
+    "modzitz",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "Fc117ylPhgI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Rabbi Shaul Yedidya of Modzitz - Habeit Mishamayim - רבי שאול ידידיה ממודז'יץ - הבט משמים",
+    "ytChannel": "ItaliaShelYavan",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shaul-yedidya-taub-mizmor-shir-chanukas-rabbi-shaul-yedidya-of-modzitz",
+   "title": "מזמור שיר חנוכת - האדמו\"ר ר' שאול ידידיה ממודז'יץ",
+   "titleEn": "Mizmor Shir Chanukas - Rabbi Shaul Yedidya of Modzitz",
+   "artistIds": [
+    "shaul-yedidya-taub"
+   ],
+   "albumId": null,
+   "categories": [
+    "modzitz",
+    "nigunim"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "DqapBFNejE0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Rabbi Shaul Yedidya of Modzitz - Mizmor Shir Chanukas - רבי שאול ידידיה ממודז'יץ - מזמור שיר חנוכת",
+    "ytChannel": "ItaliaShelYavan",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yoeli-davidovich-banim-atem-lelov-niggun",
+   "title": "בנים אתם (ניגון לעלוב)",
+   "titleEn": "Banim Atem (Lelov Niggun)",
+   "artistIds": [
+    "yoeli-davidovich",
+    "ahrele-samet",
+    "malchus-choir",
+    "chasidimlach-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "YEJe_eXC2JU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "בנים אתם - יואלי דוידוביץ מארח את אהרל'ה סמט, מקהלת מלכות, חסידימלעך Banim Atem - Yoeli Davidovich I",
+    "ytChannel": "יואלי דוידוביץ - Yoeli Davidovich",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-dovid-weissmandl-nigun-gur-moshe-dovid-weissmandl-neshama-choir",
+   "title": "ניגון גור - משה דוד וייסמנדל ומקהלת נשמה",
+   "titleEn": "Nigun Gur - Moshe Dovid Weissmandl & Neshama Choir",
+   "artistIds": [
+    "moshe-dovid-weissmandl",
+    "neshama-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "7hNSGEbeCYM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ניגון גור - משה דוד וויסמנדל, מקהלת נשמה | melody gur - Moshe Duvid Weissmandl Neshama choir",
+    "ytChannel": "בחזית",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "michael-dushinsky-chassidic-niggun-rabbi-michael-dushinsky",
+   "title": "ניגון חסידי - הרב מיכאל דושינסקי",
+   "titleEn": "Chassidic Niggun - Rabbi Michael Dushinsky",
+   "artistIds": [
+    "michael-dushinsky"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "tozysvVtySg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "03  Chassidic niggun by R. Michael Dushinsky",
+    "ytChannel": "Rabbi Michael Dushinsky",
+    "checkedAt": "2026-12-02"
+   }
+  }
+ ],
+ "playlists": [
+  {
+   "id": "courts-nigunim-chabad",
+   "title": "ניגוני חב\"ד",
+   "description": "ניגוני חב\"ד נבחרים - ניגוני הרבי והרביים, הבינוני, צמאה לך נפשי, ניגוני הקפות ועוד, בביצוע הרבי ומנגנים חב\"דיים.",
+   "songIds": [
+    "chabad-rebbe-niggun-simcha-the-lubavitcher-rebbe",
+    "chabad-rebbe-niggun-beinoni-rebbe-rayatz",
+    "chabad-rebbe-tzama-lecha-nafshi-the-lubavitcher-rebbe",
+    "chabad-rebbe-niggunim-of-the-rebbeim-daled-bavos",
+    "chabad-rebbe-yehi-shem-hashem-chabad-niggun",
+    "chabad-rebbe-niggun-rostov-chabad",
+    "nemuel-harosh-niggun-beinoni-nemuel-harosh",
+    "avrami-feldman-anim-zemirot-chabad-acoustic",
+    "gershon-wachtel-tzama-lecha-nafshi",
+    "mezamrim-choir-tzamah-lecha-nafshi-chabad",
+    "yosef-moshe-kahana-niggun-hakafos-chabad",
+    "moshe-laufer-nigun-simcha-chabad",
+    "yoel-roth-chabad-niggun-the-beinoni"
+   ]
+  },
+  {
+   "id": "courts-nigunim-shabbat-courts",
+   "title": "ניגוני חצרות לשבת",
+   "description": "זמירות ניגונים מחצרות החסידים לשבת - בעלזא, ויז'ניץ, באבוב ומודזיץ - לשולחן השבת ולקומזיץ.",
+   "songIds": [
+    "belz-chassidim-meein-olam-haba-belz",
+    "belz-chassidim-mizmor-shir-belz",
+    "belz-chassidim-kadshenu-belz",
+    "belz-chassidim-ma-yedidus-belz",
+    "belz-chassidim-yismechu-belz",
+    "belz-chassidim-baruch-kel-elyon-belz",
+    "belz-chassidim-belz-niggun-simcha-zemiros-shabbos-2",
+    "belz-chassidim-belz-niggun-simcha-veyizku",
+    "belz-chassidim-kel-mistater-belz",
+    "yaakov-kranz-kah-ribon-olam-vizhnitz",
+    "motty-steinmetz-nigun-vizhnitz",
+    "ahrele-samet-nigun-viznitz",
+    "freilach-band-niggun-bobov-lo-seivoishi",
+    "yaakov-kranz-modzitz-nigun-kumzitzer-rebbe"
+   ]
+  },
+  {
+   "id": "courts-nigunim-hasidic-dynasties",
+   "title": "ניגוני החצרות - מבחר",
+   "description": "ניגון מכל חצר - בעלזא, ויז'ניץ, באבוב, קרלין-סטולין, מודזיץ, לעלוב וגור - ניגונים חסידיים בביצוע זמרים ונגנים.",
+   "songIds": [
+    "shmueli-ungar-nigun-belz",
+    "motty-steinmetz-nigun-vizhnitz",
+    "hamenagnim-orchestra-niggun-vizhnitz",
+    "joey-newcomb-niggun-vizhnitz",
+    "ranenu-choir-nigun-ranenu-chasidim-vizhnitz-haifa-1979",
+    "malchus-choir-nigun-bobov",
+    "eitan-katz-stolin-karlin-nigun-live",
+    "mordechai-shapiro-karlin-nigun",
+    "yosef-moshe-kahana-niggun-hora-karlin",
+    "naftali-schnitzler-mazel-tov-karlin",
+    "shmueli-ungar-nigun-modzitz",
+    "belz-chassidim-nigun-modzits-belz",
+    "yoeli-davidovich-banim-atem-lelov-niggun",
+    "moshe-dovid-weissmandl-nigun-gur-moshe-dovid-weissmandl-neshama-choir",
+    "michael-dushinsky-chassidic-niggun-rabbi-michael-dushinsky"
+   ]
+  }
+ ]
+}
