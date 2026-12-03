@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-02T19:38:23",
+ "generatedAt": "2026-12-03T14:19:23",
  "catalog": "C:\\Users\\2222\\Pictures\\New folder\\data\\catalog.json",
- "total": 888,
+ "total": 1093,
  "counts": {
-  "ok": 854,
+  "ok": 1056,
   "weak": 10,
-  "unrecognized-channel": 20,
-  "suspicious": 4
+  "unrecognized-channel": 21,
+  "suspicious": 6
  },
  "rows": [
   {
@@ -202,6 +202,22 @@
    "reason": "only partial name 'modzitz' found in title"
   },
   {
+   "songId": "yisroel-williger-b-rosh-hashana",
+   "title": "בראש השנה",
+   "titleEn": "B'Rosh Hashana",
+   "artists": [
+    "ישראל וילינגר"
+   ],
+   "artistIds": [
+    "yisroel-williger"
+   ],
+   "youtubeId": "XlVJ5iItYsE",
+   "ytTitle": "B'Rosh Hashana",
+   "ytChannel": "Yerachmiel Begun & The Miami Boys Choir - Topic",
+   "level": "suspicious",
+   "reason": "credited artist not named; the video names: פרחי מיאמי (miami-boys-choir), ירחמיאל בגון (yerachmiel-begun)"
+  },
+  {
    "songId": "michoel-pruzansky-shuvi",
    "title": "שובי",
    "titleEn": "Shuvi",
@@ -342,8 +358,8 @@
    "youtubeId": "jSn8BQqlTH4",
    "ytTitle": "Watch Zusha Singing Meilech Kohn's \"Venahapoch Hu\" Lekovid Purim!",
    "ytChannel": "Simchasgram",
-   "level": "unrecognized-channel",
-   "reason": "credited artist not named, but the song title matches the video title; channel looks like a label/fan channel"
+   "level": "suspicious",
+   "reason": "credited artist not named; the video names: מיילך קאהן (meilech-kohn)"
   },
   {
    "songId": "eli-marcus-shabbat-medley-eli-marcus",
@@ -360,6 +376,38 @@
    "ytChannel": "Jewish Learning Institute",
    "level": "suspicious",
    "reason": "neither the credited artist nor the song title appear in the YouTube title/channel"
+  },
+  {
+   "songId": "yosef-moshe-kahana-lechayim-tish-sukkos-medley",
+   "title": "לחיים טיש סוכות - מחרוזת שירי סוכות חסידיים",
+   "titleEn": "Lechayim Tish Sukkos Medley",
+   "artists": [
+    "יוסף משה כהנא"
+   ],
+   "artistIds": [
+    "yosef-moshe-kahana"
+   ],
+   "youtubeId": "dMqb1JUqKEc",
+   "ytTitle": "לחיים טיש סוכות / שמחת בית השואבה - מחרוזת שירי סוכות חסידיים",
+   "ytChannel": "המומלצים!",
+   "level": "unrecognized-channel",
+   "reason": "credited artist not named, but the song title matches the video title; channel looks like a label/fan channel"
+  },
+  {
+   "songId": "shwekey-ki-hinei-kachomer-test",
+   "title": "כי הנה כחומר",
+   "titleEn": "Ki Hinei Kachomer Test",
+   "artists": [
+    "יעקב שוואקי"
+   ],
+   "artistIds": [
+    "shwekey"
+   ],
+   "youtubeId": "2j8AvdE7QQg",
+   "ytTitle": "Ki Hinei Kachomer",
+   "ytChannel": "Rabbi Shmulik Moscowitz",
+   "level": "unrecognized-channel",
+   "reason": "credited artist not named, but the song title matches the video title; channel looks like a label/fan channel"
   },
   {
    "songId": "david-werdyger-mimkomcha-malkeinu",
@@ -567,6 +615,24 @@
    ]
   },
   {
+   "songId": "yiddish-nachas-choir-mayim-rabim-vocal-version",
+   "artists": [
+    "מקהלת יידיש נחת"
+   ],
+   "alsoNames": [
+    "אידיש נחת (yiddish-nachas)"
+   ]
+  },
+  {
+   "songId": "yiddish-nachas-nachamu-nachamu",
+   "artists": [
+    "אידיש נחת"
+   ],
+   "alsoNames": [
+    "מקהלת יידיש נחת (yiddish-nachas-choir)"
+   ]
+  },
+  {
    "songId": "mbd-ashreinu-mbd",
    "artists": [
     "מרדכי בן דוד"
@@ -591,6 +657,15 @@
    ],
    "alsoNames": [
     "איצי וולדנר (yitzy-waldner)"
+   ]
+  },
+  {
+   "songId": "fried-chanukah-overture",
+   "artists": [
+    "אברהם פריד"
+   ],
+   "alsoNames": [
+    "תזמורת נשמה (neshoma-orchestra)"
    ]
   },
   {

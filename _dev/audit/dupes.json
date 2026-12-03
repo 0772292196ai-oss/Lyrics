@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T19:38:15",
+ "generatedAt": "2026-12-03T14:11:36",
  "summary": {
-  "artistClusters": 3,
-  "artistClustersHigh": 0,
+  "artistClusters": 5,
+  "artistClustersHigh": 1,
   "idConflicts": 0,
-  "songClusters": 21,
-  "sameVideoMultiSource": 5,
+  "songClusters": 25,
+  "sameVideoMultiSource": 8,
   "albumDupes": 0,
   "playlistDupes": 3
  },
@@ -42,6 +42,28 @@
     "yingerlich"
    ],
    "canonical": "yingerlich-choir"
+  },
+  {
+   "members": [
+    "bobov-chassidim",
+    "bobov-choir"
+   ],
+   "confidence": "high",
+   "shared": [
+    "bobover"
+   ],
+   "canonical": "bobov-choir"
+  },
+  {
+   "members": [
+    "avi-piamenta",
+    "yossi-piamenta"
+   ],
+   "confidence": "medium",
+   "shared": [
+    "פיאמנטה"
+   ],
+   "canonical": "avi-piamenta"
   }
  ],
  "artistIdConflicts": [],
@@ -163,6 +185,78 @@
      "channel": "Jewish Channel",
      "officialChannel": false,
      "title": "ניגון שמחה - בעלזא (זמירות שבת 2)"
+    }
+   ]
+  },
+  {
+   "canonical": "pirchei-yerushalayim-choir-pirchei-yerushalayim",
+   "canonicalYoutubeId": "e1bz6Fkv45Q",
+   "items": [
+    {
+     "songId": "pirchei-yerushalayim-choir-pirchei-yerushalayim",
+     "youtubeId": "e1bz6Fkv45Q",
+     "kind": "kids",
+     "src": "catalog",
+     "channel": "JewishLife",
+     "officialChannel": false,
+     "title": "פרחי ירושלים"
+    },
+    {
+     "songId": "expand-groups.tsv:49",
+     "youtubeId": "ig9TpHyKWyY",
+     "kind": "kids",
+     "src": "spec:expand-groups.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "פרחי ירושלים"
+    }
+   ]
+  },
+  {
+   "canonical": "ari-hill-sukkah-le-video",
+   "canonicalYoutubeId": "QjQcbeqONrw",
+   "items": [
+    {
+     "songId": "ari-hill-sukkah-le-video",
+     "youtubeId": "QjQcbeqONrw",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "ארי היל | Ari Hill",
+     "officialChannel": true,
+     "title": "סוכל'ה (קליפ)"
+    },
+    {
+     "songId": "expand-us.tsv:3",
+     "youtubeId": "-fs__I28MdA",
+     "kind": "studio",
+     "src": "spec:expand-us.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "סוכל'ה"
+    }
+   ]
+  },
+  {
+   "canonical": "shwekey-im-eshkachech-yerushalayim",
+   "canonicalYoutubeId": "S_qCXuA78gQ",
+   "items": [
+    {
+     "songId": "shwekey-im-eshkachech-yerushalayim",
+     "youtubeId": "S_qCXuA78gQ",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "ארז הראל - צילום ועריכת וידאו",
+     "officialChannel": false,
+     "title": "אם אשכחך ירושלים"
+    },
+    {
+     "songId": "kids-choirs.tsv:132",
+     "youtubeId": "rdiX7llxrZI",
+     "kind": "studio",
+     "src": "spec:kids-choirs.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "אם אשכחך ירושלים"
     }
    ]
   },
@@ -458,6 +552,30 @@
    ]
   },
   {
+   "canonical": "miami-boys-choir-od-yeshama",
+   "canonicalYoutubeId": "5udRM88bqis",
+   "items": [
+    {
+     "songId": "miami-boys-choir-od-yeshama",
+     "youtubeId": "5udRM88bqis",
+     "kind": "kids",
+     "src": "catalog",
+     "channel": "The Miami Boys Choir - Topic",
+     "officialChannel": true,
+     "title": "עוד ישמע"
+    },
+    {
+     "songId": "kids-choirs.tsv:14",
+     "youtubeId": "CFfgLHat6ys",
+     "kind": "kids",
+     "src": "spec:kids-choirs.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "עוד ישמע"
+    }
+   ]
+  },
+  {
    "canonical": "miami-boys-choir-light-up-the-nights",
    "canonicalYoutubeId": "MxacREIhVwY",
    "items": [
@@ -579,6 +697,26 @@
   }
  ],
  "sameVideo": {
+  "3DBkn02-NTM": [
+   "catalog:sruly-green-bekitcha",
+   "shard:expand-israeli:sruly-green-bekitcha",
+   "shard:expand-us:sruly-green-bekitcha",
+   "spec:expand-israeli.tsv:expand-israeli.tsv:57",
+   "spec:expand-us.tsv:expand-us.tsv:10"
+  ],
+  "xLi2TFXqJU8": [
+   "catalog:lipa-schmeltzer-i-need-my-afikoman",
+   "shard:expand-us:lipa-schmeltzer-i-need-my-afikoman",
+   "shard:songs3:lipa-schmeltzer-i-need-my-afikoman",
+   "spec:expand-us.tsv:expand-us.tsv:12",
+   "spec:songs3.tsv:songs3.tsv:21"
+  ],
+  "uT2_I2RzQgs": [
+   "catalog:yeshiva-boys-choir-ilon",
+   "shard:expand-us:yeshiva-boys-choir-ilon",
+   "spec:expand-us.tsv:expand-us.tsv:19",
+   "spec:kids-choirs.tsv:kids-choirs.tsv:67"
+  ],
   "7TN7NJJy8l8": [
    "catalog:beri-weber-mechadesh",
    "shard:hasidic-pop-us:beri-weber-mechadesh",
@@ -597,7 +735,7 @@
    "catalog:malchus-choir-latkes-nacht",
    "shard:kids-choirs:malchus-choir-latkes-nacht",
    "shard:new-releases:malchus-choir-latkes-nacht-chanukah-medley",
-   "spec:kids-choirs.tsv:kids-choirs.tsv:58",
+   "spec:kids-choirs.tsv:kids-choirs.tsv:108",
    "spec:new-releases.tsv:new-releases.tsv:40"
   ],
   "w5adXAmJUow": [
