@@ -14,7 +14,7 @@ import * as P3 from './ui/pages3.js';
 
 const view = $('#view');
 const navItems = [['בית', '#/'], ['שירים', '#/songs'], ['זמרים', '#/artists'], ['אלבומים', '#/albums'], ['פלייליסטים', '#/playlists']];
-const moreItems = [['קטגוריות', '#/browse'], ['מועדפים', '#/favorites'], ['היסטוריה', '#/history'], ['הפלייליסטים שלי', '#/my'], ['הוספת שיר', '#/add'], ['הגדרות', '#/settings'], ['אודות', '#/about']];
+const moreItems = [['מועדים', '#/zmanim'], ['קטגוריות', '#/browse'], ['מועדפים', '#/favorites'], ['היסטוריה', '#/history'], ['הפלייליסטים שלי', '#/my'], ['הוספת שיר', '#/add'], ['הגדרות', '#/settings'], ['אודות', '#/about']];
 
 function applySettings() {
   const st = S.settings(), r = document.documentElement;
@@ -111,7 +111,7 @@ async function main() {
   Pl.init();
   const R = registerRoute;
   R('/', P1.home); R('/songs', P1.songsPage); R('/search', P1.searchPage); R('/artists', P1.artistsPage); R('/albums', P1.albumsPage);
-  R('/playlists', P1.playlistsPage); R('/browse', P1.browseIndex); R('/browse/:id', P1.browsePage); R('/favorites', P1.favoritesPage); R('/history', P1.historyPage);
+  R('/playlists', P1.playlistsPage); R('/zmanim', P1.zmanimPage); R('/browse', P1.browseIndex); R('/browse/:id', P1.browsePage); R('/favorites', P1.favoritesPage); R('/history', P1.historyPage);
   R('/song/:id', P2.songPage); R('/artist/:id', P2.artistPage); R('/album/:id', P2.albumPage); R('/playlist/:id', P2.playlistPage);
   R('/my', P2.myIndex); R('/my/:id', P2.myPage); R('/add', P3.addPage); R('/about', P3.aboutPage); R('/settings', P3.settingsPage);
   setNotFound(() => P1.notFound());

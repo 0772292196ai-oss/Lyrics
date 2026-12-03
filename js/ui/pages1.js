@@ -3,18 +3,56 @@ import * as S from '../store.js';
 import { C, KIND, GROUP, artistSongs, catSongs } from '../catalog.js';
 import { search } from '../search.js';
 import { navigate } from '../router.js';
+import { currentSeasons, SEASONS } from '../seasons.js';
 import { section, songCard, songList, artistCard, albumCard, playlistCard, catCard, crumbs, empty, playButtons, href, pic, catArt, nSongs, nArtists, nAlbums } from './common.js';
 
 export const pageHead = (cr, title, sub, actions) => h('div', {}, cr && crumbs(cr), h('div', { class: 'page-head' }, h('div', {}, h('h1', {}, title), sub && h('p', { class: 'muted' }, sub)), actions));
 const byNew = (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || (b.year || 0) - (a.year || 0);
 
+const plIds = (id) => { const p = C.by.pl.get(id); return p ? (p.songIds || []).filter((i) => C.by.song.has(i)) : []; };
+// seasonal strip (current / approaching holiday) + chips for every season; the strip is hidden when its playlist is missing
+function seasonBlocks() {
+  const cur = currentSeasons(), on = new Set(cur.map((z) => z.id));
+  const z = cur.find((x) => plIds(x.playlist).length >= 3);
+  let strip = null;
+  if (z) {
+    const ids = plIds(z.playlist), shown = ids.slice(0, 12).map((i) => C.by.song.get(i)), s = SEASONS.find((x) => x.id === z.id);
+    strip = h('section', { class: 'season-strip', 'aria-labelledby': 'season-h' },
+      h('div', { class: 'season-head' }, h('div', {}, h('h2', { id: 'season-h' }, z.greeting), h('p', { class: 'season-status' }, z.status)), playButtons(ids)),
+      h('div', { class: 'grid' }, shown.map((x) => songCard(x, { list: ids }))),
+      h('a', { class: 'u', href: href.pl(z.playlist) }, s ? s.allLabel : 'לכל השירים'));
+  }
+  const chips = h('nav', { class: 'chips season-chips', 'aria-label': 'מועדים' },
+    SEASONS.filter((x) => plIds(x.playlist).length >= 3).map((x) => h('a', { class: 'chip' + (on.has(x.id) ? ' on' : ''), href: href.pl(x.playlist) }, x.name)),
+    h('a', { class: 'chip', href: '#/zmanim' }, 'כל המועדים ›'));
+  return { strip, chips };
+}
+export function zmanimPage() {
+  const now = new Map(currentSeasons().map((z) => [z.id, z]));
+  const list = h('div', { class: 'season-list' });
+  for (const s of SEASONS) {
+    const p = C.by.pl.get(s.playlist), ids = plIds(s.playlist), z = now.get(s.id);
+    list.append(h('article', { class: 'season-item', 'aria-labelledby': 'z-' + s.id },
+      ids.length >= 3 ? playlistCard(p) : null,
+      h('div', { class: 'season-info' },
+        h('h2', { id: 'z-' + s.id }, s.name, z && h('span', { class: 'tag' }, z.active ? 'עכשיו' : 'מתקרב')),
+        h('p', {}, s.desc),
+        h('p', { class: 'muted' }, ids.length >= 3 ? nSongs(ids.length) : 'עדיין אין מספיק שירים — בקרוב'),
+        ids.length >= 3 ? [playButtons(ids), h('a', { class: 'u', href: href.pl(s.playlist) }, s.allLabel)] : null)));
+  }
+  return { title: 'מועדים', desc: 'שירים לכל חג ומועד: חנוכה, פורים, פסח, שבועות, סוכות, הימים הנוראים, שבת וימי הספירה.', el: h('div', {}, pageHead([['בית', '#/'], ['מועדים']], 'מועדים', 'שירים לכל חג ומועד, גם מחוץ לעונה'), list) };
+}
+
 export function home() {
   const root = h('div', {});
+  const sb = seasonBlocks();
+  if (sb.strip) root.append(sb.strip);
   const inp = h('input', { type: 'search', placeholder: 'חפשו שיר, זמר או אלבום', 'aria-label': 'חיפוש' });
   root.append(h('section', { class: 'hero' + (S.imgMode() === 'off' ? ' plain' : '') }, S.imgMode() !== 'off' && pic('assets/img/hero-home.jpg', { w: 1600, h: 640, eager: true, cls: 'hero-bg' }),
     h('h1', {}, 'מוזיקה חסידית וחרדית, מסודר ונקי'),
     h('p', { class: 'muted' }, `${C.songs.length} שירים · ${C.artists.length} זמרים · בלי פרסומות ובלי הפרעות`),
     h('form', { onsubmit: (e) => { e.preventDefault(); if (inp.value.trim()) location.hash = '#/search?q=' + encodeURIComponent(inp.value.trim()); } }, inp, h('button', { class: 'btn primary', type: 'submit' }, 'חיפוש'))));
+  root.append(sb.chips);
   const hist = S.get('hist', []).map((id) => C.by.song.get(id)).filter(Boolean).slice(0, 6);
   if (hist.length) root.append(section('המשך להאזין', h('div', { class: 'grid' }, hist.map((s) => songCard(s, { list: hist.map((x) => x.id) }))), ['#/history', 'כל ההיסטוריה']));
   const fresh = [...C.songs].sort(byNew).slice(0, 8);

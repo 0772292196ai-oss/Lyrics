@@ -83,3 +83,18 @@ kbd{background:var(--surface-2);border:1px solid var(--line);border-radius:6px;p
 .bar-info .t>div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar-info .t{max-width:100%}
 .q-list a small{font-size:var(--t-xs)}
+
+/* seasons (home strip, chips, #/zmanim) */
+.season-strip{margin-bottom:var(--s5);padding:var(--s4);border:1px solid var(--accent);border-radius:var(--r-lg);background:linear-gradient(135deg,var(--accent-soft),var(--surface))}
+.season-head{display:flex;gap:var(--s3);align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:var(--s3)}
+.season-head h2{margin:0;color:var(--accent-text)}
+.season-status{margin:4px 0 0;font-weight:500}
+.season-strip>.u{display:inline-block;margin-top:var(--s3)}
+.season-chips{margin-bottom:var(--s5)}
+.season-list{display:grid;gap:var(--s4)}
+.season-item{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:var(--s4);align-items:start;padding:var(--s3);background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md)}
+.season-item:not(:has(.card)){grid-template-columns:1fr}
+.season-info{display:flex;flex-direction:column;gap:var(--s2);align-items:flex-start}
+.season-info h2,.season-info p{margin:0}
+.season-info h2 .tag{margin-inline-start:var(--s2);background:var(--accent-soft);color:var(--accent-text)}
+@media (max-width:640px){.season-strip{padding:var(--s3)}.season-item{grid-template-columns:1fr}}
