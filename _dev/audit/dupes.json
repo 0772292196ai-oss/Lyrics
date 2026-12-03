@@ -1,47 +1,50 @@
 {
- "generatedAt": "2026-12-02T19:21:10",
+ "generatedAt": "2026-12-02T19:38:15",
  "summary": {
-  "artistClusters": 2,
-  "artistClustersHigh": 2,
-  "idConflicts": 1,
-  "songClusters": 17,
-  "sameVideoMultiSource": 3,
+  "artistClusters": 3,
+  "artistClustersHigh": 0,
+  "idConflicts": 0,
+  "songClusters": 21,
+  "sameVideoMultiSource": 5,
   "albumDupes": 0,
   "playlistDupes": 3
  },
  "artists": [
   {
    "members": [
-    "motty-vizel",
-    "motty-weisz"
+    "shwekey",
+    "yosef-chaim-shwekey"
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "shared": [
-    "ויזל מוטי",
-    "מוטי ויזל"
+    "shweky"
    ],
-   "canonical": "motty-vizel"
+   "canonical": "shwekey"
   },
   {
    "members": [
-    "baruch-vizel",
-    "baruch-weisel"
+    "yehuda-green",
+    "yossi-green"
    ],
-   "confidence": "high",
+   "confidence": "medium",
    "shared": [
-    "ברוכ ויזל"
+    "green"
    ],
-   "canonical": "baruch-vizel"
+   "canonical": "yehuda-green"
+  },
+  {
+   "members": [
+    "yingerlich-choir",
+    "zingerlich-choir"
+   ],
+   "confidence": "medium",
+   "shared": [
+    "yingerlich"
+   ],
+   "canonical": "yingerlich-choir"
   }
  ],
- "artistIdConflicts": [
-  [
-   "freilach-band",
-   "פריילעך בנד",
-   "להקת פריילאך",
-   "spec:holidays-shabbat-wedding.artists.tsv"
-  ]
- ],
+ "artistIdConflicts": [],
  "songs": [
   {
    "canonical": "benny-friedman-yesh-tikvah-track",
@@ -64,6 +67,30 @@
      "channel": "MostlyMusicVideos",
      "officialChannel": false,
      "title": "יש תקווה"
+    }
+   ]
+  },
+  {
+   "canonical": "shwekey-yerushalayim-shwekey",
+   "canonicalYoutubeId": "-d4SKYPHbqo",
+   "items": [
+    {
+     "songId": "shwekey-yerushalayim-shwekey",
+     "youtubeId": "-d4SKYPHbqo",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Yaakov Shwekey - Topic",
+     "officialChannel": true,
+     "title": "ירושלים"
+    },
+    {
+     "songId": "shwekey-cry-no-more",
+     "youtubeId": "C7ruAmWfb4A",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Project Productions",
+     "officialChannel": false,
+     "title": "ירושלים (Cry No More)"
     }
    ]
   },
@@ -92,6 +119,30 @@
    ]
   },
   {
+   "canonical": "mbd-yerushalayim",
+   "canonicalYoutubeId": "guEjUZZJtYM",
+   "items": [
+    {
+     "songId": "mbd-yerushalayim",
+     "youtubeId": "guEjUZZJtYM",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Mordechai Ben David - Topic",
+     "officialChannel": true,
+     "title": "ירושלים"
+    },
+    {
+     "songId": "holidays-shabbat-wedding.tsv:157",
+     "youtubeId": "OIDKEWWbC1M",
+     "kind": "live",
+     "src": "spec:holidays-shabbat-wedding.tsv",
+     "channel": "",
+     "officialChannel": false,
+     "title": "ירושלים (קומזיץ)"
+    }
+   ]
+  },
+  {
    "canonical": "belz-chassidim-belz-niggun-simcha-veyizku",
    "canonicalYoutubeId": "vxrVacyyXrU",
    "items": [
@@ -116,30 +167,6 @@
    ]
   },
   {
-   "canonical": "shwekey-im-eshkachech-yerushalayim",
-   "canonicalYoutubeId": "S_qCXuA78gQ",
-   "items": [
-    {
-     "songId": "shwekey-im-eshkachech-yerushalayim",
-     "youtubeId": "S_qCXuA78gQ",
-     "kind": "studio",
-     "src": "catalog",
-     "channel": "ארז הראל - צילום ועריכת וידאו",
-     "officialChannel": false,
-     "title": "אם אשכחך ירושלים"
-    },
-    {
-     "songId": "holidays-shabbat-wedding.tsv:87",
-     "youtubeId": "WluKHsQjubk",
-     "kind": "studio",
-     "src": "spec:holidays-shabbat-wedding.tsv",
-     "channel": "",
-     "officialChannel": false,
-     "title": "אם אשכחך ירושלים"
-    }
-   ]
-  },
-  {
    "canonical": "shwekey-eishes-chayil-shenker",
    "canonicalYoutubeId": "1EuNo_74uDc",
    "items": [
@@ -160,6 +187,54 @@
      "channel": "Yaakov Shwekey - Topic",
      "officialChannel": true,
      "title": "אשת חיל (וולדנר)"
+    }
+   ]
+  },
+  {
+   "canonical": "abish-brodt-aderaba-feat-abish-brodt",
+   "canonicalYoutubeId": "JnTuxWPHHck",
+   "items": [
+    {
+     "songId": "abish-brodt-aderaba-feat-abish-brodt",
+     "youtubeId": "JnTuxWPHHck",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Yossi Green - Topic",
+     "officialChannel": true,
+     "title": "אדרבה (עם אביש ברודט)"
+    },
+    {
+     "songId": "abish-brodt-aderaba-abish-brodt",
+     "youtubeId": "9EfXR9_Nc3c",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Yossi Green Official",
+     "officialChannel": false,
+     "title": "אדרבה"
+    }
+   ]
+  },
+  {
+   "canonical": "uri-davidi-ani-chai-uri-davidi",
+   "canonicalYoutubeId": "v1STFA6PBs8",
+   "items": [
+    {
+     "songId": "uri-davidi-ani-chai-uri-davidi",
+     "youtubeId": "v1STFA6PBs8",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Uri Davidi אורי דוידי",
+     "officialChannel": true,
+     "title": "אני חי"
+    },
+    {
+     "songId": "uri-davidi-ani-chai-acapella",
+     "youtubeId": "cz0TomQRWMk",
+     "kind": "vocal",
+     "src": "catalog",
+     "channel": "Uri Davidi אורי דוידי",
+     "officialChannel": true,
+     "title": "אני חי (אקפלה)"
     }
    ]
   },
@@ -287,6 +362,78 @@
    ]
   },
   {
+   "canonical": "lipa-schmeltzer-oy-chanukah-live",
+   "canonicalYoutubeId": "nPT_R8pE9aM",
+   "items": [
+    {
+     "songId": "lipa-schmeltzer-oy-chanukah-live",
+     "youtubeId": "nPT_R8pE9aM",
+     "kind": "live",
+     "src": "catalog",
+     "channel": "Lipa Schmeltzer - Topic",
+     "officialChannel": true,
+     "title": "אוי חנוכה (בהופעה)"
+    },
+    {
+     "songId": "lipa-schmeltzer-oy-chanukah",
+     "youtubeId": "lhLRpJUGL54",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "SameachMusic",
+     "officialChannel": false,
+     "title": "אוי חנוכה"
+    }
+   ]
+  },
+  {
+   "canonical": "fried-shabbos-medley",
+   "canonicalYoutubeId": "cS7ZMt-IC8o",
+   "items": [
+    {
+     "songId": "fried-shabbos-medley",
+     "youtubeId": "cS7ZMt-IC8o",
+     "kind": "studio",
+     "src": "catalog",
+     "channel": "Avraham Fried - Topic",
+     "officialChannel": true,
+     "title": "מחרוזת שבת"
+    },
+    {
+     "songId": "fried-shabbat-medley",
+     "youtubeId": "QSGwsOY4Sms",
+     "kind": "live",
+     "src": "catalog",
+     "channel": "Chabad Telethon",
+     "officialChannel": false,
+     "title": "מחרוזת שבת"
+    }
+   ]
+  },
+  {
+   "canonical": "freilach-band-second-dance-medley-eli-marcus",
+   "canonicalYoutubeId": "M6us8q4LIAY",
+   "items": [
+    {
+     "songId": "freilach-band-second-dance-medley-eli-marcus",
+     "youtubeId": "M6us8q4LIAY",
+     "kind": "dance",
+     "src": "catalog",
+     "channel": "Freilach Band",
+     "officialChannel": true,
+     "title": "מחרוזת ריקוד שני (עם אלי מרקוס ומשוררים)"
+    },
+    {
+     "songId": "freilach-band-second-dance-medley-beri-weber",
+     "youtubeId": "enIBSFWh7Vk",
+     "kind": "dance",
+     "src": "catalog",
+     "channel": "Freilach Band",
+     "officialChannel": true,
+     "title": "מחרוזת ריקוד שני (עם בערי וובר ומקהלת ידידים)"
+    }
+   ]
+  },
+  {
    "canonical": "miami-boys-choir-the-simcha-song-live-1997",
    "canonicalYoutubeId": "8y0DQ3U1UlM",
    "items": [
@@ -383,26 +530,26 @@
    ]
   },
   {
-   "canonical": "dedi-graucher-sim-shalom",
-   "canonicalYoutubeId": "iccJbWL_JYI",
+   "canonical": "abie-rotenberg-yankel",
+   "canonicalYoutubeId": "M5vf3qLCK2g",
    "items": [
     {
-     "songId": "dedi-graucher-sim-shalom",
-     "youtubeId": "iccJbWL_JYI",
+     "songId": "abie-rotenberg-yankel",
+     "youtubeId": "M5vf3qLCK2g",
      "kind": "studio",
      "src": "catalog",
-     "channel": "גל פז - gal paz",
-     "officialChannel": false,
-     "title": "שים שלום"
+     "channel": "Abie Rotenberg - Topic",
+     "officialChannel": true,
+     "title": "Yankel"
     },
     {
-     "songId": "dedi-graucher-sim-shalom-2",
-     "youtubeId": "gZkwKt786pM",
+     "songId": "abie-rotenberg-yankel-two",
+     "youtubeId": "XDki6ZnIdcs",
      "kind": "studio",
-     "src": "shard:litvish-boidem-chazzanut",
-     "channel": "Drew Alyeshmerni",
-     "officialChannel": false,
-     "title": "שים שלום (2)"
+     "src": "catalog",
+     "channel": "Abie Rotenberg - Topic",
+     "officialChannel": true,
+     "title": "Yankel (2)"
     }
    ]
   },
@@ -429,54 +576,6 @@
      "title": "כל נדרי (עם יצחק פרלמן)"
     }
    ]
-  },
-  {
-   "canonical": "holidays-shabbat-wedding.tsv:83",
-   "canonicalYoutubeId": "cS7ZMt-IC8o",
-   "items": [
-    {
-     "songId": "holidays-shabbat-wedding.tsv:83",
-     "youtubeId": "cS7ZMt-IC8o",
-     "kind": "studio",
-     "src": "spec:holidays-shabbat-wedding.tsv",
-     "channel": "",
-     "officialChannel": false,
-     "title": "מחרוזת שבת"
-    },
-    {
-     "songId": "fried-shabbat-medley",
-     "youtubeId": "QSGwsOY4Sms",
-     "kind": "live",
-     "src": "catalog",
-     "channel": "Chabad Telethon",
-     "officialChannel": false,
-     "title": "מחרוזת שבת"
-    }
-   ]
-  },
-  {
-   "canonical": "holidays-shabbat-wedding.tsv:69",
-   "canonicalYoutubeId": "lhLRpJUGL54",
-   "items": [
-    {
-     "songId": "holidays-shabbat-wedding.tsv:69",
-     "youtubeId": "lhLRpJUGL54",
-     "kind": "studio",
-     "src": "spec:holidays-shabbat-wedding.tsv",
-     "channel": "",
-     "officialChannel": false,
-     "title": "אוי חנוכה"
-    },
-    {
-     "songId": "holidays-shabbat-wedding.tsv:70",
-     "youtubeId": "nPT_R8pE9aM",
-     "kind": "live",
-     "src": "spec:holidays-shabbat-wedding.tsv",
-     "channel": "",
-     "officialChannel": false,
-     "title": "אוי חנוכה (בהופעה)"
-    }
-   ]
   }
  ],
  "sameVideo": {
@@ -485,21 +584,35 @@
    "shard:hasidic-pop-us:beri-weber-mechadesh",
    "shard:new-releases:beri-weber-mechadesh",
    "spec:hasidic-pop-us.tsv:hasidic-pop-us.tsv:41",
-   "spec:new-releases.tsv:new-releases.tsv:20"
+   "spec:new-releases.tsv:new-releases.tsv:21"
   ],
-  "dX7y8fbahrU": [
-   "catalog:shwekey-shabbos",
-   "shard:new-releases:shwekey-shabbos",
-   "shard:songs2:shwekey-shabbos",
-   "spec:new-releases.tsv:new-releases.tsv:24",
-   "spec:songs2.tsv:songs2.tsv:33"
+  "__9BM009dzY": [
+   "catalog:dovy-meisels-haben-yakir",
+   "shard:israeli-haredi:dovy-meisels-haben-yakir",
+   "shard:new-releases:dovy-meisels-haben-yakir",
+   "spec:israeli-haredi.tsv:israeli-haredi.tsv:88",
+   "spec:new-releases.tsv:new-releases.tsv:30"
+  ],
+  "98zbfdwHEl4": [
+   "catalog:malchus-choir-latkes-nacht",
+   "shard:kids-choirs:malchus-choir-latkes-nacht",
+   "shard:new-releases:malchus-choir-latkes-nacht-chanukah-medley",
+   "spec:kids-choirs.tsv:kids-choirs.tsv:58",
+   "spec:new-releases.tsv:new-releases.tsv:40"
   ],
   "w5adXAmJUow": [
    "catalog:shwekey-all-week-shabbos",
    "shard:new-releases:shwekey-all-week-shabbos",
    "shard:songs2:shwekey-all-week-shabbos",
-   "spec:new-releases.tsv:new-releases.tsv:22",
+   "spec:new-releases.tsv:new-releases.tsv:23",
    "spec:songs2.tsv:songs2.tsv:35"
+  ],
+  "dX7y8fbahrU": [
+   "catalog:shwekey-shabbos",
+   "shard:new-releases:shwekey-shabbos",
+   "shard:songs2:shwekey-shabbos",
+   "spec:new-releases.tsv:new-releases.tsv:25",
+   "spec:songs2.tsv:songs2.tsv:33"
   ]
  },
  "albums": [],

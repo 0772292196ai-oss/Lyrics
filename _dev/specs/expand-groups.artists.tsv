@@ -1,0 +1,13 @@
+# expand-groups — new choirs / groups / orchestras / composers (id|name|nameEn|aliases|type|tags)
+shir-vshevach-choir|מקהלת שיר ושבח|Shir V'Shevach Boys Choir|שיר ושבח,Shir Vshevach,Shir V'Shevach,Shir V'shevach Boys Choir,Shir Vshevach Boys Choir|choir|kids,chassidic
+neginah-orchestra|תזמורת נגינה|Neginah Orchestra|נגינה,Neginah,The Neginah Orchestra and Singers,Neginah Orchestras|group|chassidic
+mona-rosenblum|מונה רוזנבלום|Mona Rosenblum|מונה,Mona,Moshe Mordechai Rosenblum,משה מרדכי רוזנבלום|composer|chassidic
+neshoma-orchestra|תזמורת נשמה|Neshoma Orchestra|תזמורת נשמה,Neshoma,Neshama Orchestra,The Neshoma Orchestra|group|chassidic
+yochi-briskman|יוחי בריסקמן|Yochi Briskman Orchestra|יוחי בריסקמן,Yochi Briskman,תזמורת יוחי בריסקמן,Yochi Briskman Orchestra|group|chassidic
+yanky-briskman|ינקי בריסקמן|Yanky Briskman|ינקי בריסקמן,יענקי בריסקמן,Yanky Briskman Orchestra,Yanky Briskman Productions|composer|chassidic
+vizhnitz-choir|מקהלת ויז'ניץ|Vizhnitz Choir|מקהלת ויזניץ,מקהלת ויז'ניץ,Viznitz Choir,Vizhnitz Choir|choir|chassidic
+yiddish-nachas-choir|מקהלת יידיש נחת|Yiddish Nachas Boys Choir|יידיש נחת,Yiddish Nachas,MK Studios,Moshy Kraus,Yiddish Nachas Boys Choir|choir|kids,chassidic
+pirchei-yerushalayim-choir|מקהלת פרחי ירושלים|Pirchei Yerushalayim Boys Choir|פרחי ירושלים,Pirchei Yerushalayim,Pirchei Yerushalaim,Yad Bezemer,יד בזמר,Jerusalem Boys Choir|choir|kids,yerushalayim
+jerusalem-cantors-choir|מקהלת החזנים הירושלמית|Jerusalem Cantors Choir|החזנים הירושלמית,Jerusalem Cantors Choir,Jerusalem Chazzanim Choir,Paul Salter|choir|chazzanut
+avremi-kershenbaum|החזן אבריימי קרשנבוים|Cantor Avremi Kershenbaum|אבריימי קרשנבוים,Avremi Kershenbaum,Avrumi Kershenbaum|solo|chazzanut
+dudi-knopfler|דודי קנופפלר|Dudi Knopfler|דודי קנופפלר,דודי קנופלר,Dudi Knopfler|solo|chassidic,contemporary

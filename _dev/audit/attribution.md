@@ -1,43 +1,49 @@
 # Attribution audit
 
-generated 2026-12-02T19:21:09 - 638 songs - rules: see docstring of tools/audit_attribution.py
+generated 2026-12-02T19:38:23 - 888 songs - rules: see docstring of tools/audit_attribution.py
 
 | level | songs |
 |---|---|
-| ok | 611 |
-| weak | 9 |
-| unrecognized-channel | 15 |
-| suspicious | 3 |
+| ok | 854 |
+| weak | 10 |
+| unrecognized-channel | 20 |
+| suspicious | 4 |
 
-## Suspicious - verify the credit by hand (fix artistIds or drop / blocklist the video) (3)
+## Suspicious - verify the credit by hand (fix artistIds or drop / blocklist the video) (4)
 
 | song id | title | credited | YouTube title | channel | youtubeId | reason |
 |---|---|---|---|---|---|---|
 | chassidei-breslov-rebbe-s-niggun-rebbe-nachman | ניגון הרבי (רבי נחמן) | חסידי ברסלב | Rebbe's Niggun | Rebbe Nachman - Topic | REdlbrGxK74 | neither the credited artist nor the song title appear in the YouTube title/channel |
-| shloime-dachs-nekom-avinu-malkeinu | אבינו מלכנו | שלומי דקס, בערי וובר | Nekom - Avinu Malkeinu \|  Mordechai Ben David \| Instrumental  Backing Track | all-playbacks Jewish Backing Tracks | 33mVTOGp4Js | credited artist not named; the video names: מרדכי בן דוד (mbd) |
-| moshe-yess-yismach-moshe | ישמח משה | משה יס | Yismach Moshe | Abie Rotenberg - Topic | pIDPj754G5c | credited artist not named; the video names: אבי רוטנברג (abie-rotenberg) |
+| yehuda-green-hashiveinu-yehuda-green | השיבנו | יהודה גרין | Hashiveinu | Release - Topic | ysqd-oz3FHM | neither the credited artist nor the song title appear in the YouTube title/channel |
+| eli-marcus-shabbat-medley-eli-marcus | מחרוזת שבת | אלי מרקוס | Shabbat Medley | Jewish Learning Institute | 0BRMmpBvGsY | neither the credited artist nor the song title appear in the YouTube title/channel |
+| yingerlich-choir-laasos-acapella | לעשות (אקפלה) | מקהלת ינגערליך | Laasos Acapella (Yingerlich) \| Simcha Jacoby \| לעשות" ווקאלי \| שמחה יעקבי" | Simcha Jacoby שמחה יעקבי | qA3v8PHLwsg | credited artist not named; the video names: שמחה ג'אקובי (simcha-jacoby) |
 
-## Unrecognized channel - title matches, channel is a label/fan/studio (15)
+## Unrecognized channel - title matches, channel is a label/fan/studio (20)
 
 | song id | title | credited | YouTube title | channel | youtubeId | reason |
 |---|---|---|---|---|---|---|
+| shwekey-cry-no-more | ירושלים (Cry No More) | יעקב שוואקי | ירושלים - שוואקי \| Cry No More - Official music video by Shwekey | Project Productions | C7ruAmWfb4A | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | chassidei-breslov-niggun-of-reb-mich-l-zlotchover | ניגון ר' מיכל מזלוטשוב | חסידי ברסלב | Niggun of Reb Mich'l Zlotchover | Rebbe Nachman - Topic | KlMA9sk4Q7M | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | michoel-pruzansky-shuvi | שובי | מיכאל פרוזנסקי | Shuvi | Release - Topic | EY__xWiQwzs | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | michoel-pruzansky-chitty-bum | Chitty Bum | מיכאל פרוזנסקי | Chitty Bum | Release - Topic | h-9abEAeQEY | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| boruch-sholom-blesofsky-bishvili-nivra-haolam | בשבילי נברא העולם | ברוך שלום בלסופסקי | Bishvili Nivra Haolam | Julie Geller - Topic | Vj6ihOpsKLQ | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| yehuda-green-days-are-coming | Days Are Coming | יהודה גרין | Days Are Coming | Release - Topic | wPbpeRMW91w | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| yehuda-green-mashiach-yehuda-green | Mashiach | יהודה גרין | Mashiach | Release - Topic | 3jhX6O8tcwI | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| yehuda-green-yehudas-nigun | Yehuda's Nigun | יהודה גרין | Yehuda’s Nigun | Release - Topic | dgMVCRIDedQ | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | fried-shalom-aleichem-fried | שלום עליכם | אברהם פריד | Shalom Aleichem by Fried | Shabbat.com | rGcbEEeJlYI | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
-| abie-rotenberg-shema-koleinu | שמע קולנו | אבי רוטנברג | Shema Koleinu by Dveykus | Amy Robinson Music | 6gNBCM8MJfc | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
-| moshe-yess-jewish-child | Jewish Child | משה יס | Jewish Child | yerachmiel ziegler | PEUP278RkDg | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
-| abie-rotenberg-hinei-kel-yeshuasi | הנה קל ישועתי | אבי רוטנברג | Hinei Kel Yeshuasi | aishelot | HlpwxnamTiU | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| zusha-venahapoch-hu | ונהפוך הוא | זושא | Watch Zusha Singing Meilech Kohn's "Venahapoch Hu" Lekovid Purim! | Simchasgram | jSn8BQqlTH4 | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | david-werdyger-mimkomcha-malkeinu | ממקומך מלכנו | החזן דוד ורדיגר | Werdyger Gerer - ממקומך מלכנו | Yechezkel Schatz | gD-9wD92Dns | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | david-werdyger-shir-hamaalos | שיר המעלות | החזן דוד ורדיגר | Werdyger Gerer - שיר המעלות | Yechezkel Schatz | _My2loJZTrM | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | david-werdyger-halelu | הללו | החזן דוד ורדיגר | Werdyger Gerer - הללו | Yechezkel Schatz | FdMdsON6w1A | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
-| david-werdyger-dovid-werdyger-sings-2010 | Chazan Dovid Werdyger Sings In 2010 | החזן דוד ורדיגר | Chazan Dovid Werdyger Sings In 2010 | JewishLife | Neha5M_S-a8 | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| david-werdyger-chazan-dovid-werdyger-sings-in-2010 | החזן דוד ורדיגר שר ב-2010 | החזן דוד ורדיגר | Chazan Dovid Werdyger Sings In 2010 | JewishLife | Neha5M_S-a8 | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| helfgot-ani-maamin-kinus-hashluchim | אני מאמין - כינוס השלוחים | החזן יצחק מאיר הלפגוט | Chazzan Helfgott - Ani Maamin At the Kinus Hashluchim Banquet | shiezoli | tkLLYB_kVLY | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
+| helfgot-sheyibone-kinus-hashluchim | שיבנה - כינוס השלוחים | החזן יצחק מאיר הלפגוט | Chazzan Helfgott - Sheyibone  At the Kinus Hashluchim Banquet | shiezoli | JO5-0bcLU40 | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | zusha-miracles | ניסים | זושא | Zusha - Miracles (Official Visualizer) | Zusha | GbhYlxLG_Hg | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | itzik-eshel-adon-haselichot | אדון הסליחות | איציק אשל, אבישי אשל | אדון הסליחות | Release - Topic | rqPAmBM9DUo | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | moshe-habusha-ani-ashir-lecha | אני אשיר לך | החזן משה חבושה | אני אשיר לך | Release - Topic | UDXWCYXrgqY | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 | moshe-habusha-shir-hashirim | שיר השירים | החזן משה חבושה | שיר השירים | Release - Topic | sWUibfZnYv8 | credited artist not named, but the song title matches the video title; channel looks like a label/fan channel |
 
-## Weak - only part of the artist name is present (9)
+## Weak - only part of the artist name is present (10)
 
 | song id | title | credited | YouTube title | channel | youtubeId | reason |
 |---|---|---|---|---|---|---|
@@ -50,14 +56,15 @@ generated 2026-12-02T19:21:09 - 638 songs - rules: see docstring of tools/audit_
 | shaul-yedidya-taub-shoshanas-yaakov-rabbi-shaul-yedidya-of-modzitz | שושנת יעקב - האדמו"ר ר' שאול ידידיה ממודז'יץ | האדמו"ר רבי שאול ידידיה ממודז'יץ | Rabbi Shaul Yedidya of Modzitz - Shoshanas Yaakov - רבי שאול ידידיה ממודז'יץ - שושנת יעקב | ItaliaShelYavan | j2qrc17Ko_8 | only partial name 'modzitz' found in title |
 | shaul-yedidya-taub-habeit-mishamayim-rabbi-shaul-yedidya-of-modzitz | הבט משמים - האדמו"ר ר' שאול ידידיה ממודז'יץ | האדמו"ר רבי שאול ידידיה ממודז'יץ | Rabbi Shaul Yedidya of Modzitz - Habeit Mishamayim - רבי שאול ידידיה ממודז'יץ - הבט משמים | ItaliaShelYavan | Fc117ylPhgI | only partial name 'modzitz' found in title |
 | shaul-yedidya-taub-mizmor-shir-chanukas-rabbi-shaul-yedidya-of-modzitz | מזמור שיר חנוכת - האדמו"ר ר' שאול ידידיה ממודז'יץ | האדמו"ר רבי שאול ידידיה ממודז'יץ | Rabbi Shaul Yedidya of Modzitz - Mizmor Shir Chanukas - רבי שאול ידידיה ממודז'יץ - מזמור שיר חנוכת | ItaliaShelYavan | DqapBFNejE0 | only partial name 'modzitz' found in title |
+| rosenblatt-kol-nidre-rosenblatt | כל נדרי | החזן יוסלה רוזנבלט | Josef Rosenblatt - Kol Nidre | Dead Tenors' Society | Fha6WfKLXy4 | only partial name 'rosenblatt' found in title |
 
 ## Possible missing co-artists (9) - credited artist matched only via channel while the title names others
 
 - shmueli-ungar-nigun-belz: credited שמילי אונגר; title also names חסידי בעלזא (belz-chassidim)
 - mbd-ashreinu-mbd: credited מרדכי בן דוד; title also names חסידי ברסלב (chassidei-breslov)
 - shwekey-eishes-chayil-shenker: credited יעקב שוואקי; title also names בן ציון שנקר (ben-zion-shenker)
+- shwekey-eishes-chayil-waldner: credited יעקב שוואקי; title also names איצי וולדנר (yitzy-waldner)
 - benny-friedman-layehudim-shenker-tune: credited בני פרידמן; title also names בן ציון שנקר (ben-zion-shenker)
-- benny-friedman-shehecheyanu-shwekey-tune: credited בני פרידמן; title also names יעקב שוואקי (shwekey)
 - shwekey-menucha-vesimcha-shenker: credited יעקב שוואקי; title also names בן ציון שנקר (ben-zion-shenker)
 - shwekey-ashorer-shira: credited יעקב שוואקי; title also names מקהלת שירה (shira-choir)
 - abie-rotenberg-in-memory-of-moshe-yess: credited אבי רוטנברג; title also names משה יס (moshe-yess)

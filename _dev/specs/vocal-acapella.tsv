@@ -1,41 +1,78 @@
 # vocal-acapella segment (kind=vocal). Format: ytid|title|titleEn|artistIds|categories|occasions|kind|year|albumId|featured
 # --- Yedidim / Shira / Mezamrim / Neimos / Zemiros / Yingerlich (US choirs) ---
 1DycPskTli0|ויגד משה (אקפלה)|Vayaged Moshe - Acapella|yumi-lowy,yedidim-choir|vocal,chassidic||vocal|2015
+# fan-upload
 ULm5kGIQnRc|ספור (אקפלה)|Sefor - Acapella|shira-choir|vocal,chassidic||vocal|2013
 _uLKWBXlwjg|מקהלת שירה בקלאסיקה ווקאלית|Shira Goes Classical - Vocal|shira-choir|vocal||vocal|
+# fan-upload
 qA3v8PHLwsg|לעשות (אקפלה)|Laasos - Acapella|yingerlich-choir|vocal,kids||vocal|
+# fan-upload
 adS0c_j-2rM|כי המצוה / וידבר משה (אקפלה)|Ki Hamitzva / Vaydeber Moshe - Acapella|yumi-lowy,mezamrim-choir|vocal,chassidic||vocal|2014
 # fan-upload
 IFeALIOk5as|וידבר משה - אקפלה|Vaydeber Moshe - Acappella|yoeli-falkowitz,neimos-choir|vocal,chassidic||vocal|
 # fan-upload
 2i_O9E0AyKQ|בשעה - אקפלה|B'shue - A Capella|yoeli-falkowitz,neimos-choir|vocal,chassidic||vocal|2011
+# fan-upload
 MA_POr7M8xk|תהיה רק עצמך - ווקאלי|Just Be Yourself - Vocal|fried,zemiros-choir|vocal,chassidic||vocal|
 # --- Malchus Choir ---
 xNwQ9PcuGcs|אין כאלוקינו - ווקאלי|Ein Keloheinu - Vocal|malchus-choir|vocal,chassidic||vocal|
 mabbPxz5mGY|א שבת אין מעזיבוז - ווקאלי|A Shabbos in Mezhibuzh - Vocal|malchus-choir|vocal,chassidic|shabbat|vocal|
 vOMmU2vUJQU|קבלת התורה - ווקאלי|Kabbalas HaTorah - Vocal|malchus-choir,zanvil-weinberger|vocal,chassidic|holidays|vocal|
+# fan-upload
 lj34ML0931o|מי שברך - ווקאלי|Mi Shebeirach - Vocal|malchus-choir|vocal,chassidic||vocal|
 yjD6vJEPhkE|שוכן עד - ווקאלי|Shochen Ad - Vocal|malchus-choir,benzi-klatzkin|vocal,chassidic||vocal|
 hUnUvMYl2kk|שיבנה - ווקאלי|Shivneh - Vocal|malchus-choir,zanvil-weinberger,chasidimlach-choir|vocal,chassidic||vocal|
 Zo6UTFEEWSc|אדיר - ווקאלי|Adir - Vocal|malchus-choir,dudi-kalish,meir-goldstein|vocal,chassidic||vocal|
 k89JnoRGJMY|נאך איין שבת - ווקאלי|Noch Ein Shabbos - Vocal|malchus-choir,baruch-vizel,motty-vizel|vocal,chassidic|shabbat|vocal|
+# fan-upload
 zL_Cb1If1K4|אמר רבי עקיבא - ווקאלי|Amar Rabbi Akiva - Vocal|malchus-choir,zanvil-weinberger|vocal,chassidic||vocal|
 Rfee22TYUcE|הומה ליבי - ווקאלי|Homa Libi - Vocal|malchus-choir,chasidimlach-choir,ari-kraus|vocal,chassidic||vocal|
 # --- Lev Tahor (acapella albums) ---
 4Q607WdbUS4|שומר ישראל|Shomer Yisroel|lev-tahor|vocal,litvish||vocal|2004|lev-tahor-lev-tahor-3
 TLXCH1DCDZE|ברוך הגבר|Baruch Hagever|lev-tahor|vocal,litvish||vocal|2004|lev-tahor-lev-tahor-3
-W__XQjSV67g|רחם|Rachem|lev-tahor|vocal,litvish||vocal|
+W__XQjSV67g|רחם|Rachem|lev-tahor|vocal,litvish||vocal|2012|lev-tahor-an-acapella-experience
 # --- Miami Boys Choir (acapella albums) ---
-aSTUAsQkcHU|זכרני|Zachreini|miami-boys-choir|vocal,kids||vocal||miami-boys-choir-around-the-campfire
-S5v1T3e0WLE|ברכת הבית|Birchas Habayis|miami-boys-choir|vocal,kids||vocal||miami-boys-choir-around-the-campfire
+aSTUAsQkcHU|זכרני|Zachreini|miami-boys-choir,yerachmiel-begun|vocal,kids||vocal||miami-boys-choir-around-the-campfire
+S5v1T3e0WLE|ברכת הבית|Birchas Habayis|miami-boys-choir,yerachmiel-begun|vocal,kids||vocal||miami-boys-choir-around-the-campfire
 # --- Yeshiva Boys Choir (Amein acapella album) ---
 uBGLEZCCH7U|אמן (אקפלה)|Amein - A Cappella|yeshiva-boys-choir|vocal,kids||vocal|2012|yeshiva-boys-choir-amein
 Tn6ki-8YxH8|מה אשיב (אקפלה)|Ma Ashiv - A Cappella|yeshiva-boys-choir|vocal,kids||vocal|2012|yeshiva-boys-choir-amein
 # --- Beri Weber ---
+# fan-upload
 2BiCfeex7ik|אשא עיני - אקפלה|Esa Einai - Acapella|beri-weber|vocal,contemporary||vocal|
+# fan-upload
 hn-zbRL6v7Y|ובנה ירושלים - אקפלה|Uvneh Yerushalayim - Acapella|beri-weber|vocal,contemporary|yerushalayim|vocal|
 # --- Israeli vocal ---
 WtUTsKafYJM|תנה בני לבך - ווקאלי|Teno Beni Libcho - Vocal|motty-steinmetz|vocal,chassidic||vocal|2024
-HXI3FQECxSw|קול דמי בניך - ווקאלי|Kol Dmei Bonecho - Vocal|motty-steinmetz|vocal,chassidic||vocal|2024
-tiR9gVaDSAI|מוטי שטיינמץ - אקפלה עם מקהלת מלכות|Motty Steinmetz - A Cappella with Malchut Choir|motty-steinmetz,malchus-choir|vocal,chassidic||vocal|
+# fan-upload
+tiR9gVaDSAI|יהא רעווא - ווקאלי עם מקהלת מלכות|Yehei Raava - Vocal with Malchus Choir|motty-steinmetz,malchus-choir|vocal,chassidic||vocal|
 hbw3tV3N6oQ|נחמה - ווקאלי|Nechama - Vocal|pini-einhorn|vocal,chassidic||vocal|
+# --- batch 2 ---
+pkNU8fHJfr4|לא עליך|Lo Alecha|lev-tahor|vocal,litvish||vocal|2004|lev-tahor-lev-tahor-3
+dmoM3pdWW3E|שמע קולנו|Shema Koleinu|lev-tahor|vocal,litvish||vocal|2004|lev-tahor-lev-tahor-3
+9cG8dD1yU2o|ידיד נפש|Yedid Nefesh|lev-tahor|vocal,litvish|shabbat|vocal|2004|lev-tahor-lev-tahor-3
+OmixgCWB2YE|יהי שלום|Yehi Shalom|lev-tahor|vocal,litvish||vocal|2004|lev-tahor-lev-tahor-3
+9vrWakY2Z-w|ימאמאי|Yamamai|lev-tahor|vocal,litvish||vocal|2004|lev-tahor-lev-tahor-3
+oKKw1sCJHk0|דאגה מנין|Da'agah Minayin|lev-tahor,yossi-green|vocal,litvish||vocal|2004|lev-tahor-lev-tahor-3
+xLwC_EjcX2U|שירו למלך|Shiru Lamelech|lev-tahor|vocal,litvish||vocal|2012|lev-tahor-an-acapella-experience
+0Rr66vgnPXw|לולי האמנתי|Lulei He'emanti|lev-tahor|vocal,litvish||vocal|
+Vkamg7_C-PY|יעלה|Yaaleh|miami-boys-choir,yerachmiel-begun|vocal,kids||vocal||miami-boys-choir-around-the-campfire
+NgVgzts4KDo|ואהבת|V'ahavta|miami-boys-choir,yerachmiel-begun|vocal,kids||vocal||miami-boys-choir-around-the-campfire
+HsCngH9rHbo|יבוא|Yavo|miami-boys-choir|vocal,kids||vocal|2020|miami-boys-choir-yavo-acapella
+V5ZsPMKHqiQ|מעם השם|Meim Hashem|miami-boys-choir|vocal,kids||vocal|2020|miami-boys-choir-yavo-acapella
+KovnWFrIJWE|גלה|Galeh|miami-boys-choir|vocal,kids||vocal|2020|miami-boys-choir-yavo-acapella
+kSnVG4Sksvk|בעבור|Baavur|miami-boys-choir|vocal,kids||vocal|2020|miami-boys-choir-yavo-acapella
+IOhHDQp6zAo|טוב - ווקאלי|Tov - Vocal|yeshiva-boys-choir|vocal,kids||vocal|
+0A6BJUSkZzA|הקידוש של בערי - אקפלה|Beri's Kiddush - Acapella|beri-weber|vocal,contemporary|shabbat|vocal|2018
+ymAVfwOlBLM|גיט שבת 3 - אקפלה|Git Shabbos 3 - Acapella|beri-weber|vocal,contemporary|shabbat|vocal|2018
+NxAgdIPiIyA|איפה כולם - ווקאלי|Eifo Kulam - Acapella|beri-weber|vocal,contemporary||vocal|
+7dGLzOxXRm4|גזאנגען - אקפלה|GASangen - Acappella|zemiros-choir|vocal,chassidic||vocal|
+# fan-upload
+35oNADPChc0|יואל פלקוביץ ומקהלת מזמרים - אקפלה|Yoel Falkowitz & Mezamrim Choir - Acapella|yoeli-falkowitz,mezamrim-choir|vocal,chassidic||vocal|2014
+RG8AyH1G1YA|שמני כחותם - ווקאלי|Simeni Kachotam - Vocal|motty-steinmetz,nerenah-choir|vocal,chassidic||vocal|
+# --- batch 3 ---
+w9ZTtSEGS6A|שבת בגילה|Shabbos in Gilo|lev-tahor|vocal,litvish|shabbat|vocal|2012|lev-tahor-an-acapella-experience
+QmCl6IwVoUw|ירעם הים (אקפלה)|Yiram - A Cappella|yeshiva-boys-choir|vocal,kids||vocal|2012|yeshiva-boys-choir-amein
+njhLc91mm3s|אדיר (אקפלה)|Adir - Acapella|miami-boys-choir|vocal,kids||vocal|2020|miami-boys-choir-yavo-acapella
+# fan-upload
+DqlRTqsaAsI|שיר המעלות - אקפלה|Shir Hamaalos - Acappella|shira-choir,levy-falkowitz|vocal,chassidic||vocal|
