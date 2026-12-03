@@ -1,0 +1,236 @@
+﻿[
+    {
+        "file":  "cat-boidem.jpg",
+        "purpose":  "עטיפת קטגוריה: בוידעם/נוסטלגיה",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-boidem)",
+        "width":  640,
+        "height":  360,
+        "bytes":  26995,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-breslov.jpg",
+        "purpose":  "עטיפת קטגוריה: ברסלב",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-breslov)",
+        "width":  640,
+        "height":  360,
+        "bytes":  23638,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-chabad.jpg",
+        "purpose":  "עטיפת קטגוריה: חב\"ד",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-chabad)",
+        "width":  640,
+        "height":  360,
+        "bytes":  20931,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-chanukah.jpg",
+        "purpose":  "עטיפת קטגוריה: חנוכה",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-chanukah)",
+        "width":  640,
+        "height":  360,
+        "bytes":  16921,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-chassidic.jpg",
+        "purpose":  "עטיפת קטגוריה: חסידי",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-chassidic)",
+        "width":  640,
+        "height":  360,
+        "bytes":  27924,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-chazzanut.jpg",
+        "purpose":  "עטיפת קטגוריה: חזנות",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-chazzanut)",
+        "width":  640,
+        "height":  360,
+        "bytes":  43077,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-contemporary.jpg",
+        "purpose":  "עטיפת קטגוריה: עכשווי",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-contemporary)",
+        "width":  640,
+        "height":  360,
+        "bytes":  22156,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-holidays.jpg",
+        "purpose":  "עטיפת קטגוריה: חגים",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-holidays)",
+        "width":  640,
+        "height":  360,
+        "bytes":  21980,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-kids.jpg",
+        "purpose":  "עטיפת קטגוריה: ילדים",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-kids)",
+        "width":  640,
+        "height":  360,
+        "bytes":  26997,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-kumzitz.jpg",
+        "purpose":  "עטיפת קטגוריה: קומזיץ",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-kumzitz)",
+        "width":  640,
+        "height":  360,
+        "bytes":  23487,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-litvish.jpg",
+        "purpose":  "עטיפת קטגוריה: ליטאי",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-litvish)",
+        "width":  640,
+        "height":  360,
+        "bytes":  22239,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-modzitz.jpg",
+        "purpose":  "עטיפת קטגוריה: מודז\u0027יץ",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-modzitz)",
+        "width":  640,
+        "height":  360,
+        "bytes":  36498,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-nigunim.jpg",
+        "purpose":  "עטיפת קטגוריה: ניגונים",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-nigunim)",
+        "width":  640,
+        "height":  360,
+        "bytes":  35123,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-sephardi.jpg",
+        "purpose":  "עטיפת קטגוריה: ספרדי",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-sephardi)",
+        "width":  640,
+        "height":  360,
+        "bytes":  51825,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-shabbat.jpg",
+        "purpose":  "עטיפת קטגוריה: שבת",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-shabbat)",
+        "width":  640,
+        "height":  360,
+        "bytes":  17614,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-vocal.jpg",
+        "purpose":  "עטיפת קטגוריה: ווקאלי",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-vocal)",
+        "width":  640,
+        "height":  360,
+        "bytes":  49063,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-wedding.jpg",
+        "purpose":  "עטיפת קטגוריה: חתונה",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-wedding)",
+        "width":  640,
+        "height":  360,
+        "bytes":  20210,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "cat-yerushalayim.jpg",
+        "purpose":  "עטיפת קטגוריה: ירושלים",
+        "suggestedUse":  "רקע כרטיס קטגוריה (cat-yerushalayim)",
+        "width":  640,
+        "height":  360,
+        "bytes":  27562,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "emblem.png",
+        "purpose":  "סמל האתר - מקור",
+        "suggestedUse":  "favicon/לוגו; מקור לאייקונים",
+        "width":  1024,
+        "height":  1024,
+        "bytes":  312526,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "hero-home.jpg",
+        "purpose":  "באנר ראשי לדף הבית",
+        "suggestedUse":  "רקע hero; השטח הריק משמאל מתאים לטקסט (בגרסת RTL אפשר להפוך עם CSS אם צריך)",
+        "width":  1600,
+        "height":  640,
+        "bytes":  82042,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "icon-180.png",
+        "purpose":  "אייקון apple-touch",
+        "suggestedUse":  "\u003clink rel=\"apple-touch-icon\"\u003e",
+        "width":  180,
+        "height":  180,
+        "bytes":  46207,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "icon-192.png",
+        "purpose":  "אייקון PWA 192",
+        "suggestedUse":  "manifest icons",
+        "width":  192,
+        "height":  192,
+        "bytes":  51617,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "icon-512.png",
+        "purpose":  "אייקון PWA 512",
+        "suggestedUse":  "manifest icons",
+        "width":  512,
+        "height":  512,
+        "bytes":  143486,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "og-image.jpg",
+        "purpose":  "תמונת תצוגה מקדימה לרשתות",
+        "suggestedUse":  "\u003cmeta property=\"og:image\"\u003e ו-twitter:image",
+        "width":  1200,
+        "height":  630,
+        "bytes":  55959,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "placeholder-album.jpg",
+        "purpose":  "תמונת ברירת מחדל לאלבום",
+        "suggestedUse":  "כשאין עטיפת אלבום",
+        "width":  480,
+        "height":  480,
+        "bytes":  11902,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    },
+    {
+        "file":  "placeholder-artist.jpg",
+        "purpose":  "תמונת ברירת מחדל לאמן",
+        "suggestedUse":  "כשאין תמונת אמן",
+        "width":  480,
+        "height":  480,
+        "bytes":  14832,
+        "prompt":  "Gemini prompt per brief: flat vector, palette deep blue/navy/gold, no people, no text, no logos"
+    }
+]
