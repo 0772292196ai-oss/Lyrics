@@ -1,4 +1,4 @@
-// Persistent player: YouTube IFrame API on youtube-nocookie. The iframe stays visible (docked) while playing.
+// Persistent player: YouTube IFrame API (www.youtube.com first, youtube-nocookie as fallback). The iframe stays visible (docked) while playing.
 import * as S from './store.js';
 import { C, isUnavail, markUnavail } from './catalog.js';
 import { YT_RE } from './util/dom.js';
@@ -7,7 +7,7 @@ const ev = new EventTarget();
 export const P = {
   queue: S.get('queue', []), idx: S.get('qidx', -1), playing: false, buffering: false, started: false,
   shuffle: S.get('shuffle', false), repeat: S.get('repeat', 'off'), vol: S.get('vol', 80), muted: S.get('muted', false),
-  cur: S.get('pos', 0), dur: 0,
+  cur: S.get('pos', 0), dur: 0, blocked: false, tap: false, stall: false,
 };
 export const onChange = (f) => ev.addEventListener('change', f);
 export const onTick = (f) => ev.addEventListener('tick', f);
@@ -16,7 +16,10 @@ let notify = () => {};
 export const setNotify = (f) => { notify = f; };
 export const current = () => (P.idx >= 0 ? C.by.song.get(P.queue[P.idx]) || null : null);
 
-let wd = 0, yt = null, ready = false, want = null, apiP = null, timer = 0, errStreak = 0, trail = [], played = new Set(), sleepT = 0, lastSave = 0;
+const HOSTS = ['https://www.youtube.com', 'https://www.youtube-nocookie.com'];
+let stallN = 0, lastT = -1, hostIdx = 0, wd = 0, yt = null, ready = false, want = null, apiP = null, timer = 0, errStreak = 0, trail = [], played = new Set(), sleepT = 0, lastSave = 0;
+
+if (/[?&]debug=1/.test(location.search + location.hash)) window.__nigunPlayer = { P, get yt() { return yt; }, get ready() { return ready; } };
 
 export function init() {
   P.queue = P.queue.filter((id) => C.by.song.has(id));
@@ -45,14 +48,15 @@ async function load(song, start = 0) {
   if (!YT_RE.test(song.youtubeId)) return fail(song);
   try { await loadApi(); } catch { notify('לא ניתן לטעון את נגן יוטיוב (חיבור או חוסם תוכן?)'); P.playing = false; emit(); return; }
   P.started = true;
-  clearTimeout(wd); wd = setTimeout(() => { if (!ready || (!P.dur && P.playing)) notify('נגן יוטיוב לא הגיב. אפשר לצפות ישירות ביוטיוב מכפתור "צפייה ביוטיוב"'); }, 15000);
+  stallN = 0; lastT = -1; P.stall = false; P.tap = false;
+  clearTimeout(wd); wd = setTimeout(check, 8000);
   want = { id: song.youtubeId, start };
   if (yt && ready) { yt.loadVideoById({ videoId: song.youtubeId, startSeconds: start }); emit(); return; }
   if (yt) { emit(); return; }
   const vars = { autoplay: 1, playsinline: 1, rel: 0, start: Math.floor(start) };
   if (location.protocol.startsWith('http')) vars.origin = location.origin;
   yt = new window.YT.Player('yt-host', {
-    host: 'https://www.youtube-nocookie.com', width: '100%', height: '100%', videoId: song.youtubeId, playerVars: vars,
+    host: HOSTS[hostIdx], width: '100%', height: '100%', videoId: song.youtubeId, playerVars: vars,
     events: {
       onReady: (e) => {
         ready = true; e.target.setVolume(P.vol); P.muted ? e.target.mute() : e.target.unMute();
@@ -64,9 +68,35 @@ async function load(song, start = 0) {
   });
   emit();
 }
+// Watchdog: no onReady => the embed is blocked (content filter / ad-blocker / network). Try the plain youtube.com host once, then tell the user.
+function check() {
+  if (!yt || !ready) {
+    if (hostIdx === 0) { hostIdx = 1; return rebuild(); }
+    P.blocked = true; P.playing = false; emit();
+    notify('נגן יוטיוב נחסם ברשת/בדפדפן שלכם (סינון תוכן או חוסם פרסומות?). אפשר לצפות ישירות ביוטיוב.');
+    return;
+  }
+  const st = yt.getPlayerState && yt.getPlayerState();
+  const t = yt.getCurrentTime ? yt.getCurrentTime() : 0;
+  if (P.playing && st !== 1 && st !== 2) {
+    if (st !== 3 && !P.tap) P.tap = true;
+    if (++stallN >= 2 && t === lastT && !P.stall) { P.stall = true; notify('הסרטון לא נטען (ייתכן שהוא חסום ברשת שלכם). אפשר לצפות ביוטיוב או לדלג לשיר הבא.'); }
+    emit();
+  }
+  lastT = t; if (P.playing) wd = setTimeout(check, 10000);
+}
+function rebuild() {
+  ready = false; clearInterval(timer);
+  try { yt && yt.destroy(); } catch {}
+  yt = null;
+  if (!document.getElementById('yt-host')) { const d = document.createElement('div'); d.id = 'yt-host'; const box = document.querySelector('.dock-video'); if (box) box.prepend(d); }
+  const s = current(); if (s) load(s, P.cur);
+}
+export function retry() { P.blocked = false; P.tap = false; hostIdx = 0; rebuild(); }
+export function kick() { P.tap = false; if (yt && ready) { try { yt.unMute && !P.muted && yt.unMute(); yt.playVideo(); } catch {} } emit(); }
 function onState(e) {
   const s = e.data;
-  if (s === 1) { P.playing = true; P.buffering = false; errStreak = 0; } else if (s === 2) P.playing = false;
+  if (s === 1) { P.blocked = false; P.tap = false; P.stall = false; stallN = 0; clearTimeout(wd); P.playing = true; P.buffering = false; errStreak = 0; } else if (s === 2) P.playing = false;
   else if (s === 3) P.buffering = true;
   else if (s === 0) { P.playing = false; return ended(); }
   emit();
@@ -138,6 +168,8 @@ export function prev() {
   else if (P.repeat === 'all' && P.queue.length) playAt(P.queue.length - 1, { back: true });
 }
 export function togglePlay() {
+  if (P.blocked) return retry();
+  if (P.tap) return kick();
   if (!yt || !ready) { if (P.idx >= 0) playAt(P.idx, { start: P.cur, force: true }); return; }
   P.playing ? yt.pauseVideo() : yt.playVideo();
 }

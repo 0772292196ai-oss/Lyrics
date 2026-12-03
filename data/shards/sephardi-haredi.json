@@ -100,6 +100,14 @@
     "moshe-habusha"
    ],
    "year": 2012
+  },
+  {
+   "id": "itzik-eshel-lichvod-shabbat-kodesh",
+   "title": "לכבוד שבת קודש",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "year": 2014
   }
  ],
  "songs": [
@@ -122,7 +130,7 @@
    "youtubeId": "l7unv5xFt7A",
    "durationSec": null,
    "credits": {},
-   "featured": true,
+   "featured": false,
    "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "איציק אשל - כי אשמרה שבת",
@@ -137,7 +145,7 @@
    "artistIds": [
     "itzik-eshel"
    ],
-   "albumId": null,
+   "albumId": "itzik-eshel-lichvod-shabbat-kodesh",
    "categories": [
     "sephardi"
    ],
@@ -145,7 +153,7 @@
     "shabbat"
    ],
    "kind": "studio",
-   "year": null,
+   "year": 2014,
    "youtubeId": "4CzDzjCxI7Y",
    "durationSec": null,
    "credits": {},
@@ -268,13 +276,13 @@
     "itzik-eshel",
     "avishai-eshel"
    ],
-   "albumId": null,
+   "albumId": "itzik-eshel-lichvod-shabbat-kodesh",
    "categories": [
     "sephardi"
    ],
    "occasions": [],
    "kind": "studio",
-   "year": null,
+   "year": 2014,
    "youtubeId": "LSDICGBZz1w",
    "durationSec": null,
    "credits": {},
@@ -1566,6 +1574,58 @@
     "ytChannel": "Israel Oriental Pop Music",
     "checkedAt": "2026-12-02"
    }
+  },
+  {
+   "id": "itzik-eshel-shalom-aleichem",
+   "title": "שלום עליכם",
+   "titleEn": "Shalom Aleichem",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": "itzik-eshel-lichvod-shabbat-kodesh",
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2014,
+   "youtubeId": "uqYQa8vMtxw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "איציק אשל - שלום עליכם  itsik eshel",
+    "ytChannel": "איציק אשל הערוץ הרשמי Itzik Eshel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "itzik-eshel-rak-ata",
+   "title": "רק אתה",
+   "titleEn": "Rak Ata",
+   "artistIds": [
+    "itzik-eshel"
+   ],
+   "albumId": null,
+   "categories": [
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "hqzXlG43S8Y",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "איציק אשל - רק אתה",
+    "ytChannel": "Ido8812",
+    "checkedAt": "2026-12-02"
+   }
   }
  ],
  "playlists": [
@@ -1575,6 +1635,7 @@
    "description": "זמירות ופיוטי שבת בעיבודים מזרחיים של איציק אשל וחיים ישראל.",
    "songIds": [
     "itzik-eshel-ki-eshmera-shabbat",
+    "itzik-eshel-shalom-aleichem",
     "itzik-eshel-tzur-mishelo-achalnu",
     "itzik-eshel-ezreni-el-chai-shalom-livn-dodi",
     "itzik-eshel-yom-shishi-higia",
@@ -1610,6 +1671,39 @@
     "itzik-eshel-oleh-al-hakol",
     "itzik-eshel-sameach-bni-bechelkecha",
     "itzik-eshel-eli-shebashamayim"
+   ]
+  },
+  {
+   "id": "sephardi-haredi-piyut-habusha",
+   "title": "פיוט וחזנות — משה חבושה",
+   "description": "פיוטים ושירי קודש בנוסח ספרדי ירושלמי בקולו של החזן משה חבושה.",
+   "songIds": [
+    "moshe-habusha-shir-hashirim",
+    "moshe-habusha-ani-ashir-lecha",
+    "moshe-habusha-az-yashir-moshe",
+    "moshe-habusha-yah-oz-li-titen",
+    "moshe-habusha-shalom-bechelech",
+    "moshe-habusha-ya-ribon-olam",
+    "moshe-habusha-yah-moshe-na-ateabah",
+    "moshe-habusha-yedidi-roi-mekimi",
+    "moshe-habusha-ezreni-el-chai",
+    "moshe-habusha-chai-veneelam"
+   ]
+  },
+  {
+   "id": "sephardi-haredi-chuppah",
+   "title": "חופה ושמחה — מזרחי חרדי",
+   "description": "שירי חופה, שמחה והודיה בקצב מזרחי של זמרי העולם החרדי.",
+   "songIds": [
+    "itzik-orlev-birkat-hakohanim-chuppah-entrance",
+    "itzik-dadya-bayit-shel-shalom",
+    "itzik-dadya-boee-kalah",
+    "avishai-eshel-chuppah-levana",
+    "itzik-orlev-hashem-echad",
+    "itzik-orlev-ze-hazman",
+    "itzik-dadya-kisse-hamelech",
+    "itzik-dadya-kol-olami",
+    "avishai-eshel-hashem-echad"
    ]
   }
  ]

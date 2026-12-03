@@ -89,6 +89,109 @@
    ]
   },
   {
+   "id": "moshe-stern",
+   "name": "החזן משה שטרן",
+   "nameEn": "Moshe Stern",
+   "aliases": [
+    "משה שטרן",
+    "Cantor Moshe Stern",
+    "Chazzan Moshe Stern"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut"
+   ]
+  },
+  {
+   "id": "mordechai-hershman",
+   "name": "החזן מרדכי הרשמן",
+   "nameEn": "Mordechai Hershman",
+   "aliases": [
+    "מרדכי הרשמן",
+    "Hershman",
+    "Hershmann"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut",
+    "boidem"
+   ]
+  },
+  {
+   "id": "pierre-pinchik",
+   "name": "החזן פייר פינצ'יק",
+   "nameEn": "Pierre Pinchik",
+   "aliases": [
+    "פינצ'יק",
+    "Pinchik",
+    "Pinchas Pinchik"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut",
+    "boidem"
+   ]
+  },
+  {
+   "id": "benzion-miller",
+   "name": "החזן בנציון מילר",
+   "nameEn": "Benzion Miller",
+   "aliases": [
+    "בנציון מילר",
+    "Bentzion Miller",
+    "Chazan Benzion Miller"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut",
+    "boidem"
+   ]
+  },
+  {
+   "id": "leibele-waldman",
+   "name": "החזן ליבלה וולדמן",
+   "nameEn": "Leibele Waldman",
+   "aliases": [
+    "ליבלה וולדמן",
+    "Liebele Waldman",
+    "Louis Waldman"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut",
+    "boidem"
+   ]
+  },
+  {
+   "id": "berele-chagy",
+   "name": "החזן ברלה חגי",
+   "nameEn": "Berele Chagy",
+   "aliases": [
+    "ברלה חגי",
+    "Chagy",
+    "Cantor Chagy"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut",
+    "boidem"
+   ]
+  },
+  {
+   "id": "yaakov-motzen",
+   "name": "החזן יעקב מוצן",
+   "nameEn": "Yaakov Motzen",
+   "aliases": [
+    "יעקב מוצן",
+    "Yaakov Motzan",
+    "Motzen"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut"
+   ]
+  },
+  {
    "id": "benny-friedman",
    "name": "בני פרידמן",
    "nameEn": "Benny Friedman",
@@ -112,6 +215,20 @@
    "tags": [
     "boidem",
     "litvish"
+   ]
+  },
+  {
+   "id": "mbd",
+   "name": "מרדכי בן דוד",
+   "nameEn": "Mordechai Ben David",
+   "aliases": [
+    "MBD",
+    "מבד"
+   ],
+   "type": "solo",
+   "tags": [
+    "boidem",
+    "chassidic"
    ]
   },
   {
@@ -149,6 +266,19 @@
    "tags": [
     "chazzanut"
    ]
+  },
+  {
+   "id": "shloime-gertner",
+   "name": "שלומי גרטנר",
+   "nameEn": "Shloime Gertner",
+   "aliases": [
+    "גרטנר"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
   }
  ],
  "albums": [
@@ -158,7 +288,7 @@
    "artistIds": [
     "abie-rotenberg"
    ],
-   "year": 1984
+   "year": 1985
   },
   {
    "id": "abie-rotenberg-journeys-2",
@@ -208,16 +338,96 @@
    ],
    "occasions": [],
    "kind": "studio",
-   "year": 1984,
+   "year": 1985,
    "youtubeId": "4NusJj_thgg",
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "The Ninth Man",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-it-s-time-to-say-good-shabbos",
+   "title": "It's Time To Say Good Shabbos",
+   "titleEn": "It's Time To Say Good Shabbos",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-1",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 1985,
+   "youtubeId": "8tQec2tkdLI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "It's Time To Say Good Shabbos",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-acheinu",
+   "title": "אחינו",
+   "titleEn": "Acheinu",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "q4PxCtN5BgE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Acheinu",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-a-jewel-in-the-crown",
+   "title": "A Jewel In The Crown",
+   "titleEn": "A Jewel In The Crown",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "tWuBkZ2OQlY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "A Jewel In The Crown",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -239,11 +449,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Teardrop",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -265,11 +475,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Rebbe of Lublin",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -291,11 +501,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Little Kite",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -317,11 +527,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Ilu Finu",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -345,11 +555,37 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Wedding Song",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-yismach-moshe",
+   "title": "ישמח משה",
+   "titleEn": "Yismach Moshe",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-2",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1989,
+   "youtubeId": "pIDPj754G5c",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Yismach Moshe",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -371,11 +607,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "The Atheist Convention",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -399,11 +635,39 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "The Pesach Blues",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-yerushalayim-abie",
+   "title": "ירושלים",
+   "titleEn": "Yerushalayim Abie",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-3",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "studio",
+   "year": 1992,
+   "youtubeId": "fmrsMWXS69s",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Yerusahalayim",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -425,11 +689,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "The Cat Ate The Canary",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -451,11 +715,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Ninth Man II",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -477,557 +741,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Journey At Sea",
     "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-my-little-town",
-   "title": "My Little Town",
-   "titleEn": "My Little Town",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": "abie-rotenberg-journeys-5",
-   "categories": [
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": 2022,
-   "youtubeId": "bqgLr5xYdnQ",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "My Little Town",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-the-ring",
-   "title": "The Ring",
-   "titleEn": "The Ring",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": "abie-rotenberg-journeys-5",
-   "categories": [
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": 2022,
-   "youtubeId": "YiaHyl4o3aU",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "The Ring",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-from-the-ashes",
-   "title": "From The Ashes",
-   "titleEn": "From The Ashes",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": "abie-rotenberg-journeys-5",
-   "categories": [
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": 2022,
-   "youtubeId": "4vPovvTHYoM",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "From The Ashes",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-chaverim-kol-yisrael",
-   "title": "Chaverim Kol Yisrael",
-   "titleEn": "Chaverim Kol Yisrael",
-   "artistIds": [
-    "abie-rotenberg",
-    "benny-friedman"
-   ],
-   "albumId": "abie-rotenberg-journeys-5",
-   "categories": [
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": 2022,
-   "youtubeId": "OS_RJz59Mhg",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Chaverim Kol Yisrael",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-in-memory-of-moshe-yess",
-   "title": "In Memory of Moshe Yess",
-   "titleEn": "In Memory of Moshe Yess",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": "abie-rotenberg-journeys-5",
-   "categories": [
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": 2022,
-   "youtubeId": "2BLJ4X7h4gE",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "In Memory of Moshe Yess",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-ani-ma-amin",
-   "title": "אני מאמין",
-   "titleEn": "Ani Ma'amin",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "MWfkW9TLLT8",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Ani Ma'amin - Abie Rotenberg | Piano Cover",
-    "ytChannel": "Levi Brod",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-hamalach",
-   "title": "המלאך",
-   "titleEn": "Hamalach",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "hjnCSp3KfDw",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Ha'malach",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-tzur-yisroel",
-   "title": "צור ישראל",
-   "titleEn": "Tzur Yisroel",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "t9OPd-RFTN8",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Tzur Yisroel",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-ashreinu",
-   "title": "אשרינו",
-   "titleEn": "Ashreinu",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "7GBWwTHZMQM",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Ashreinu",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-mi-l-hashem-eilai",
-   "title": "מי לה' אלי",
-   "titleEn": "Mi L'Hashem Eilai",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "kyaiItP0yE0",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Mi L'Hashem Eilai",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-shema-koleinu",
-   "title": "שמע קולנו",
-   "titleEn": "Shema Koleinu",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "6gNBCM8MJfc",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Shema Koleinu by Dveykus",
-    "ytChannel": "Amy Robinson Music",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "dedi-graucher-omnam-hinei-hu-ba",
-   "title": "אמנם הנה הוא בא",
-   "titleEn": "Omnam Hinei Hu Ba",
-   "artistIds": [
-    "dedi-graucher"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "Idp69k94J1o",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "דדי גראוכר - אמנם  הנה הוא בא - dedi graucher - omnam",
-    "ytChannel": "גל פז - gal paz",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "dedi-graucher-veahavta-lereacha-kamocha",
-   "title": "ואהבת לרעך כמוך",
-   "titleEn": "Veahavta Lereacha Kamocha",
-   "artistIds": [
-    "dedi-graucher"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "mH2lLtGmfIA",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "דדי גראוכר - ואהבת לרעך כמוך -  dedi graucher - veahavta",
-    "ytChannel": "גל פז - gal paz",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "moshe-yess-torah-tziva-lanu-moshe",
-   "title": "תורה צוה לנו משה",
-   "titleEn": "Torah Tziva Lanu Moshe",
-   "artistIds": [
-    "moshe-yess"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "kjPJLBfAXMs",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Moshe Yess - Torah Tziva Lanu Moshe  - תורה צוה לנו משה",
-    "ytChannel": "myzeidi",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "moshe-yess-my-zaidy",
-   "title": "My Zaidy",
-   "titleEn": "My Zaidy",
-   "artistIds": [
-    "moshe-yess"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "aZBPiUdCJTE",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "My Zaidy (HD Audio Remastered)",
-    "ytChannel": "Megama & Moshe Yess - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "moshe-yess-jewish-child",
-   "title": "Jewish Child",
-   "titleEn": "Jewish Child",
-   "artistIds": [
-    "moshe-yess"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "PEUP278RkDg",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Jewish Child",
-    "ytChannel": "yerachmiel ziegler",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "moshe-yess-yismach-moshe",
-   "title": "ישמח משה",
-   "titleEn": "Yismach Moshe",
-   "artistIds": [
-    "moshe-yess"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "pIDPj754G5c",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Yismach Moshe",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-it-s-time-to-say-good-shabbos",
-   "title": "It's Time To Say Good Shabbos",
-   "titleEn": "It's Time To Say Good Shabbos",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [
-    "shabbat"
-   ],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "8tQec2tkdLI",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "It's Time To Say Good Shabbos",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-acheinu",
-   "title": "אחינו",
-   "titleEn": "Acheinu",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "q4PxCtN5BgE",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Acheinu",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-a-jewel-in-the-crown",
-   "title": "A Jewel In The Crown",
-   "titleEn": "A Jewel In The Crown",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "tWuBkZ2OQlY",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "A Jewel In The Crown",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "abie-rotenberg-yerushalayim-abie",
-   "title": "ירושלים",
-   "titleEn": "Yerushalayim Abie",
-   "artistIds": [
-    "abie-rotenberg"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [
-    "yerushalayim"
-   ],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "fmrsMWXS69s",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Yerusahalayim",
-    "ytChannel": "Abie Rotenberg - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1049,17 +767,17 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Lev Tahor, Eli Schwebel, & Abie Rotenberg - Journey At Sea (Official Music Video)",
     "ytChannel": "Eli Schwebel",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
-   "id": "abie-rotenberg-the-ring-journeys-five",
-   "title": "The Ring - Journeys Volume Five",
-   "titleEn": "The Ring Journeys Five",
+   "id": "abie-rotenberg-my-little-town",
+   "title": "My Little Town",
+   "titleEn": "My Little Town",
    "artistIds": [
     "abie-rotenberg"
    ],
@@ -1070,21 +788,332 @@
    "occasions": [],
    "kind": "studio",
    "year": 2022,
-   "youtubeId": "SRW57VTres8",
+   "youtubeId": "bqgLr5xYdnQ",
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
-    "ytTitle": "The Ring - Journey's Volume Five",
-    "ytChannel": "Yossi Zweig",
-    "checkedAt": "2026-12-01"
+    "ytTitle": "My Little Town",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
    }
   },
   {
-   "id": "abie-rotenberg-hinei-kel-yeshuasi",
-   "title": "הנה קל ישועתי",
-   "titleEn": "Hinei Kel Yeshuasi",
+   "id": "abie-rotenberg-the-ring",
+   "title": "The Ring",
+   "titleEn": "The Ring",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-5",
+   "categories": [
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "YiaHyl4o3aU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "The Ring",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-from-the-ashes",
+   "title": "From The Ashes",
+   "titleEn": "From The Ashes",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-5",
+   "categories": [
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "4vPovvTHYoM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "From The Ashes",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-chaverim-kol-yisrael",
+   "title": "Chaverim Kol Yisrael",
+   "titleEn": "Chaverim Kol Yisrael",
+   "artistIds": [
+    "abie-rotenberg",
+    "benny-friedman"
+   ],
+   "albumId": "abie-rotenberg-journeys-5",
+   "categories": [
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "OS_RJz59Mhg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chaverim Kol Yisrael",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-in-memory-of-moshe-yess",
+   "title": "In Memory of Moshe Yess",
+   "titleEn": "In Memory of Moshe Yess",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-5",
+   "categories": [
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "2BLJ4X7h4gE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "In Memory of Moshe Yess",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-fantastic-amazing-miracle",
+   "title": "Fantastic Amazing Miracle",
+   "titleEn": "Fantastic Amazing Miracle",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-1",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1985,
+   "youtubeId": "0cXZyqw49LQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Fantastic Amazing Miracle",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-ride-the-train",
+   "title": "Ride the Train",
+   "titleEn": "Ride the Train",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-2",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1989,
+   "youtubeId": "LyXwGH4LSf4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Ride the Train",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-neshomele",
+   "title": "נשמעלע",
+   "titleEn": "Neshomele",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-2",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1989,
+   "youtubeId": "_3hSIdWpZZ4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Neshomele",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-yankel",
+   "title": "Yankel",
+   "titleEn": "Yankel",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-2",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1989,
+   "youtubeId": "M5vf3qLCK2g",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Yankel",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-yankel-two",
+   "title": "Yankel (2)",
+   "titleEn": "Yankel Two",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-2",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1989,
+   "youtubeId": "XDki6ZnIdcs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Yankel",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-joe-dimaggios-card",
+   "title": "Joe Dimaggio's Card",
+   "titleEn": "Joe Dimaggios Card",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-3",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1992,
+   "youtubeId": "CdnoiGKS4Yc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Joe Dimmaggios Card",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-kavey-el-hashem",
+   "title": "קוה אל השם",
+   "titleEn": "Kavey El Hashem",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": "abie-rotenberg-journeys-3",
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 1992,
+   "youtubeId": "4zmVV3fwtzs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Kavey El Hashem",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-baruch-hashem-its-shabbos",
+   "title": "Baruch Hashem - It's Shabbos!",
+   "titleEn": "Baruch Hashem Its Shabbos",
+   "artistIds": [
+    "abie-rotenberg",
+    "shloime-gertner"
+   ],
+   "albumId": "abie-rotenberg-journeys-5",
+   "categories": [
+    "litvish"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "sExHAL_XQjw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Abie Rotenberg & Shloime Gertner  - Baruch Hashem It's Shabbos! | שלומי גרטנר",
+    "ytChannel": "Shloime Gertner | שלוימי גרטנר",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-hamalach",
+   "title": "המלאך",
+   "titleEn": "Hamalach",
    "artistIds": [
     "abie-rotenberg"
    ],
@@ -1096,23 +1125,23 @@
    "occasions": [],
    "kind": "studio",
    "year": null,
-   "youtubeId": "HlpwxnamTiU",
+   "youtubeId": "hjnCSp3KfDw",
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
-    "ytTitle": "Hinei Kel Yeshuasi",
-    "ytChannel": "aishelot",
-    "checkedAt": "2026-12-01"
+    "ytTitle": "Ha'malach",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
    }
   },
   {
-   "id": "dedi-graucher-adon-hashalom",
-   "title": "אדון השלום",
-   "titleEn": "Adon Hashalom",
+   "id": "abie-rotenberg-tzur-yisroel",
+   "title": "צור ישראל",
+   "titleEn": "Tzur Yisroel",
    "artistIds": [
-    "dedi-graucher"
+    "abie-rotenberg"
    ],
    "albumId": null,
    "categories": [
@@ -1122,15 +1151,67 @@
    "occasions": [],
    "kind": "studio",
    "year": null,
-   "youtubeId": "HtAUoLvooVM",
+   "youtubeId": "t9OPd-RFTN8",
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
-    "ytTitle": "Dedi - Adon Hashalom 2. Adon Hashalom",
-    "ytChannel": "Jewish Channel",
-    "checkedAt": "2026-12-01"
+    "ytTitle": "Tzur Yisroel",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-ashreinu",
+   "title": "אשרינו",
+   "titleEn": "Ashreinu",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "7GBWwTHZMQM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Ashreinu",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "abie-rotenberg-mi-l-hashem-eilai",
+   "title": "מי לה' אלי",
+   "titleEn": "Mi L'Hashem Eilai",
+   "artistIds": [
+    "abie-rotenberg"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "kyaiItP0yE0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Mi L'Hashem Eilai",
+    "ytChannel": "Abie Rotenberg - Topic",
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1151,64 +1232,12 @@
    "youtubeId": "r3uYmi4Wucs",
    "durationSec": null,
    "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
+   "featured": true,
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Rotzoh",
     "ytChannel": "Dedi - Topic",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "dedi-graucher-sim-shalom",
-   "title": "שים שלום",
-   "titleEn": "Sim Shalom",
-   "artistIds": [
-    "dedi-graucher"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "iccJbWL_JYI",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "דדי גראוכר -  - שים שלום - dedi graucher - sim shalom",
-    "ytChannel": "גל פז - gal paz",
-    "checkedAt": "2026-12-01"
-   }
-  },
-  {
-   "id": "dedi-graucher-sim-shalom-2",
-   "title": "שים שלום (2)",
-   "titleEn": "Sim Shalom 2",
-   "artistIds": [
-    "dedi-graucher"
-   ],
-   "albumId": null,
-   "categories": [
-    "boidem",
-    "litvish"
-   ],
-   "occasions": [],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "gZkwKt786pM",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-01",
-   "verified": {
-    "ytTitle": "Sim Shalom",
-    "ytChannel": "Drew Alyeshmerni",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1230,17 +1259,121 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Pi Tzadik",
     "ytChannel": "Dedi - Topic",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
-   "id": "moshe-yess-zaidy-moshe-yess",
-   "title": "Zaidy",
-   "titleEn": "Zaidy Moshe Yess",
+   "id": "dedi-graucher-adon-hashalom",
+   "title": "אדון השלום",
+   "titleEn": "Adon Hashalom",
+   "artistIds": [
+    "dedi-graucher"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "HtAUoLvooVM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Dedi - Adon Hashalom 2. Adon Hashalom",
+    "ytChannel": "Jewish Channel",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "dedi-graucher-omnam-hinei-hu-ba",
+   "title": "אמנם הנה הוא בא",
+   "titleEn": "Omnam Hinei Hu Ba",
+   "artistIds": [
+    "dedi-graucher"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "Idp69k94J1o",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "דדי גראוכר - אמנם  הנה הוא בא - dedi graucher - omnam",
+    "ytChannel": "גל פז - gal paz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "dedi-graucher-veahavta-lereacha-kamocha",
+   "title": "ואהבת לרעך כמוך",
+   "titleEn": "Veahavta Lereacha Kamocha",
+   "artistIds": [
+    "dedi-graucher"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "mH2lLtGmfIA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "דדי גראוכר - ואהבת לרעך כמוך -  dedi graucher - veahavta",
+    "ytChannel": "גל פז - gal paz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "dedi-graucher-sim-shalom",
+   "title": "שים שלום",
+   "titleEn": "Sim Shalom",
+   "artistIds": [
+    "dedi-graucher"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "iccJbWL_JYI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "דדי גראוכר -  - שים שלום - dedi graucher - sim shalom",
+    "ytChannel": "גל פז - gal paz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-yess-my-zaidy",
+   "title": "My Zaidy",
+   "titleEn": "My Zaidy",
    "artistIds": [
     "moshe-yess"
    ],
@@ -1252,15 +1385,41 @@
    "occasions": [],
    "kind": "studio",
    "year": null,
-   "youtubeId": "FrZJcqDiyjk",
+   "youtubeId": "aZBPiUdCJTE",
+   "durationSec": null,
+   "credits": {},
+   "featured": true,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "My Zaidy (HD Audio Remastered)",
+    "ytChannel": "Megama & Moshe Yess - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-yess-torah-tziva-lanu-moshe",
+   "title": "תורה צוה לנו משה",
+   "titleEn": "Torah Tziva Lanu Moshe",
+   "artistIds": [
+    "moshe-yess"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "litvish"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "kjPJLBfAXMs",
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
-    "ytTitle": "\"Zaidy\" by Moshe Yess",
-    "ytChannel": "Yanky Ascher",
-    "checkedAt": "2026-12-01"
+    "ytTitle": "Moshe Yess - Torah Tziva Lanu Moshe  - תורה צוה לנו משה",
+    "ytChannel": "myzeidi",
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1282,11 +1441,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor David Werdyger - Y'vodah",
     "ytChannel": "Sweet1TV91",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1308,11 +1467,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Omar Hashem l'Yaakov   Cantor David Werdyger",
     "ytChannel": "Institut Européen des Musiques Juives",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1335,11 +1494,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor David Werdyger - Lo Sevoshi Ger Talmud",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1362,11 +1521,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Werdyger Gerer - ממקומך מלכנו",
     "ytChannel": "Yechezkel Schatz",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1389,11 +1548,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Werdyger Gerer - שיר המעלות",
     "ytChannel": "Yechezkel Schatz",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1416,17 +1575,17 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Werdyger Gerer - הללו",
     "ytChannel": "Yechezkel Schatz",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
-   "id": "david-werdyger-dovid-werdyger-sings-2010",
-   "title": "Chazan Dovid Werdyger Sings In 2010",
-   "titleEn": "Dovid Werdyger Sings 2010",
+   "id": "david-werdyger-chazan-dovid-werdyger-sings-in-2010",
+   "title": "החזן דוד ורדיגר שר ב-2010",
+   "titleEn": "Chazan Dovid Werdyger Sings In 2010",
    "artistIds": [
     "david-werdyger"
    ],
@@ -1441,11 +1600,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Chazan Dovid Werdyger Sings In 2010",
     "ytChannel": "JewishLife",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1468,11 +1627,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Itzhak Perlman, Cantor Yitzchak Meir Helfgot, Traditional, Mark Hamilton - Kol Nidrei (Audio)",
     "ytChannel": "ItzhakPerlmanVEVO",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1495,11 +1654,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "כל נדרי - החזן יצחק מאיר הלפגוט - Kol Nidrei - Cantor Ytzchak Meir Helfgot",
     "ytChannel": "בית הספר למוסיקה יהודית",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1523,11 +1682,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "החזן יוסלה רוזנבלט על חטא | Cantor Yossele Rosenblatt AL Het",
     "ytChannel": "Cantorial Archive",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1551,11 +1710,65 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "The Great Yossele Rosenblatt Sings \"Avinu Malkenu Galeh K'vod\"",
     "ytChannel": "Edmund StAustell",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "rosenblatt-kol-nidre-rosenblatt",
+   "title": "כל נדרי",
+   "titleEn": "Kol Nidre Rosenblatt",
+   "artistIds": [
+    "rosenblatt"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "Fha6WfKLXy4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Josef Rosenblatt - Kol Nidre",
+    "ytChannel": "Dead Tenors' Society",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "rosenblatt-omar-rabbi-elozor",
+   "title": "אומר רבי אלעזר",
+   "titleEn": "Omar Rabbi Elozor",
+   "artistIds": [
+    "rosenblatt"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "i54QPxgKdJE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Yossele Rosenblatt - Der neuer Omar Rabbi Elosor - 1921",
+    "ytChannel": "Trrill",
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1579,11 +1792,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Moshe koussevitzky - Avinu Malkeinu Zechor (1953)",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1605,11 +1818,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Moshe Koussevitzky El Mola Rachamim",
     "ytChannel": "Cantorial Art",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1631,11 +1844,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Moshe Koussevitzky - Einei Chol",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1657,11 +1870,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "\"Hashem Malach.....\" by The Great Master Cantor Moshe koussevitzky",
     "ytChannel": "Haim Wiener",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1683,11 +1896,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Moshe Koussevitzky Etein Kol (David Aizenstadt) Recorded in Europe",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1711,11 +1924,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Moshe Koussevitzky Z\"L Chupa Ceremony at  Temple Gates of Prayer in Flushing, Queens in 1964",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1737,11 +1950,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Gershon Sirota Z\"L - Hashkiveinu",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1763,11 +1976,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Gershon Yitzchok Sirota Retzei Hashem",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1789,11 +2002,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Gershon Yitzchok Sirota Av Harachamim",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1815,11 +2028,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Zawel Kwartin Z\"L - Umpinei Chatoeinu",
     "ytChannel": "Cantorial Legends ",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1841,11 +2054,11 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Zawel Zvulun Kwartin-V'tiher Rabbi Yishmuel (וטיהר רבי ישמעאל-החזן זבולון זאבל קוורטין)",
     "ytChannel": "YASAS.P Pontian & Greek music",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
    }
   },
   {
@@ -1869,11 +2082,1085 @@
    "durationSec": null,
    "credits": {},
    "featured": false,
-   "addedAt": "2026-12-01",
+   "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Cantor Zawel Zvulun Kwartin-Lel Sh'murim (ליל שימורים-החזן זבולון זאבל קוורטין)",
     "ytChannel": "YASAS.P Pontian & Greek music",
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-haneshama-lach-selichot",
+   "title": "הנשמה לך - סליחות",
+   "titleEn": "Haneshama Lach Selichot",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "3qEF1g-xFEA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chazzan Moshe Stern - \"Haneshama Lach\" - Selichot  clip #1",
+    "ytChannel": "Y227",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-ato-yotzarto-concert-1987",
+   "title": "אתה יצרת - קונצרט 1987",
+   "titleEn": "Ato Yotzarto Concert 1987",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": 1987,
+   "youtubeId": "RsY_w9hWcko",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Moshe Stern - Ato Yotzarto  (Concert 1987)",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-chanukah-brochos-1969",
+   "title": "ברכות חנוכה 1969",
+   "titleEn": "Chanukah Brochos 1969",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "chazzanut",
+   "year": 1969,
+   "youtubeId": "TZQ3bbFBTns",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Moshe Stern - Chanukah Brochos 1969",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-ezras-shevii-shel-pesach-1976",
+   "title": "עזרת - שביעי של פסח 1976",
+   "titleEn": "Ezras Shevii Shel Pesach 1976",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "chazzanut",
+   "year": 1976,
+   "youtubeId": "LyuOKoujuzY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Moshe Stern - Ezras - Shevi'i Shel Pesach Beth EL 1976",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-emes-vemunah-rovner-1969",
+   "title": "אמת ואמונה (רוזינוב) 1969",
+   "titleEn": "Emes Vemunah Rovner 1969",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": 1969,
+   "youtubeId": "szZKYAuVxSM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Moshe Stern -  Emes Vemunah (Rovner) 1969",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-tefilat-geshem",
+   "title": "תפילת גשם",
+   "titleEn": "Tefilat Geshem",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "M_kJDb1XlhI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "החזן משה שטרן: תפילת גשם Cantor Moshe Stern: Geshem prayer",
+    "ytChannel": "תורה לכל נשמה",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-ribono-shel-olam-stern",
+   "title": "ריבונו של עולם",
+   "titleEn": "Ribono Shel Olam Stern",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "sq4L6LJbQ_I",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Moshe Stern - Ribono Shel Olam",
+    "ytChannel": "Cantorial Art",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-kiddush-l-shabbat",
+   "title": "קידוש לשבת",
+   "titleEn": "Kiddush L'Shabbat",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "vGMzTUuXK2k",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "KIDDUSH L'SHABBAT    CANTOR MOSHE STERN  &  Choir",
+    "ytChannel": "benbenramoh",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-stern-refaeinu-stern",
+   "title": "רפאנו",
+   "titleEn": "Refaeinu Stern",
+   "artistIds": [
+    "moshe-stern"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "aXClASAkrkQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "״רפאנו״ דידי קאהן עם החזן משה שטרן -  Refa'einu Cantor Moshe Stern",
+    "ytChannel": "DIDI KAHN Entertainment",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mordechai-hershman-modim-hershman",
+   "title": "מודים",
+   "titleEn": "Modim Hershman",
+   "artistIds": [
+    "mordechai-hershman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "dVZB7X3_wTo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Mordechai Hershman- Modim",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mordechai-hershman-mimkomcha-hershman",
+   "title": "ממקומך",
+   "titleEn": "Mimkomcha Hershman",
+   "artistIds": [
+    "mordechai-hershman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "9FB7zy-t8bQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Mordechai Hershman - Mimkomcha",
+    "ytChannel": "cantorial",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mordechai-hershman-eilu-devarim-hershman",
+   "title": "אלו דברים",
+   "titleEn": "Eilu Devarim Hershman",
+   "artistIds": [
+    "mordechai-hershman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "cnc59rdf4pY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Mordechai Hershman sings Eilu Devurim",
+    "ytChannel": "G Cantor",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mordechai-hershman-ner-tamid",
+   "title": "נר תמיד",
+   "titleEn": "Ner Tamid",
+   "artistIds": [
+    "mordechai-hershman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "NIR0CqqvP-8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Mordechai Hershman Z\"L Ner Tamid",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mordechai-hershman-al-chet-yiddish",
+   "title": "על חטא (אידיש)",
+   "titleEn": "Al Chet Yiddish",
+   "artistIds": [
+    "mordechai-hershman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "7f5BVUEaJQA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "AL CHET by Cantor Mordechay Hershman (Yiddish) c.1921",
+    "ytChannel": "cdbpdx",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "pierre-pinchik-adonoi-adonoi",
+   "title": "ה' ה'",
+   "titleEn": "Adonoi Adonoi",
+   "artistIds": [
+    "pierre-pinchik"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "am_vUQ7Z9ok",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ADONOI ADONOI by Cantor Pierre Pinchik (Hebrew)",
+    "ytChannel": "cdbpdx",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "pierre-pinchik-rozo-deshabos",
+   "title": "רזא דשבת",
+   "titleEn": "Rozo Deshabos",
+   "artistIds": [
+    "pierre-pinchik"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "VfgJrusJ-Ek",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "ROZO DESHABOS by Cantor Pierre Pinchik   (Hebrew)",
+    "ytChannel": "cdbpdx",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "pierre-pinchik-schlof-kindele",
+   "title": "שלאף קינדעלע",
+   "titleEn": "Schlof Kindele",
+   "artistIds": [
+    "pierre-pinchik"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "VGwg5FAlXMw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "SCHLOF, KINDELE by Cantor Pierre Pinchik  - Yiddish",
+    "ytChannel": "cdbpdx",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benzion-miller-a-chazzan-l-oif-shabbos",
+   "title": "א חזנ'ל אויף שבת",
+   "titleEn": "A Chazzan'l Oif Shabbos",
+   "artistIds": [
+    "benzion-miller"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "YRu1P35H3-0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Benzion Miller: \"A Chazzan'l Oif Shabbos\"",
+    "ytChannel": "הרב החזן שמואל לוין",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benzion-miller-ribono-shel-olam-benzion-miller",
+   "title": "ריבונו של עולם (אלי יפה)",
+   "titleEn": "Ribono Shel Olam Benzion Miller",
+   "artistIds": [
+    "benzion-miller"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "HWAoWQYhX20",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Benzion Miller - Ribono Shel Olam (Elli Jaffe)",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benzion-miller-selichos-1976",
+   "title": "סליחות 1976",
+   "titleEn": "Selichos 1976",
+   "artistIds": [
+    "benzion-miller"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "chazzanut",
+   "year": 1976,
+   "youtubeId": "KiUDXvN_4-Y",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Benzion Miller - Selichos 1976",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benzion-miller-ad-hena",
+   "title": "עד הנה",
+   "titleEn": "Ad Hena",
+   "artistIds": [
+    "benzion-miller"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "tID82EsYfDA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Benzion Miller -Ad Hena",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benzion-miller-vechulam-mekablim-benzion-miller-and-mbd-1986",
+   "title": "וכולם מקבלים - החזן בנציון מילר ומרדכי בן דוד 1986",
+   "titleEn": "Vechulam Mekablim Benzion Miller and MBD 1986",
+   "artistIds": [
+    "benzion-miller",
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": 1986,
+   "youtubeId": "FSl8vvLOsRs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chazan Benzion Miller & MBD 1986 -  וכולם מקבלים",
+    "ytChannel": "Chaimke Productions - Classic Jewish Music",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-shalosh-seudos-yiddish",
+   "title": "שלוש סעודות באידיש",
+   "titleEn": "Shalosh Seudos Yiddish",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "qmt9l_J1bJc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Liebele Waldman -Shalosh Seudos Yiddish",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-the-cantor-and-the-synagogue",
+   "title": "דער חזן און די שול",
+   "titleEn": "The Cantor and the Synagogue",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "oKRo1n8I-74",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Leibele Waldman - The Cantor and the Synagogue",
+    "ytChannel": "G Cantor",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-der-chazzan-in-der-shamus",
+   "title": "דער חזן אין דער שמש",
+   "titleEn": "Der Chazzan In Der Shamus",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "qadza_oz-FI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Leibele Waldman Z\"L - Der Chazzan In Der Shamus",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-di-naye-velt",
+   "title": "די נייע וועלט",
+   "titleEn": "Di Naye Velt",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "yqWpSsBCreU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Leibele Waldman - Di naye Velt",
+    "ytChannel": "kabbalnik",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-shofer-shel-moshiach",
+   "title": "שופר של משיח",
+   "titleEn": "Shofer Shel Moshiach",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "IjYJoNmA-88",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Leibele Waldman Z\"L - Shofer Shel Moshiach",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-der-berditchever-maiseh-live-1968",
+   "title": "דער בערדיטשעווער מעשה (1968)",
+   "titleEn": "Der Berditchever Maiseh Live 1968",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": 1968,
+   "youtubeId": "z_6kMmZIwGg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Leibele Waldman sings Der Berditchever Maiseh Live 1968",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-sim-shalom-waldman",
+   "title": "שים שלום",
+   "titleEn": "Sim Shalom Waldman",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "pDhC5-BiUOk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Leibele Waldman Z\"L - Sim Shalom Concert",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-ezras-avoseinu",
+   "title": "עזרת אבותינו",
+   "titleEn": "Ezras Avoseinu",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "KWp016miX4Q",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Leibele Waldman Z\"L - Ezras Avoseinu",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "leibele-waldman-mekimi-nigun-devekus",
+   "title": "מקימי ניגון דביקות",
+   "titleEn": "Mekimi Nigun Devekus",
+   "artistIds": [
+    "leibele-waldman"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "4nvCWll7pKc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Leibele Waldman Z\"L - Mekimi Nigun Devekus",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "berele-chagy-mi-sheoso-nisim",
+   "title": "מי שעשה ניסים",
+   "titleEn": "Mi Sheoso Nisim",
+   "artistIds": [
+    "berele-chagy"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "oZjK38dp7jo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor berele chagy - Mi Sheoso Nisim",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "berele-chagy-haemchabe-es-haner",
+   "title": "המאיר לארץ - המצהבה את הנר",
+   "titleEn": "Haemchabe Es Haner",
+   "artistIds": [
+    "berele-chagy"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "sMo63I6L2W4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Berele Chagy Z\"L Haemchabe Es Haner",
+    "ytChannel": "Cantorial Legends ",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "berele-chagy-av-harahamim-1919",
+   "title": "אב הרחמים (1919)",
+   "titleEn": "Av Harahamim 1919",
+   "artistIds": [
+    "berele-chagy"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "vI74EUJnsEE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Berele Chagy-Av Harahamim [1919]",
+    "ytChannel": "G van T",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "berele-chagy-wehu-rachum",
+   "title": "והוא רחום",
+   "titleEn": "Wehu Rachum",
+   "artistIds": [
+    "berele-chagy"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "KSL6AbB5bKM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Berele Chagy - Wehu Rachum",
+    "ytChannel": "Institut Européen des Musiques Juives",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "berele-chagy-ata-chonen",
+   "title": "אתה חונן",
+   "titleEn": "Ata Chonen",
+   "artistIds": [
+    "berele-chagy"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "uL3-tKS84rA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Ata Chonen",
+    "ytChannel": "Berele Chagy - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "berele-chagy-kikanto-shabbos",
+   "title": "כיכתנו שבת",
+   "titleEn": "Kikanto Shabbos",
+   "artistIds": [
+    "berele-chagy"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut",
+    "boidem"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "f-hJoEZglOI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Kikanto Shabbos",
+    "ytChannel": "Berele Chagy - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yaakov-motzen-harninu-goyim",
+   "title": "הרנינו גוים",
+   "titleEn": "Harninu Goyim",
+   "artistIds": [
+    "yaakov-motzen"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "mhIIAtQxyhI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Yaakov Motzen -  Harninu Goyim",
+    "ytChannel": "The Chazandil",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "helfgot-habeit-meeshomayim-helfgot",
+   "title": "הביט משמים (עם מקהלת שימי מילר)",
+   "titleEn": "Habeit Meeshomayim Helfgot",
+   "artistIds": [
+    "helfgot"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "GdXUElaPPmM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Cantor Yitzchak Meir Helfgot - Habeit Meeshomayim - Shimmy Miller Cantorial Choir | יצחק מאיר הלפגוט",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "helfgot-ani-maamin-kinus-hashluchim",
+   "title": "אני מאמין - כינוס השלוחים",
+   "titleEn": "Ani Maamin Kinus Hashluchim",
+   "artistIds": [
+    "helfgot"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "tkLLYB_kVLY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chazzan Helfgott - Ani Maamin At the Kinus Hashluchim Banquet",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "helfgot-sheyibone-kinus-hashluchim",
+   "title": "שיבנה - כינוס השלוחים",
+   "titleEn": "Sheyibone Kinus Hashluchim",
+   "artistIds": [
+    "helfgot"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "JO5-0bcLU40",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chazzan Helfgott - Sheyibone  At the Kinus Hashluchim Banquet",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
    }
   }
  ],

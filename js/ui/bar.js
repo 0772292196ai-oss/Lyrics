@@ -33,6 +33,8 @@ export function initBar() {
       h('div', { class: 'seek' }, el.cur, el.seek, el.dur)),
     h('div', { class: 'bar-end' }, el.like, el.more, h('div', { class: 'vol' }, el.mute, el.vol), el.queueBtn));
   // dock
+  el.msg = h('div', { class: 'dock-msg', hidden: true });
+  $('.dock-video').append(el.msg);
   el.dockTitle = $('#dock-title'); el.dockArtist = $('#dock-artist'); el.dockActions = $('#dock-actions');
   $('#dock-toggle').addEventListener('click', () => setExpanded(!dock.classList.contains('expanded')));
   $('#scrim').addEventListener('click', () => setExpanded(false));
@@ -67,6 +69,14 @@ function update() {
       h('a', { class: 'btn sm', href: Pl.getOpenUrl(s), target: '_blank', rel: 'noopener noreferrer' }, icon('ext'), 'צפייה ביוטיוב'));
     $('#live').textContent = 'עכשיו: ' + s.title;
   }
+  el.msg.hidden = !(P.blocked || P.tap || P.stall);
+  if (P.blocked) el.msg.replaceChildren(h('b', {}, 'נגן יוטיוב נחסם'), h('span', {}, 'ייתכן שסינון תוכן או חוסם פרסומות חוסם הטמעות יוטיוב.'),
+    h('a', { class: 'btn sm', href: Pl.getOpenUrl(s), target: '_blank', rel: 'noopener noreferrer' }, 'צפייה ביוטיוב'),
+    h('button', { type: 'button', class: 'btn sm', onclick: Pl.retry }, 'נסו שוב'));
+  else if (P.stall) el.msg.replaceChildren(h('b', {}, 'הסרטון לא נטען'), h('span', {}, 'ייתכן שהוא חסום ברשת שלכם.'),
+    h('a', { class: 'btn sm', href: Pl.getOpenUrl(s), target: '_blank', rel: 'noopener noreferrer' }, 'צפייה ביוטיוב'),
+    h('button', { type: 'button', class: 'btn sm', onclick: () => Pl.next(false) }, 'השיר הבא'));
+  else if (P.tap) el.msg.replaceChildren(h('button', { type: 'button', class: 'btn', onclick: Pl.kick }, 'לחצו כדי להתחיל'));
   el.play.replaceChildren(icon(P.playing ? 'pause' : 'play', 'fill'));
   el.play.setAttribute('aria-label', P.playing ? 'השהה' : 'נגן');
   el.shuffle.setAttribute('aria-pressed', P.shuffle); el.shuffle.classList.toggle('on', P.shuffle);

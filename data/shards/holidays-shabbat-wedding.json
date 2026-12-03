@@ -80,6 +80,124 @@
    ]
   },
   {
+   "id": "baruch-chait",
+   "name": "ברוך חייט",
+   "nameEn": "Baruch Chait",
+   "aliases": [
+    "ברוך חייט",
+    "Boruch Chait",
+    "Baruch Chait"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "pinky-weber",
+   "name": "פינקי וובר",
+   "nameEn": "Pinky Weber",
+   "aliases": [
+    "פינקי ווובר",
+    "Pinky Weber"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "mrm-all-stars",
+   "name": "כוכבי MRM",
+   "nameEn": "MRM All Stars",
+   "aliases": [
+    "MRM",
+    "MRM All Stars"
+   ],
+   "type": "group",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "yeshiva-maarava-choir",
+   "name": "מקהלת ישיבת מערבא",
+   "nameEn": "Yeshiva Maarava Choir",
+   "aliases": [
+    "ישיבת מערבא",
+    "Maarava"
+   ],
+   "type": "choir",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "meshorerim-choir",
+   "name": "מקהלת משוררים",
+   "nameEn": "Meshorerim Choir",
+   "aliases": [
+    "משוררים",
+    "Meshorerim"
+   ],
+   "type": "choir",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "yonatan-bloy",
+   "name": "יונתן בלוי",
+   "nameEn": "Yonatan Bloy",
+   "aliases": [
+    "יונתן בלוי",
+    "Yonatan Bloy"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "motty-ilowitz",
+   "name": "מוטי אילוביץ",
+   "nameEn": "Motty Ilowitz",
+   "aliases": [
+    "מוטי אילאוויטש",
+    "Motty Ilowitz"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "eliyahu-chait",
+   "name": "אליהו חייט",
+   "nameEn": "Eliyahu Chait",
+   "aliases": [
+    "אליהו חייט",
+    "Eliyahu Chait"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "yisroel-laub",
+   "name": "ישראל לאוב",
+   "nameEn": "Yisroel Laub",
+   "aliases": [
+    "ישראל לאוב",
+    "Yisroel Laub"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
    "id": "fried",
    "name": "אברהם פריד",
    "nameEn": "Avraham Fried",
@@ -122,12 +240,51 @@
    ]
   },
   {
+   "id": "ohad-moskowitz",
+   "name": "אוהד מושקוביץ",
+   "nameEn": "Ohad Moskowitz",
+   "aliases": [
+    "אוהד מושקוביץ",
+    "חזן אוהד"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "shloime-daskal",
+   "name": "שלמה דסקל",
+   "nameEn": "Shloime Daskal",
+   "aliases": [
+    "שלומי דסקל",
+    "דסקל"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
    "id": "lipa-schmeltzer",
    "name": "ליפא שמלצר",
    "nameEn": "Lipa Schmeltzer",
    "aliases": [
     "ליפא",
     "Lipa"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "shmueli-ungar",
+   "name": "שמילי אונגר",
+   "nameEn": "Shmueli Ungar",
+   "aliases": [
+    "שמואלי אונגר"
    ],
    "type": "solo",
    "tags": [
@@ -159,6 +316,18 @@
    "tags": [
     "boidem",
     "chassidic"
+   ]
+  },
+  {
+   "id": "yedidim-choir",
+   "name": "מקהלת ידידים",
+   "nameEn": "Yedidim Choir",
+   "aliases": [
+    "ידידים"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
    ]
   },
   {
@@ -198,6 +367,30 @@
    ]
   },
   {
+   "id": "david-werdyger",
+   "name": "החזן דוד ורדיגר",
+   "nameEn": "David Werdyger",
+   "aliases": [
+    "דוד ורדיגר"
+   ],
+   "type": "solo",
+   "tags": [
+    "chazzanut"
+   ]
+  },
+  {
+   "id": "eitan-katz",
+   "name": "איתן כץ",
+   "nameEn": "Eitan Katz",
+   "aliases": [
+    "איתן כץ"
+   ],
+   "type": "solo",
+   "tags": [
+    "nigunim"
+   ]
+  },
+  {
    "id": "yosef-moshe-kahana",
    "name": "יוסף משה כהנא",
    "nameEn": "Yosef Moshe Kahana",
@@ -210,6 +403,18 @@
    ]
   },
   {
+   "id": "joey-newcomb",
+   "name": "ג'ואי ניוקומב",
+   "nameEn": "Joey Newcomb",
+   "aliases": [
+    "ג'וי ניוקומב"
+   ],
+   "type": "solo",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
    "id": "baruch-levine",
    "name": "ברוך לוין",
    "nameEn": "Baruch Levine",
@@ -219,6 +424,263 @@
    "type": "solo",
    "tags": [
     "contemporary"
+   ]
+  },
+  {
+   "id": "ari-goldwag",
+   "name": "ארי גולדוואג",
+   "nameEn": "Ari Goldwag",
+   "aliases": [
+    "גולדוואג",
+    "Goldvag"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "shloime-gertner",
+   "name": "שלומי גרטנר",
+   "nameEn": "Shloime Gertner",
+   "aliases": [
+    "גרטנר"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "zalman-goldstein",
+   "name": "זלמן גולדשטיין",
+   "nameEn": "Zalman Goldstein",
+   "aliases": [
+    "Zalman Goldstein"
+   ],
+   "type": "solo",
+   "tags": [
+    "chabad",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "freilach-band",
+   "name": "פריילעך בנד",
+   "nameEn": "Freilach Band",
+   "aliases": [
+    "Freilach Instrumentals"
+   ],
+   "type": "group",
+   "tags": [
+    "wedding",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "moshe-mendlowitz",
+   "name": "משה מנדלוביץ",
+   "nameEn": "Moshe Mendlowitz",
+   "aliases": [
+    "משה מנדלוביץ",
+    "Moishe Mendlowitz",
+    "מנדלוביץ"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "boidem"
+   ]
+  },
+  {
+   "id": "dovid-gabay",
+   "name": "דוד גבאי",
+   "nameEn": "Dovid Gabay",
+   "aliases": [
+    "דוד גבאי",
+    "דוד גאבאי",
+    "Gabay",
+    "David Gabay"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
+   ]
+  },
+  {
+   "id": "ahrele-samet",
+   "name": "אהרל'ה סמט",
+   "nameEn": "Ahrele Samet",
+   "aliases": [
+    "אהרלה סאמעט",
+    "אהרל'ה סאמעט",
+    "Aharele Samet",
+    "Aharale Samet",
+    "Aharon Samet"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic"
+   ]
+  },
+  {
+   "id": "dudi-kalish",
+   "name": "דודי קאליש",
+   "nameEn": "Dudi Kalish",
+   "aliases": [
+    "דודי קליש",
+    "Dudy Kalish",
+    "Dudi Kalisch",
+    "Dudy Kalisch"
+   ],
+   "type": "solo",
+   "tags": [
+    "chassidic",
+    "chabad"
+   ]
+  },
+  {
+   "id": "uncle-moishy",
+   "name": "הדוד משה והמצווה מן",
+   "nameEn": "Uncle Moishy & the Mitzvah Men",
+   "aliases": [
+    "הדוד משה",
+    "אנקל מוישי",
+    "Uncle Moishy",
+    "Moshe Tannenbaum",
+    "Mitzvah Men"
+   ],
+   "type": "group",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "malchus-choir",
+   "name": "מקהלת מלכות",
+   "nameEn": "Malchus Choir",
+   "aliases": [
+    "מלכות",
+    "מקהלת מלכות",
+    "Malchus"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "new-york-boys-choir",
+   "name": "מקהלת נ.י. בויז",
+   "nameEn": "New York Boys Choir",
+   "aliases": [
+    "NYBC",
+    "New York Boys Choir",
+    "מקהלת ניו יורק"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "zusha",
+   "name": "זושא",
+   "nameEn": "Zusha",
+   "aliases": [
+    "להקת זושא",
+    "Zusha Band",
+    "Zusha"
+   ],
+   "type": "group",
+   "tags": [
+    "chassidic",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "itzik-dadya",
+   "name": "איציק דדיה",
+   "nameEn": "Itzik Dadya",
+   "aliases": [
+    "איציק דדיה",
+    "Itzik Dadia",
+    "Itsik Dadya",
+    "דדיה"
+   ],
+   "type": "solo",
+   "tags": [
+    "sephardi",
+    "contemporary"
+   ]
+  },
+  {
+   "id": "yosef-karduner",
+   "name": "יוסף קרדונר",
+   "nameEn": "Yosef Karduner",
+   "aliases": [
+    "קרדונר",
+    "Karduner"
+   ],
+   "type": "solo",
+   "tags": [
+    "breslov",
+    "nigunim"
+   ]
+  },
+  {
+   "id": "aryeh-kunstler",
+   "name": "אריה קונסטלר",
+   "nameEn": "Aryeh Kunstler",
+   "aliases": [
+    "קונסטלר"
+   ],
+   "type": "solo",
+   "tags": [
+    "breslov"
+   ]
+  },
+  {
+   "id": "chasidimlach-choir",
+   "name": "מקהלת חסידימלעך",
+   "nameEn": "Chasidimlach Choir",
+   "aliases": [
+    "חסידימלעך",
+    "Chassidimlach",
+    "Chasidimlech"
+   ],
+   "type": "choir",
+   "tags": [
+    "kids"
+   ]
+  },
+  {
+   "id": "zemiros-choir",
+   "name": "מקהלת זמירות",
+   "nameEn": "Zemiros Choir",
+   "aliases": [
+    "זמירות",
+    "Zemiros Group",
+    "The Zemiros Group"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
+   ]
+  },
+  {
+   "id": "nerenah-choir",
+   "name": "מקהלת נרננה",
+   "nameEn": "Nerenah Choir",
+   "aliases": [
+    "נרננה",
+    "Nerenna",
+    "Nerenah"
+   ],
+   "type": "choir",
+   "tags": [
+    "vocal"
    ]
   }
  ],
@@ -246,6 +708,22 @@
     "eli-marcus"
    ],
    "year": 2024
+  },
+  {
+   "id": "mbd-kumzitz-live",
+   "title": "קומזיץ (לייב)",
+   "artistIds": [
+    "mbd"
+   ],
+   "year": 2003
+  },
+  {
+   "id": "shwekey-music-of-shabbos-erev-shabbos",
+   "title": "The Music of Shabbos - Erev Shabbos",
+   "artistIds": [
+    "shwekey"
+   ],
+   "year": 2025
   }
  ],
  "songs": [
@@ -1177,7 +1655,7 @@
    "artistIds": [
     "shwekey"
    ],
-   "albumId": null,
+   "albumId": "shwekey-music-of-shabbos-erev-shabbos",
    "categories": [
     "chassidic"
    ],
@@ -1185,7 +1663,7 @@
     "shabbat"
    ],
    "kind": "studio",
-   "year": null,
+   "year": 2025,
    "youtubeId": "5zm-I3A7s_A",
    "durationSec": null,
    "credits": {},
@@ -1410,7 +1888,7 @@
    "youtubeId": "v4GL_ksVcQk",
    "durationSec": null,
    "credits": {},
-   "featured": false,
+   "featured": true,
    "addedAt": "2026-12-02",
    "verified": {
     "ytTitle": "Legends Unite (feat. Mordechai Ben David, Avraham Fried, Yaakov Shwekey & The Shira Choir)",
@@ -1501,33 +1979,6 @@
    }
   },
   {
-   "id": "fried-im-eshkachech-yerushalayim",
-   "title": "אם אשכחך ירושלים",
-   "titleEn": "Im Eshkachech Yerushalayim",
-   "artistIds": [
-    "fried"
-   ],
-   "albumId": null,
-   "categories": [
-    "chassidic"
-   ],
-   "occasions": [
-    "yerushalayim"
-   ],
-   "kind": "live",
-   "year": null,
-   "youtubeId": "jUSfqtK5WWA",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-02",
-   "verified": {
-    "ytTitle": "Avraham Fried singing   Im eshkachech Yerushalayim, אִם אֶשְׁכָּחֵךְ יְרוּשָׁלָיִם אברהם פריד",
-    "ytChannel": "The Stewie & Jerry & Friends fun Channel ",
-    "checkedAt": "2026-12-02"
-   }
-  },
-  {
    "id": "fried-yerushalayim-shebalev",
    "title": "ירושלים שבלב",
    "titleEn": "Yerushalayim Shebalev",
@@ -1555,10 +2006,11 @@
    }
   },
   {
-   "id": "mordechai-shapiro-yerushalayim-freilach-band",
-   "title": "ירושלים",
+   "id": "freilach-band-yerushalayim-freilach-band",
+   "title": "ירושלים (עם איציק דדיה)",
    "titleEn": "Yerushalayim Freilach Band",
    "artistIds": [
+    "freilach-band",
     "mordechai-shapiro"
    ],
    "albumId": null,
@@ -1666,34 +2118,6 @@
    }
   },
   {
-   "id": "shloime-dachs-nekom-avinu-malkeinu",
-   "title": "אבינו מלכנו",
-   "titleEn": "Nekom Avinu Malkeinu",
-   "artistIds": [
-    "shloime-dachs",
-    "beri-weber"
-   ],
-   "albumId": null,
-   "categories": [
-    "chassidic"
-   ],
-   "occasions": [
-    "holidays"
-   ],
-   "kind": "studio",
-   "year": null,
-   "youtubeId": "33mVTOGp4Js",
-   "durationSec": null,
-   "credits": {},
-   "featured": false,
-   "addedAt": "2026-12-02",
-   "verified": {
-    "ytTitle": "Nekom - Avinu Malkeinu |  Mordechai Ben David | Instrumental  Backing Track",
-    "ytChannel": "all-playbacks Jewish Backing Tracks",
-    "checkedAt": "2026-12-02"
-   }
-  },
-  {
    "id": "yeshiva-boys-choir-maoz-tzur",
    "title": "מעוז צור",
    "titleEn": "Maoz Tzur",
@@ -1774,7 +2198,2292 @@
     "ytChannel": "Simcha Jacoby - Topic",
     "checkedAt": "2026-12-02"
    }
+  },
+  {
+   "id": "lipa-schmeltzer-oy-chanukah",
+   "title": "אוי חנוכה",
+   "titleEn": "Oy Chanukah",
+   "artistIds": [
+    "lipa-schmeltzer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "lhLRpJUGL54",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "SAMEACH PRESENTS: LIPA - OY CHANUKAH!",
+    "ytChannel": "SameachMusic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "lipa-schmeltzer-oy-chanukah-live",
+   "title": "אוי חנוכה (בהופעה)",
+   "titleEn": "Oy Chanukah Live",
+   "artistIds": [
+    "lipa-schmeltzer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "live",
+   "year": 2007,
+   "youtubeId": "nPT_R8pE9aM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Oy Chanukah (Live)",
+    "ytChannel": "Lipa Schmeltzer - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "lipa-schmeltzer-shnooder",
+   "title": "שנודר",
+   "titleEn": "Shnooder",
+   "artistIds": [
+    "lipa-schmeltzer"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "54LsgOx7JNE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Lipa \"Shnooder\"",
+    "ytChannel": "Lipa Schmeltzer",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-happy-chanukah",
+   "title": "Happy Chanukah",
+   "titleEn": "Happy Chanukah",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "v8EmFPYt_jc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Happy Chanukah",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-al-hanisim-uncle-moishy",
+   "title": "על הניסים",
+   "titleEn": "Al Hanisim Uncle Moishy",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "hLmVz9nteuQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Al Hanisim",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-pesach-uncle-moishy",
+   "title": "פסח",
+   "titleEn": "Pesach Uncle Moishy",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "uBc-jYP-CPs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Pesach",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-al-achas-pesach-sing-along",
+   "title": "על אחת - שירי סדר פסח",
+   "titleEn": "Al Achas Pesach Sing-Along",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "BtPl-jqMBrc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Uncle Moishy's Pesach Sing-A-Long - Al Achas",
+    "ytChannel": "Uncle Moishy's World",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-dayeinu-pesach-sing-along",
+   "title": "דיינו - שירי סדר פסח",
+   "titleEn": "Dayeinu Pesach Sing-Along",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "Dk8Yz2hL1ic",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Uncle Moishy's Pesach Sing-A-Long - Dayeinu",
+    "ytChannel": "Uncle Moishy's World",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-vihi-she-omdah-pesach-sing-along",
+   "title": "והיא שעמדה - שירי סדר פסח",
+   "titleEn": "Vihi She'omdah Pesach Sing-Along",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "_BocUQ3qtFM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Uncle Moishy's Pesach Sing-A-Long - Vi'hee She'omdah",
+    "ytChannel": "Uncle Moishy's World",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-baruch-hamakom-pesach-sing-along",
+   "title": "ברוך המקום - שירי סדר פסח",
+   "titleEn": "Baruch Hamakom Pesach Sing-Along",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "K_3k5vpBo_8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Uncle Moishy's Pesach Sing-A-Long - Baruch Hamakom",
+    "ytChannel": "Uncle Moishy's World",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-chasal-siddur-pesach-sing-along",
+   "title": "חסל סידור פסח",
+   "titleEn": "Chasal Siddur Pesach Sing-Along",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "nMJtHv7Lm3A",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Uncle Moishy's Pesach Sing-A-Long - Chasal Seder Pesach",
+    "ytChannel": "Uncle Moishy's World",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-purim-uncle-moishy",
+   "title": "פורים",
+   "titleEn": "Purim Uncle Moishy",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": null,
+   "youtubeId": "DMv9N4WyROQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Purim",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-shabbos-kodesh-yom-tov-ehrlich",
+   "title": "שבת קודש (ר' יום טוב אהרליך)",
+   "titleEn": "Shabbos Kodesh Yom Tov Ehrlich",
+   "artistIds": [
+    "fried"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2024,
+   "youtubeId": "FJQ4tCEwcMU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Shabbos Kodesh ( R' Yom Tov Ehrlich) - Avraham Fried",
+    "ytChannel": "Avraham Fried אברהם פריד",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-preparing-for-shabbos",
+   "title": "מתכוננים לשבת",
+   "titleEn": "Preparing for Shabbos",
+   "artistIds": [
+    "fried"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2010,
+   "youtubeId": "FSomYbxioDQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Preparing For Shabbos",
+    "ytChannel": "Avraham Fried - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-shabbos-medley",
+   "title": "מחרוזת שבת",
+   "titleEn": "Shabbos Medley",
+   "artistIds": [
+    "fried"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2010,
+   "youtubeId": "cS7ZMt-IC8o",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Shabbos Medley",
+    "ytChannel": "Avraham Fried - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mbd-just-one-shabbos",
+   "title": "Just One Shabbos",
+   "titleEn": "Just One Shabbos",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "55tPaMleVgs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Just One Shabbos",
+    "ytChannel": "Mordechai Ben David - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mbd-shabbos-in-mezhibozh",
+   "title": "שבת אין מעזיבוז",
+   "titleEn": "Shabbos in Mezhibozh",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "boidem",
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "mvnLmKf19uI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Shabbos In Meziboz - שבת און מעזיבוז",
+    "ytChannel": "Mordechai Ben David - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-chukosehu",
+   "title": "חוקוסהו",
+   "titleEn": "Chukosehu",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "bFXoU_9Fm4Q",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chukosehu",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "ohad-moskowitz-mi-adir-and-im-eshkachech",
+   "title": "מי אדיר ואם אשכחך",
+   "titleEn": "Mi Adir and Im Eshkachech",
+   "artistIds": [
+    "ohad-moskowitz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "9e51rEGoJpk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Ohad Moskowitz \"Mi Adir & Im Eskocheich-Shwekey\" An Aaron Teitelbaum Production",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mbd-venisgov",
+   "title": "וניסגב",
+   "titleEn": "Venisgov",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": "mbd-kumzitz-live",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "live",
+   "year": 2003,
+   "youtubeId": "fLTk-7Fw1lM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Venisgov - Mordechai Ben David",
+    "ytChannel": "Musica Beney Tzion",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mbd-lulei",
+   "title": "לולי",
+   "titleEn": "Lulei",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": "mbd-kumzitz-live",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "live",
+   "year": 2003,
+   "youtubeId": "rY1FA7H6pEA",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Lulei - Mordechai Ben David",
+    "ytChannel": "Musica Beney Tzion",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mbd-moshiach",
+   "title": "משיח",
+   "titleEn": "Moshiach",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": "mbd-kumzitz-live",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "live",
+   "year": 2003,
+   "youtubeId": "-sE3toRx5ho",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Moshiach - Mordechai Ben David",
+    "ytChannel": "Musica Beney Tzion",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eitan-katz-lulei-eitan-katz",
+   "title": "לולי",
+   "titleEn": "Lulei Eitan Katz",
+   "artistIds": [
+    "eitan-katz",
+    "joey-newcomb"
+   ],
+   "albumId": null,
+   "categories": [
+    "nigunim"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "kydr-fZGOLo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Lulei - Eitan Katz Feat. Joey Newcomb | לולי תורתך - איתן כ״ץ מארח את ג׳ואי ניוקומב",
+    "ytChannel": "Eitan Katz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eitan-katz-ki-karov",
+   "title": "כי קרוב",
+   "titleEn": "Ki Karov",
+   "artistIds": [
+    "eitan-katz"
+   ],
+   "albumId": null,
+   "categories": [
+    "nigunim"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "Xh8J2YQUb_E",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Eitan Katz - Ki Karov  | Live in Jerusalem 2 | איתן כ״ץ - כי קרוב",
+    "ytChannel": "Eitan Katz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eitan-katz-karvah",
+   "title": "קרבה",
+   "titleEn": "Karvah",
+   "artistIds": [
+    "eitan-katz",
+    "zusha"
+   ],
+   "albumId": null,
+   "categories": [
+    "nigunim"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "T_KuOGC_1wo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Karvah - Eitan Katz feat. Zusha - קרבה - איתן כ״ץ מארח את זושא",
+    "ytChannel": "Eitan Katz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eitan-katz-nigun-chazak",
+   "title": "ניגון חזק",
+   "titleEn": "Nigun Chazak",
+   "artistIds": [
+    "eitan-katz"
+   ],
+   "albumId": null,
+   "categories": [
+    "nigunim"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "sqXx1DMcSCs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Eitan Katz - Nigun Chazak (Official Audio)",
+    "ytChannel": "Eitan Katz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shloime-dachs-chuppah-medley",
+   "title": "חופה",
+   "titleEn": "Chuppah Medley",
+   "artistIds": [
+    "shloime-dachs",
+    "shmueli-ungar"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "350f4EYpqhw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chuppah - Shloime Dachs Orchestra ft. Shmueli Ungar & Zemiros | חופה -שלומי דקס, שמואלי אנגר, זמירות",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shloime-daskal-hora-set",
+   "title": "סט הורה",
+   "titleEn": "Hora Set",
+   "artistIds": [
+    "shloime-daskal",
+    "yedidim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "T_puA2xSXOc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Shloime Daskal & Yedidim Choir \"Hora Set \"An Aaron Teitelbaum Production",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-yerushalayim-shwekey",
+   "title": "ירושלים",
+   "titleEn": "Yerushalayim Shwekey",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "studio",
+   "year": 2002,
+   "youtubeId": "-d4SKYPHbqo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Yerushalayim",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-havdalah-niggun",
+   "title": "ניגון הבדלה",
+   "titleEn": "Havdalah Niggun",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "nigun",
+   "year": null,
+   "youtubeId": "BoatfF8e5Mg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Havdalah Niggun",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "zusha-venahapoch-hu",
+   "title": "ונהפוך הוא",
+   "titleEn": "Venahapoch Hu",
+   "artistIds": [
+    "zusha"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "jSn8BQqlTH4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Watch Zusha Singing Meilech Kohn's \"Venahapoch Hu\" Lekovid Purim!",
+    "ytChannel": "Simchasgram",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-bo-shabbos",
+   "title": "בא שבת",
+   "titleEn": "Bo Shabbos",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": "shwekey-music-of-shabbos-erev-shabbos",
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "iSItz482mjM",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Bo Shabbos",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-its-time-to-say-good-shabbos",
+   "title": "It's Time to Say Good Shabbos",
+   "titleEn": "Its Time to Say Good Shabbos",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": "shwekey-music-of-shabbos-erev-shabbos",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "zlAr-ElyPEk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "It's Time to Say Good Shabbos",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-just-one-shabbos-shwekey",
+   "title": "Just One Shabbos (שוואקי)",
+   "titleEn": "Just One Shabbos Shwekey",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": "shwekey-music-of-shabbos-erev-shabbos",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "jU_aZf1IsKs",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Just One Shabbos",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-candles",
+   "title": "Candles",
+   "titleEn": "Candles",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": "shwekey-music-of-shabbos-erev-shabbos",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "Ap1HVYmW3Yc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Candles",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-am-mikadishei",
+   "title": "עם מקדשי שביעי",
+   "titleEn": "Am Mikadishei",
+   "artistIds": [
+    "shwekey",
+    "baruch-chait",
+    "yeshiva-maarava-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "oWtjiPnvKGo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Am Mikadishei",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-eitz-chaim",
+   "title": "עץ חיים",
+   "titleEn": "Eitz Chaim",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "3P9hGTyzO6w",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Eitz Chaim",
+    "ytChannel": "Yaakov Shwekey - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eli-marcus-shabbat-medley-eli-marcus",
+   "title": "מחרוזת שבת",
+   "titleEn": "Shabbat Medley Eli Marcus",
+   "artistIds": [
+    "eli-marcus"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "0BRMmpBvGsY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Shabbat Medley",
+    "ytChannel": "Jewish Learning Institute",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-nigun-for-shabbos-and-yom-tov",
+   "title": "ניגון לשבת וליום טוב",
+   "titleEn": "Nigun for Shabbos and Yom Tov",
+   "artistIds": [
+    "fried"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic",
+    "nigunim"
+   ],
+   "occasions": [
+    "shabbat"
+   ],
+   "kind": "nigun",
+   "year": 1996,
+   "youtubeId": "UrOdsTa8pJw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Nigun for Shabbos and Yom Tov",
+    "ytChannel": "Avraham Fried - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shloime-dachs-2nd-dance-dachs-orchestra",
+   "title": "ריקוד שני",
+   "titleEn": "2nd Dance Dachs Orchestra",
+   "artistIds": [
+    "shloime-dachs"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": 2010,
+   "youtubeId": "ztRevs0MvKc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "2nd Dance",
+    "ytChannel": "Shloime Dachs - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-second-dance-medley-beri-weber",
+   "title": "מחרוזת ריקוד שני (עם בערי וובר ומקהלת ידידים)",
+   "titleEn": "Second Dance Medley Beri Weber",
+   "artistIds": [
+    "freilach-band",
+    "beri-weber",
+    "yedidim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "enIBSFWh7Vk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Freilach Band on a high! - Second Dance Medley ft. Beri Weber & Yedidim Choir",
+    "ytChannel": "Freilach Band",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-second-dance-medley-eli-marcus",
+   "title": "מחרוזת ריקוד שני (עם אלי מרקוס ומשוררים)",
+   "titleEn": "Second Dance Medley Eli Marcus",
+   "artistIds": [
+    "freilach-band",
+    "eli-marcus",
+    "meshorerim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "M6us8q4LIAY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Freilach \"2nd Dance Medley\" ft. Eli Marcus & Meshorerim",
+    "ytChannel": "Freilach Band",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shloime-dachs-outdoor-chupah-dachs",
+   "title": "חופה בחוץ",
+   "titleEn": "Outdoor Chupah Dachs",
+   "artistIds": [
+    "shloime-dachs",
+    "zemiros-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "vkRy9gYHRmQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Shloime & Dovid Dachs, Zemiros Group - Outdoor Chupah",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eli-marcus-mazel-tov-eli-marcus",
+   "title": "מזל טוב",
+   "titleEn": "Mazel Tov Eli Marcus",
+   "artistIds": [
+    "eli-marcus"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "studio",
+   "year": 2025,
+   "youtubeId": "rD55vTq5c4Q",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Mazel Tov",
+    "ytChannel": "Eli Marcus - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-yomim-noraim-medley-freilach",
+   "title": "מחרוזת ימים נוראים (פריילאך)",
+   "titleEn": "Yomim Noraim Medley Freilach",
+   "artistIds": [
+    "freilach-band",
+    "shira-choir",
+    "shloime-daskal",
+    "ahrele-samet",
+    "pinky-weber"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "CULo2S4GNBo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Yomim Noraim Medley - Freilach Band, Shira Choir, Shloime Daskal, Ahrele Samet, Pinky Weber, S Brodt",
+    "ytChannel": "Freilach Band",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-machnisei-rachamim",
+   "title": "מכניסי רחמים",
+   "titleEn": "Machnisei Rachamim",
+   "artistIds": [
+    "fried",
+    "shira-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "live",
+   "year": 2005,
+   "youtubeId": "P9ar3qgOH2Y",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Machnisei Rachamim by Avraham Fried",
+    "ytChannel": "Chabad Telethon",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-hamelech",
+   "title": "המלך",
+   "titleEn": "Hamelech",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "DC_6Aj8RIK8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "יעקב שוואקי - המלך | Yaakov Shwekey - Hamelech",
+    "ytChannel": "Yaakov Shwekey יעקב שוואקי",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mbd-vechol-maaminim",
+   "title": "וכל מאמינים",
+   "titleEn": "Vechol Maaminim",
+   "artistIds": [
+    "mbd"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "dZTG3uh1VBo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Mordechai Ben David - V'chol Maminim",
+    "ytChannel": "Marth Ortega",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-malachei-rachamim",
+   "title": "מלאכי רחמים",
+   "titleEn": "Malachei Rachamim",
+   "artistIds": [
+    "freilach-band"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "lFr059824mw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Malachei Rachamim",
+    "ytChannel": "Freilach Band - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-avraham-fried-hebrew-hits-simchas-beis-hashoeva",
+   "title": "ההיטים העבריים של אברהם פריד (שמחת בית השואבה)",
+   "titleEn": "Avraham Fried Hebrew Hits Simchas Beis Hashoeva",
+   "artistIds": [
+    "freilach-band",
+    "fried",
+    "shloime-daskal",
+    "benny-friedman",
+    "itzik-dadya",
+    "yedidim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "aLIitRRHt0w",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Avraham Fried's Hebrew Hits | Freilach Band, Fried, Dadya, Benny, Daskal & Yedidim",
+    "ytChannel": "Freilach Band",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-hanan-ben-ari-medley-simchas-beis-hashoeva",
+   "title": "מחרוזת חנן בן ארי (שמחת בית השואבה)",
+   "titleEn": "Hanan Ben Ari Medley Simchas Beis Hashoeva",
+   "artistIds": [
+    "freilach-band",
+    "benny-friedman",
+    "shulem-lemmer",
+    "itzik-dadya",
+    "yedidim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "MO2rgwQBFR8",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Hanan Ben Ari Medley | Freilach ft. Benny Friedman Shulem Lemmer Itzik Dadya & Yedidim",
+    "ytChannel": "Freilach Band",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "malchus-choir-pesach-maaseh",
+   "title": "פסח (מעשה)",
+   "titleEn": "Pesach Maaseh",
+   "artistIds": [
+    "malchus-choir",
+    "shloime-gertner",
+    "dudi-kalish",
+    "ahrele-samet",
+    "chasidimlach-choir",
+    "yonatan-bloy"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "9FN1TjcOhmk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "פסח - מקהלת מלכות, שלוימי גרטנר, דודי קאליש, אהרלה סאמט, מקהלת חסידימלעך, יונתן בלוי - מעשה| Malchus",
+    "ytChannel": "מקהלת מלכות - Malchut Choir",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eli-marcus-pesach-medley-eli-marcus",
+   "title": "מחרוזת פסח",
+   "titleEn": "Pesach Medley Eli Marcus",
+   "artistIds": [
+    "eli-marcus"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "2OcMyxvYuiU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Eli Marcus - Pesach Medley",
+    "ytChannel": "elimarcusmusic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "zalman-goldstein-pesach-medley-chabad-classics",
+   "title": "מחרוזת פסח (חב\"ד קלאסיקס)",
+   "titleEn": "Pesach Medley Chabad Classics",
+   "artistIds": [
+    "zalman-goldstein"
+   ],
+   "albumId": null,
+   "categories": [
+    "chabad"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": 1999,
+   "youtubeId": "emExrF3RK44",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Pesach Medley",
+    "ytChannel": "Zalman Goldstein - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mrm-all-stars-chad-gadyo-byiddish",
+   "title": "חד גדיא ביידיש",
+   "titleEn": "Chad Gadyo BYiddish",
+   "artistIds": [
+    "mrm-all-stars"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": 2021,
+   "youtubeId": "A7KOXRkd-uY",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chad Gadyo B'Yiddish",
+    "ytChannel": "MRM All Stars - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-the-torah-and-the-nations",
+   "title": "התורה והאומות",
+   "titleEn": "The Torah and the Nations",
+   "artistIds": [
+    "fried"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": 2010,
+   "youtubeId": "1GHMUhz_4oI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "The Torah and the Nations",
+    "ytChannel": "Avraham Fried - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "uncle-moishy-shavuos-uncle-moishy",
+   "title": "שבועות",
+   "titleEn": "Shavuos Uncle Moishy",
+   "artistIds": [
+    "uncle-moishy"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": 2017,
+   "youtubeId": "9BgFajm6zJo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Shavuos",
+    "ytChannel": "Uncle Moishy - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benny-friedman-chag-purim",
+   "title": "חג פורים",
+   "titleEn": "Chag Purim",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": "benny-friedman-it-sounds-like-purim",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "UyhUhCyfCys",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chag Purim",
+    "ytChannel": "Benny Friedman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benny-friedman-adeloyoda",
+   "title": "אדלוידע",
+   "titleEn": "Adeloyoda",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": "benny-friedman-it-sounds-like-purim",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "By9SWJt8jNk",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Adeloyoda",
+    "ytChannel": "Benny Friedman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eli-marcus-purim-kepurim",
+   "title": "פורים כפורים",
+   "titleEn": "Purim KePurim",
+   "artistIds": [
+    "eli-marcus",
+    "nerenah-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "WJb5u9lwLXI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Purim K'Purim in Caribbean, Yisroel Adler - Eli Marcus - Neranena פורים כפורים, אדלר - נרננה - מרקוס",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benny-friedman-oy-chanukah-benny-friedman",
+   "title": "אוי חנוכה (בני פרידמן)",
+   "titleEn": "Oy Chanukah Benny Friedman",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": "benny-friedman-it-sounds-like-chanukah",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "4l1deHhP41E",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Oy Chanukah",
+    "ytChannel": "Benny Friedman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benny-friedman-chanukah-light-benny-friedman",
+   "title": "אור חנוכה (בני פרידמן)",
+   "titleEn": "Chanukah Light Benny Friedman",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": "benny-friedman-it-sounds-like-chanukah",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "tPiwXyetKIU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Chanukah Light",
+    "ytChannel": "Benny Friedman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benny-friedman-lichtalach",
+   "title": "ליכטעלעך",
+   "titleEn": "Lichtalach",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": "benny-friedman-it-sounds-like-chanukah",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "QmhVzvoKdvw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Lichtalach",
+    "ytChannel": "Benny Friedman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "benny-friedman-candlelight",
+   "title": "Candlelight",
+   "titleEn": "Candlelight",
+   "artistIds": [
+    "benny-friedman"
+   ],
+   "albumId": "benny-friedman-it-sounds-like-chanukah",
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "chanukah"
+   ],
+   "kind": "studio",
+   "year": 2022,
+   "youtubeId": "n9SCDlZLjfo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Candlelight",
+    "ytChannel": "Benny Friedman - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "fried-golus-medley",
+   "title": "מחרוזת גלות",
+   "titleEn": "Golus Medley",
+   "artistIds": [
+    "fried"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "studio",
+   "year": 2010,
+   "youtubeId": "RGNbg-YGBd0",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Golus Medley",
+    "ytChannel": "Avraham Fried - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mbd-yerushalayim-es-yerushasenu-kumzing-3",
+   "title": "ירושלים את ירושתנו (קומזינג 3)",
+   "titleEn": "Yerushalayim Es Yerushasenu Kumzing 3",
+   "artistIds": [
+    "mbd",
+    "shloime-gertner"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "yerushalayim",
+    "kumzitz"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "txKllFCpTzQ",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "קומזינג 3 - מרדכי בן דוד ושלוימי גרטנר שרים ירושלים את ירושתנו",
+    "ytChannel": "Yiddishe Ideas - יידישע ידיעות",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "david-werdyger-uvnei-yerushalayim-david-werdyger",
+   "title": "ובנה ירושלים",
+   "titleEn": "Uvnei Yerushalayim David Werdyger",
+   "artistIds": [
+    "david-werdyger"
+   ],
+   "albumId": null,
+   "categories": [
+    "chazzanut"
+   ],
+   "occasions": [
+    "yerushalayim"
+   ],
+   "kind": "chazzanut",
+   "year": null,
+   "youtubeId": "xtXCZE5YRes",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "דוד ורדיגר - ובנה ירושלים  David Werdyger - Ivneh yerishulayim",
+    "ytChannel": "Tyrni Sanddorn",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yosef-karduner-niggun-lecha-dodi-live",
+   "title": "ניגון לכה דודי (בהופעה)",
+   "titleEn": "Niggun Lecha Dodi Live",
+   "artistIds": [
+    "yosef-karduner"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov",
+    "nigunim"
+   ],
+   "occasions": [
+    "kumzitz",
+    "shabbat"
+   ],
+   "kind": "nigun",
+   "year": 2010,
+   "youtubeId": "wJKXnPkVy6c",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Niggun (L'cha Dodi) (Live)",
+    "ytChannel": "Yosef Karduner - Topic",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "aryeh-kunstler-yosef-karduner-medley",
+   "title": "מחרוזת יוסף קרדונר",
+   "titleEn": "Yosef Karduner Medley",
+   "artistIds": [
+    "aryeh-kunstler",
+    "eli-marcus"
+   ],
+   "albumId": null,
+   "categories": [
+    "breslov"
+   ],
+   "occasions": [
+    "kumzitz"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "9iicSzdlXgI",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Aryeh Kunstler & Eli Marcus \"Yosef Karduner Medley\"",
+    "ytChannel": "Aryeh Kunstler",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "ari-goldwag-chuppah-piha-pascha",
+   "title": "חופה - פיהא פסחא",
+   "titleEn": "Chuppah Piha Pascha",
+   "artistIds": [
+    "ari-goldwag"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "AjFO_Sir5no",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Ari Goldwag - Chuppah - Piha Pascha",
+    "ytChannel": "Ari Goldwag",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "moshe-mendlowitz-chupah-mendlowitz",
+   "title": "חופה",
+   "titleEn": "Chupah Mendlowitz",
+   "artistIds": [
+    "moshe-mendlowitz",
+    "shira-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "SJFk6liOJNc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Moshe Mendlowitz & Shira Choir \"Chupah\" An Aaron Teitelbaum Production",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "dovid-gabay-2nd-dance-dovid-gabay",
+   "title": "ריקוד שני בחתונה",
+   "titleEn": "2nd Dance Dovid Gabay",
+   "artistIds": [
+    "dovid-gabay"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "bCvy4vSFyn4",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Dovid Gabay sings at Wedding  An Aaron Teitelbaum Production",
+    "ytChannel": "shiezoli",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "freilach-band-amazing-first-dance-freilach-daskal",
+   "title": "ריקוד ראשון",
+   "titleEn": "Amazing First Dance Freilach Daskal",
+   "artistIds": [
+    "freilach-band",
+    "shloime-daskal"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "ewuko9pznrE",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Amazing First Dance, Freilach & Shloime Daskal",
+    "ytChannel": "Freilach Band",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "mordechai-shapiro-schar-mitzvah",
+   "title": "שכר מצווה",
+   "titleEn": "Schar Mitzvah",
+   "artistIds": [
+    "mordechai-shapiro"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "live",
+   "year": null,
+   "youtubeId": "B9ZY8Cq2gyc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Neshoma Orchestra w/ Mordechai Shapiro - Schar Mitzvah",
+    "ytChannel": "Bobby Shubowitz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "motty-ilowitz-katz-mitzva-tantz",
+   "title": "מצווה טאנץ (כץ)",
+   "titleEn": "Katz Mitzva Tantz",
+   "artistIds": [
+    "motty-ilowitz"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "kind": "dance",
+   "year": null,
+   "youtubeId": "rFc8YYRTedU",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Motty Ilowitz - Katz Mitzva Tantz | מאטי אילאוויטש ר' יאנקי כ\"ץ ע\"ה גראמען ",
+    "ytChannel": "Motty Ilowitz מאטי אילאוויטש",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eitan-katz-nigun-purim",
+   "title": "ניגון (פורים)",
+   "titleEn": "Nigun Purim",
+   "artistIds": [
+    "eitan-katz"
+   ],
+   "albumId": null,
+   "categories": [
+    "nigunim"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "EnqXhHqg7ow",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Nigun - Official Music Video - Eitan Katz | איתן כ״ץ - ניגון",
+    "ytChannel": "Eitan Katz",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "eliyahu-chait-venahafoch-hu-chait-laub",
+   "title": "ונהפוך הוא",
+   "titleEn": "Venahafoch Hu Chait Laub",
+   "artistIds": [
+    "eliyahu-chait",
+    "yisroel-laub"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "rhgV7Ry_eQo",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Eliyahu Chait ft.  Yisroel Laub \"V'NAHAFOCH HU\"",
+    "ytChannel": "אליהו חייט Eliyahu Chait",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "new-york-boys-choir-mishenichnas-adar-marbim-bsimcha-nybc",
+   "title": "משנכנס אדר מרבים בשמחה",
+   "titleEn": "Mishenichnas Adar Marbim BSimcha NYBC",
+   "artistIds": [
+    "new-york-boys-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "kids"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "kids",
+   "year": 2025,
+   "youtubeId": "uwXroC8mXBw",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Purim - New York Boys Choir - Mishenichnas Adar 5785",
+    "ytChannel": "yitzybald",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "yosef-moshe-kahana-lechayim-tish-sukkos-medley",
+   "title": "לחיים טיש סוכות - מחרוזת שירי סוכות חסידיים",
+   "titleEn": "Lechayim Tish Sukkos Medley",
+   "artistIds": [
+    "yosef-moshe-kahana"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "dMqb1JUqKEc",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "לחיים טיש סוכות / שמחת בית השואבה - מחרוזת שירי סוכות חסידיים",
+    "ytChannel": "המומלצים!",
+    "checkedAt": "2026-12-02"
+   }
+  },
+  {
+   "id": "shwekey-ki-hinei-kachomer-test",
+   "title": "כי הנה כחומר",
+   "titleEn": "Ki Hinei Kachomer Test",
+   "artistIds": [
+    "shwekey"
+   ],
+   "albumId": null,
+   "categories": [
+    "chassidic"
+   ],
+   "occasions": [
+    "holidays"
+   ],
+   "kind": "studio",
+   "year": null,
+   "youtubeId": "2j8AvdE7QQg",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-02",
+   "verified": {
+    "ytTitle": "Ki Hinei Kachomer",
+    "ytChannel": "Rabbi Shmulik Moscowitz",
+    "checkedAt": "2026-12-02"
+   }
   }
  ],
- "playlists": []
+ "playlists": [
+  {
+   "id": "hsw-chanukah",
+   "title": "שירי חנוכה",
+   "description": "אוסף שירי חנוכה של זמרים חרדים: מעוז צור, על הניסים, \"חשוף\" ושירי אור ושמחה לימי החג.",
+   "songIds": [
+    "beri-weber-light-em-up",
+    "fried-chanukah-overture",
+    "baruch-levine-chasof",
+    "benny-friedman-lots-of-latkes",
+    "benny-friedman-chanukah-feitel-von-zeidel",
+    "benny-friedman-chanukah-chag-yafeh",
+    "benny-friedman-al-hanissim-frimer",
+    "benny-friedman-chanukah-geulah-niggun-zois",
+    "benny-friedman-chanukah-the-best",
+    "yeshiva-boys-choir-maoz-tzur",
+    "yeshiva-boys-choir-chanukah-medley",
+    "lipa-schmeltzer-oy-chanukah",
+    "lipa-schmeltzer-oy-chanukah-live",
+    "uncle-moishy-happy-chanukah",
+    "uncle-moishy-al-hanisim-uncle-moishy"
+   ]
+  },
+  {
+   "id": "hsw-shabbat",
+   "title": "שירי שבת וזמירות",
+   "description": "זמירות שבת, שלום עליכם, מנוחה ושמחה, לכה דודי וניגוני הבדלה בביצועי גדולי הזמרים.",
+   "songIds": [
+    "shwekey-menucha-vesimcha-shenker",
+    "shwekey-menucha-vesimcha-bobov",
+    "shwekey-menucha-vesimcha-carlebach",
+    "shwekey-menucha-vesimcha-traditional",
+    "shwekey-lecha-dodi-levy",
+    "shwekey-mikolos-mayim-rabim",
+    "shwekey-ashorer-shira",
+    "shwekey-yismechu-katz",
+    "shwekey-horachaman",
+    "shwekey-shalom-aleichem-chabad",
+    "shwekey-shalom-aleichem-glazerson",
+    "shwekey-shalom-aleichem-goldfarb",
+    "fried-shalom-aleichem-fried",
+    "fried-shabbos-kodesh-yom-tov-ehrlich",
+    "fried-preparing-for-shabbos",
+    "fried-shabbos-medley",
+    "mbd-just-one-shabbos",
+    "mbd-shabbos-in-mezhibozh",
+    "shwekey-chukosehu",
+    "shwekey-havdalah-niggun"
+   ]
+  },
+  {
+   "id": "hsw-wedding",
+   "title": "חופה וריקודים",
+   "description": "שירי חופה, מצווה טאנץ וריקודי שמחה לחתונה החסידית.",
+   "songIds": [
+    "mbd-legends-unite",
+    "beri-weber-mitzvah-tanz",
+    "simcha-jacoby-the-chupah",
+    "ohad-moskowitz-mi-adir-and-im-eshkachech",
+    "shloime-dachs-chuppah-medley",
+    "shloime-daskal-hora-set",
+    "eli-marcus-chabad-hakafos-medley"
+   ]
+  },
+  {
+   "id": "hsw-yamim-noraim",
+   "title": "ימים נוראים ושמחת תורה",
+   "description": "תפילות וניגונים לימים הנוראים ולהקפות שמחת תורה, מ\"ונתנה תוקף\" ועד הקפות חב\"ד, גור וסאטמר.",
+   "songIds": [
+    "fried-unetaneh-tokef-live",
+    "mbd-vechol-bo-ei-olam",
+    "shulem-lemmer-yomim-noraim-medley",
+    "mbd-umibaladecha-mehera-avinu-malkeinu",
+    "shulem-lemmer-ki-hinei-kachomer",
+    "eli-marcus-rebbe-s-hakafa-and-al-hasela",
+    "eli-marcus-simchas-hatorah-toras-hashem-temima",
+    "eli-marcus-hakafa-tosh-and-sisu-vesimchu-gur",
+    "eli-marcus-ato-horieso-and-hakafa-satmar-5741",
+    "eli-marcus-hakafa-gur-bobov-and-nigun-peklach",
+    "eli-marcus-chabad-hakafos-medley"
+   ]
+  }
+ ]
 }
