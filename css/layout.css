@@ -69,3 +69,4 @@ body.has-bar #view{padding-bottom:calc(var(--bar-h) + 190px)}
 .dock-video{position:relative}
 .dock-msg{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px;text-align:center;background:rgba(0,0,0,.82);color:#fff;font-size:12px}
 .dock-msg[hidden]{display:none}
+.dock-msg .btn{color:#111;min-height:32px;padding:0 12px;font-size:12px}

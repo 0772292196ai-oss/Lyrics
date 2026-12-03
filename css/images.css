@@ -20,7 +20,7 @@
 .card.album .cover{width:100%}
 /* playlist mosaic */
 .mosaic{position:relative;aspect-ratio:16/9;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1px;overflow:hidden;place-items:center}
-.mosaic>.ic{grid-column:1/-1;grid-row:1/-1}
+.mosaic>.ic{position:absolute;inset:0;margin:auto}
 .mosaic .mcell{position:relative;display:block;width:100%;height:100%;background:var(--surface-2);overflow:hidden}
 .mosaic.single{display:block}
 .mosaic.single img{position:absolute;inset:0}
@@ -60,3 +60,6 @@
 .q-list a .avatar-img{width:32px;height:32px;margin:0}
 .q-list a.q-all{flex-direction:column;align-items:flex-start}
 .facts .artists a{display:inline-flex;align-items:center;margin-inline-end:4px}
+.cat-in strong,.cat-in .muted{display:block}
+.cat-in .muted{font-size:var(--t-sm)}
+label.chip{white-space:normal;align-items:flex-start;gap:6px;padding-block:8px}
