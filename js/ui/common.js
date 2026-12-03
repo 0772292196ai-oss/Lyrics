@@ -2,7 +2,7 @@
 import { h, icon, $$, YT_RE } from '../util/dom.js';
 import * as S from '../store.js';
 import * as Pl from '../player.js';
-import { C, KIND, songArtists, catName, isUnavail, artistSongs, albumSongs, catSongs } from '../catalog.js';
+import { C, KIND, songArtists, catName, isUnavail, artistSongs, albumSongs, catSongs, artistImage, albumImage, playlistCover, catImage, PH_ARTIST, PH_ALBUM } from '../catalog.js';
 
 export const href = {
   song: (id, from) => '#/song/' + id + (from ? '?from=' + encodeURIComponent(from) : ''),
@@ -103,15 +103,51 @@ export function songMenu(song, anchor) {
   ]);
 }
 
+// ---- images (one place that honours the images setting: normal | abstract | off) ----
+export const imgMode = S.imgMode;
+// <img> with explicit size, lazy loading and a fallback chain (fb, then removed so the tinted box stays instead of a broken icon)
+export function pic(src, { w, h: ht, alt = '', fb, pos, eager, cls } = {}) {
+  const img = h('img', { src, alt, width: w, height: ht, decoding: 'async', loading: eager ? 'eager' : 'lazy', fetchpriority: eager ? 'high' : null, class: cls });
+  if (pos) img.style.objectPosition = pos;
+  img.addEventListener('error', () => { if (fb && img.getAttribute('src') !== fb) img.src = fb; else img.remove(); });
+  return img;
+}
+// round artist avatar (cls: '', 'sm', 'lg')
+export function avatar(a, cls = '') {
+  const box = h('span', { class: 'avatar-img ' + cls }, icon('note'));
+  const mode = S.imgMode();
+  if (mode !== 'off') box.append(pic((mode === 'normal' && artistImage(a)) || PH_ARTIST, { w: 160, h: 160, alt: a.name, fb: PH_ARTIST }));
+  return box;
+}
+// square album cover
+export function cover(al, cls = '') {
+  const box = h('span', { class: 'cover ' + cls }, icon('note'));
+  const mode = S.imgMode();
+  if (mode !== 'off') box.append(pic((mode === 'normal' && albumImage(al)) || PH_ALBUM, { w: 160, h: 160, alt: 'עטיפת ' + al.title, fb: PH_ALBUM }));
+  return box;
+}
+// playlist cover: generated category cover for auto-cat-*, else a 2x2 mosaic with no empty cells
+export function plCover(pl, cls = '') {
+  const cov = playlistCover(pl), mode = S.imgMode();
+  const box = h('div', { class: 'mosaic ' + cls }, icon('note'));
+  if (mode === 'off') return box;
+  const cell = (src) => h('span', { class: 'mcell' }, pic(src, { w: 160, h: 90, fb: cov.fill }));
+  if (cov.cat || mode === 'abstract' || !cov.thumbs.length) { box.classList.add('single'); box.append(pic(cov.cat || cov.fill, { w: 320, h: 180, fb: PH_ALBUM })); return box; }
+  if (cov.thumbs.length === 1) { box.classList.add('single'); box.append(pic(cov.thumbs[0], { w: 320, h: 180, fb: cov.fill })); return box; }
+  const srcs = [...cov.thumbs]; while (srcs.length < 4) srcs.push(cov.fill);
+  box.append(...srcs.map(cell));
+  return box;
+}
+// Hebrew counts: one -> "שיר אחד", else "N שירים"
+const cnt = (one, many) => (n) => (n === 1 ? one : `${n} ${many}`);
+export const nSongs = cnt('שיר אחד', 'שירים'), nArtists = cnt('זמר אחד', 'זמרים'), nAlbums = cnt('אלבום אחד', 'אלבומים'), nPlaylists = cnt('פלייליסט אחד', 'פלייליסטים');
+export const sep = ', ';
+
 // ---- atoms ----
 export function thumb(song, { lg = false, list, from, play = true } = {}) {
   const t = h('div', { class: 'thumb' + (lg ? ' lg' : '') }, icon('note'));
-  const src = thumbUrl(song.youtubeId);
-  if (src) {
-    const img = h('img', { src, alt: '', loading: 'lazy', width: 320, height: 180 });
-    img.addEventListener('error', () => img.remove());
-    t.append(img);
-  }
+  const src = S.imgMode() === 'normal' ? thumbUrl(song.youtubeId) : '';
+  if (src) t.append(pic(src, { w: 320, h: 180 }));
   if (play) t.append(h('button', { type: 'button', class: 'play', 'aria-label': 'נגן: ' + song.title, onclick: () => playFrom(song, list) }, icon('play', 'fill')));
   return t;
 }
@@ -120,11 +156,11 @@ export function playFrom(song, list) {
   if (cur && cur.id === song.id && Pl.P.started) return Pl.togglePlay();
   Pl.playSong(song.id, list);
 }
-export function artistLinks(song) {
+export function artistLinks(song, { avatars = false } = {}) {
   const sp = h('span', { class: 'artists' });
-  const items = songArtists(song).map((a) => h('a', { href: href.artist(a.id) }, a.name));
+  const items = songArtists(song).map((a) => h('a', { href: href.artist(a.id) }, avatars && avatar(a, 'xs'), a.name));
   if (song.artistText) items.push(song.artistText);
-  items.forEach((it, i) => { if (i) sp.append('، '); sp.append(it); });
+  items.forEach((it, i) => { if (i) sp.append(sep); sp.append(it); });
   return sp;
 }
 export function likeBtn(id) {
@@ -170,27 +206,28 @@ export function songCard(song, { list } = {}) {
 }
 export function artistCard(a) {
   const n = artistSongs(a.id).length;
-  return h('a', { class: 'card', href: href.artist(a.id) }, h('div', { class: 'avatar', 'aria-hidden': 'true' }, (a.name || '?')[0]),
-    h('div', { class: 'body' }, h('strong', {}, a.name), h('span', { class: 'muted' }, n ? `${n} שירים` : 'זמר')));
+  return h('a', { class: 'card artist', href: href.artist(a.id) }, avatar(a),
+    h('div', { class: 'body' }, h('strong', {}, a.name), h('span', { class: 'muted' }, n ? nSongs(n) : 'זמר')));
 }
 export function albumCard(al) {
-  const s = albumSongs(al.id)[0];
-  return h('a', { class: 'card', href: href.album(al.id) }, s ? thumb(s, { play: false }) : h('div', { class: 'avatar' }, icon('note')),
-    h('div', { class: 'body' }, h('strong', {}, al.title), h('span', { class: 'muted' }, [(al.artistIds || []).map((i) => (C.by.artist.get(i) || {}).name).filter(Boolean).join('، '), al.year].filter(Boolean).join(' · '))));
+  return h('a', { class: 'card album', href: href.album(al.id) }, cover(al),
+    h('div', { class: 'body' }, h('strong', {}, al.title), h('span', { class: 'muted' }, [(al.artistIds || []).map((i) => (C.by.artist.get(i) || {}).name).filter(Boolean).join(sep), al.year].filter(Boolean).join(' · '))));
 }
-export function mosaic(songs) {
-  const m = h('div', { class: 'mosaic' });
-  songs.slice(0, 4).forEach((s) => m.append(thumb(s, { play: false })));
-  return m;
-}
+export const mosaic = (songs) => plCover({ id: '', songIds: songs.map((s) => s.id) });
 export function playlistCard(pl, to) {
-  const songs = (pl.songIds || []).map((i) => C.by.song.get(i)).filter(Boolean);
-  return h('a', { class: 'card', href: to || href.pl(pl.id) }, mosaic(songs),
-    h('div', { class: 'body' }, h('strong', {}, pl.title), h('span', { class: 'muted' }, `${songs.length} שירים`)));
+  const n = (pl.songIds || []).filter((i) => C.by.song.has(i)).length;
+  return h('a', { class: 'card', href: to || href.pl(pl.id) }, plCover(pl),
+    h('div', { class: 'body' }, h('strong', {}, pl.title), h('span', { class: 'muted' }, nSongs(n))));
+}
+// category cover as an <img> inside `box` (normal/abstract modes only); box keeps a gradient when there is no file or images are off
+export function catArt(box, id) {
+  const src = S.imgMode() === 'off' ? '' : catImage(id);
+  if (src) box.prepend(pic(src, { w: 640, h: 360 }));
+  return box;
 }
 export function catCard(c) {
   const n = catSongs(c.id).length;
-  return h('a', { class: 'card cat', href: href.browse(c.id) }, h('strong', {}, c.name), h('span', { class: 'muted' }, `${n} שירים`));
+  return catArt(h('a', { class: 'card cat', href: href.browse(c.id) }, h('div', { class: 'cat-in' }, h('strong', {}, c.name), h('span', { class: 'muted' }, nSongs(n)))), c.id);
 }
 export function section(title, content, more) {
   return h('section', { class: 'section' }, h('header', {}, h('h2', {}, title), more && h('a', { class: 'u', href: more[0] }, more[1])), content);

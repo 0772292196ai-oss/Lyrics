@@ -27,7 +27,10 @@ export function pushHistory(id) {
   set('hist', l.slice(0, 200));
 }
 // settings
-export const settings = () => ({ theme: 'auto', size: 1, ...get('settings', {}) });
+export const settings = () => ({ theme: 'auto', size: 1, images: 'normal', ...get('settings', {}) });
+// images mode: 'normal' (YouTube thumbnails + generated art) | 'abstract' (generated art / placeholders only) | 'off' (no images at all)
+export const IMG_MODES = ['normal', 'abstract', 'off'];
+export const imgMode = () => { const m = settings().images; return IMG_MODES.includes(m) ? m : 'normal'; };
 export function setSetting(k, v) { set('settings', { ...settings(), [k]: v }); }
 // user playlists
 export const pls = () => get('pls', []);

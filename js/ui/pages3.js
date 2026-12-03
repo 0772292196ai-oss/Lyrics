@@ -106,6 +106,10 @@ export function settingsPage() {
     [[0, 'כבוי'], [15, '15 דקות'], [30, '30 דקות'], [60, 'שעה']].map(([v, n]) => h('option', { value: v }, n)));
   const el = h('div', {}, pageHead([['בית', '#/'], ['הגדרות']], 'הגדרות'),
     h('div', { class: 'section' }, h('h2', {}, 'מראה'), h('div', { class: 'chips', role: 'radiogroup', 'aria-label': 'ערכת נושא' }, radio('theme', 'auto', 'אוטומטי'), radio('theme', 'light', 'בהיר'), radio('theme', 'dark', 'כהה'))),
+    h('div', { class: 'section' }, h('h2', {}, 'תמונות'), h('div', { class: 'chips', role: 'radiogroup', 'aria-label': 'תמונות' },
+      [['normal', 'רגילות (מסרטוני YouTube)'], ['abstract', 'מופשטות בלבד (עטיפות מצוירות, בלי תמונות מסרטונים)'], ['off', 'כבויות']].map(([v, n]) =>
+        h('label', { class: 'chip' }, h('input', { type: 'radio', name: 'images', value: v, checked: S.imgMode() === v, onchange: () => S.setSetting('images', v) }), ' ' + n))),
+      h('p', { class: 'muted' }, 'במצב "מופשטות" לא נטענות תמונות ממוזערות של סרטונים (שעשויות לכלול אנשים). מוצגות רק איורים מצוירים וצבעים.')),
     h('div', { class: 'section' }, h('h2', {}, 'גודל טקסט'), h('div', { class: 'chips', role: 'radiogroup', 'aria-label': 'גודל טקסט' }, radio('size', 1, 'רגיל'), radio('size', 1.15, 'גדול'), radio('size', 1.3, 'גדול מאוד'))),
     h('div', { class: 'section' }, h('h2', {}, 'טיימר שינה'), h('div', { class: 'field' }, h('label', { for: 'sleep' }, 'עצירת ההשמעה אחרי'), sleep)),
     h('div', { class: 'section' }, h('h2', {}, 'קיצורי מקלדת'), h('div', { class: 'kbd' }, ...shortcuts().flatMap(([k, d]) => [h('kbd', {}, k), d]))),

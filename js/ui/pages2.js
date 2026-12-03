@@ -4,7 +4,7 @@ import * as Pl from '../player.js';
 import { C, KIND, TYPE, catName, songArtists, artistSongs, albumSongs, related } from '../catalog.js';
 import { refresh, navigate } from '../router.js';
 import { fmtYear } from '../hebrew.js';
-import { section, songList, albumCard, mosaic, crumbs, empty, playButtons, href, thumb, likeBtn, artistLinks, playFrom, fromList, thumbUrl,
+import { section, songList, albumCard, mosaic, plCover, avatar, cover, nSongs, sep, crumbs, empty, playButtons, href, thumb, likeBtn, artistLinks, playFrom, fromList, thumbUrl,
   songMenu, pickPlaylist, copyText, shareUrl, promptBox, confirmBox, toast, download, modal, songRow } from './common.js';
 import { notFound } from './pages1.js';
 
@@ -19,7 +19,7 @@ export function songPage({ id }, q) {
     isCur && h('p', { class: 'muted' }, 'השיר מתנגן כעת בנגן הצף. ', h('button', { type: 'button', class: 'btn sm', onclick: () => document.getElementById('dock-toggle').click() }, 'הרחב נגן')));
   const facts = h('dl', { class: 'facts' });
   const fact = (k, v) => { if (v) facts.append(h('dt', {}, k), h('dd', {}, v)); };
-  fact('זמר', arts.length || s.artistText ? artistLinks(s) : null);
+  fact('זמר', arts.length || s.artistText ? artistLinks(s, { avatars: true }) : null);
   fact('אלבום', alb && h('a', { href: href.album(alb.id), class: 'u' }, alb.title));
   fact('שנה', fmtYear(s.year));
   fact('סוג', KIND[s.kind]);
@@ -68,8 +68,8 @@ export function artistPage({ id }) {
   if (!a) return notFound('הזמר לא נמצא בקטלוג');
   const songs = artistSongs(id), ids = songs.map((s) => s.id), albs = C.albums.filter((x) => (x.artistIds || []).includes(id));
   const el = h('div', {}, crumbs([['בית', '#/'], ['זמרים', '#/artists'], [a.name]]),
-    h('div', { class: 'page-head' }, h('div', {}, h('h1', {}, a.name), a.nameEn && h('p', { class: 'muted', dir: 'ltr' }, a.nameEn),
-      h('p', { class: 'muted' }, [TYPE[a.type], `${songs.length} שירים`].filter(Boolean).join(' · ')), a.bio && h('p', {}, a.bio)),
+    h('div', { class: 'page-head has-art' }, avatar(a, 'lg ph-art'), h('div', { class: 'ph-text' }, h('h1', {}, a.name), a.nameEn && h('p', { class: 'muted', dir: 'ltr' }, a.nameEn),
+      h('p', { class: 'muted' }, [TYPE[a.type], nSongs(songs.length)].filter(Boolean).join(' · ')), a.bio && h('p', {}, a.bio)),
       songs.length ? playButtons(ids) : null));
   if (albs.length) el.append(section('אלבומים', h('div', { class: 'grid' }, albs.map(albumCard))));
   el.append(section('שירים', songs.length ? songList(songs, { from: 'artist:' + id }) : empty('אין עדיין שירים לזמר הזה.')));
@@ -80,10 +80,10 @@ export function albumPage({ id }) {
   if (!al) return notFound('האלבום לא נמצא בקטלוג');
   const songs = albumSongs(id), arts = (al.artistIds || []).map((i) => C.by.artist.get(i)).filter(Boolean);
   const sub = h('p', { class: 'muted' });
-  arts.forEach((a, i) => { if (i) sub.append('، '); sub.append(h('a', { href: href.artist(a.id) }, a.name)); });
-  sub.append((al.year ? ' · ' + fmtYear(al.year) : '') + ` · ${songs.length} שירים`);
+  arts.forEach((a, i) => { if (i) sub.append(sep); sub.append(h('a', { href: href.artist(a.id) }, a.name)); });
+  sub.append((al.year ? ' · ' + fmtYear(al.year) : '') + ' · ' + nSongs(songs.length));
   const el = h('div', {}, crumbs([['בית', '#/'], ['אלבומים', '#/albums'], [al.title]]),
-    h('div', { class: 'page-head' }, h('div', {}, h('h1', {}, al.title), sub), songs.length ? playButtons(songs.map((s) => s.id)) : null),
+    h('div', { class: 'page-head has-art' }, cover(al, 'lg ph-art'), h('div', { class: 'ph-text' }, h('h1', {}, al.title), sub), songs.length ? playButtons(songs.map((s) => s.id)) : null),
     songs.length ? songList(songs, { from: 'album:' + id }) : empty('אין שירים באלבום הזה בקטלוג.'));
   return { title: al.title, desc: `אלבום ${al.title}`, el };
 }
@@ -92,7 +92,7 @@ export function playlistPage({ id }) {
   if (!pl) return notFound('הפלייליסט לא נמצא');
   const songs = pl.songIds.map((i) => C.by.song.get(i)).filter(Boolean);
   const el = h('div', {}, crumbs([['בית', '#/'], ['פלייליסטים', '#/playlists'], [pl.title]]),
-    h('div', { class: 'page-head' }, h('div', {}, h('h1', {}, pl.title), pl.description && h('p', { class: 'muted' }, pl.description), h('p', { class: 'muted' }, `${songs.length} שירים`)), songs.length ? playButtons(songs.map((s) => s.id)) : null),
+    h('div', { class: 'page-head has-art' }, plCover(pl, 'ph-art'), h('div', { class: 'ph-text' }, h('h1', {}, pl.title), pl.description && h('p', { class: 'muted' }, pl.description), h('p', { class: 'muted' }, nSongs(songs.length))), songs.length ? playButtons(songs.map((s) => s.id)) : null),
     songs.length ? songList(songs, { from: 'playlist:' + id }) : empty('הפלייליסט ריק.'));
   return { title: pl.title, desc: pl.description || `פלייליסט ${pl.title}`, el };
 }
@@ -118,7 +118,7 @@ export function myIndex() {
     h('div', { class: 'row' }, h('button', { type: 'button', class: 'btn primary', onclick: async () => { const t = await promptBox('פלייליסט חדש', 'שם הפלייליסט'); if (t) navigate(href.my(S.createPl(t).id)); } }, icon('plus'), 'פלייליסט חדש'),
       h('button', { type: 'button', class: 'btn', onclick: importBox }, 'ייבוא'))),
     h('p', { class: 'muted' }, 'הפלייליסטים נשמרים בדפדפן הזה בלבד. כדי להעביר למכשיר אחר השתמשו בייצוא וייבוא.'),
-    mine.length ? h('div', { class: 'grid wide' }, mine.map((p) => { const ss = p.songIds.map((i) => C.by.song.get(i)).filter(Boolean); return h('a', { class: 'card', href: href.my(p.id) }, mosaic(ss), h('div', { class: 'body' }, h('strong', {}, p.title), h('span', { class: 'muted' }, `${ss.length} שירים`))); })) : empty('עדיין אין פלייליסטים אישיים.'));
+    mine.length ? h('div', { class: 'grid wide' }, mine.map((p) => { const ss = p.songIds.map((i) => C.by.song.get(i)).filter(Boolean); return h('a', { class: 'card', href: href.my(p.id) }, plCover(p), h('div', { class: 'body' }, h('strong', {}, p.title), h('span', { class: 'muted' }, nSongs(ss.length)))); })) : empty('עדיין אין פלייליסטים אישיים.'));
   return { title: 'הפלייליסטים שלי', el };
 }
 export function myPage({ id }) {
@@ -133,7 +133,7 @@ export function myPage({ id }) {
     h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'הסר מהפלייליסט', onclick: () => { S.updatePl(id, (x) => { x.songIds = x.songIds.filter((z) => z !== s.id); }); refresh(); } }, icon('x'))) })));
   const exp = () => JSON.stringify({ type: 'nigun-playlist', version: 1, title: p.title, songIds: p.songIds }, null, 1);
   const el = h('div', {}, crumbs([['בית', '#/'], ['הפלייליסטים שלי', '#/my'], [p.title]]),
-    h('div', { class: 'page-head' }, h('div', {}, h('h1', {}, p.title), h('p', { class: 'muted' }, `${songs.length} שירים · נשמר במכשיר הזה`)), songs.length ? playButtons(songs.map((s) => s.id)) : null),
+    h('div', { class: 'page-head' }, h('div', {}, h('h1', {}, p.title), h('p', { class: 'muted' }, `${nSongs(songs.length)} · נשמר במכשיר הזה`)), songs.length ? playButtons(songs.map((s) => s.id)) : null),
     h('div', { class: 'row' }, h('button', { type: 'button', class: 'btn sm', onclick: async () => { const t = await promptBox('שינוי שם', 'שם חדש', p.title); if (t) { S.updatePl(id, (x) => { x.title = t; }); refresh(); } } }, 'שינוי שם'),
       h('button', { type: 'button', class: 'btn sm', onclick: () => download(`playlist-${id}.json`, exp()) }, 'ייצוא לקובץ'),
       h('button', { type: 'button', class: 'btn sm', onclick: () => copyText(exp(), 'JSON הועתק') }, 'העתק JSON'),

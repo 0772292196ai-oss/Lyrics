@@ -6,7 +6,7 @@ import { C, loadCatalog, build, songArtists } from './catalog.js';
 import { buildIndex, search } from './search.js';
 import { registerRoute, startRouter, setNotFound, navigate, refresh, render } from './router.js';
 import { initBar } from './ui/bar.js';
-import { toast, refreshLikes, modal, closeMenu, songMenuExtras, thumbUrl } from './ui/common.js';
+import { toast, refreshLikes, modal, closeMenu, songMenuExtras, thumbUrl, avatar, cover, thumb, sep } from './ui/common.js';
 import * as common from './ui/common.js';
 import * as P1 from './ui/pages1.js';
 import * as P2 from './ui/pages2.js';
@@ -20,6 +20,7 @@ function applySettings() {
   const st = S.settings(), r = document.documentElement;
   r.dataset.theme = st.theme || 'auto';
   r.style.setProperty('--fs', String(st.size || 1));
+  r.dataset.img = S.imgMode();
 }
 function buildNav() {
   const nav = $('#nav');
@@ -50,9 +51,9 @@ function initSearch() {
     const pick = (t, n) => res.filter((r) => r.type === t).slice(0, n);
     list.replaceChildren(); items = [];
     const add = (head, rs, mk) => { if (!rs.length) return; list.append(h('h4', {}, head)); rs.forEach((r) => { const a = mk(r); a.setAttribute('role', 'option'); a.id = 'qo' + items.length; items.push(a); list.append(a); }); };
-    add('זמרים', pick('artist', 3), (r) => { const a = C.by.artist.get(r.id); return h('a', { href: '#/artist/' + a.id }, h('span', {}, a.name), h('small', { class: 'muted' }, a.nameEn || '')); });
-    add('שירים', pick('song', 6), (r) => { const s = C.by.song.get(r.id); return h('a', { href: '#/song/' + s.id }, h('span', {}, s.title), h('small', { class: 'muted' }, songArtists(s).map((x) => x.name).join('، ') || s.artistText || '')); });
-    add('אלבומים', pick('album', 2), (r) => { const a = C.by.album.get(r.id); return h('a', { href: '#/album/' + a.id }, h('span', {}, a.title)); });
+    add('זמרים', pick('artist', 3), (r) => { const a = C.by.artist.get(r.id); return h('a', { href: '#/artist/' + a.id }, avatar(a, 'xs'), h('span', { class: 'qt' }, h('span', {}, a.name), h('small', { class: 'muted' }, a.nameEn || ''))); });
+    add('שירים', pick('song', 6), (r) => { const s = C.by.song.get(r.id); return h('a', { href: '#/song/' + s.id }, thumb(s, { play: false }), h('span', { class: 'qt' }, h('span', {}, s.title), h('small', { class: 'muted' }, songArtists(s).map((x) => x.name).join(sep) || s.artistText || ''))); });
+    add('אלבומים', pick('album', 2), (r) => { const a = C.by.album.get(r.id); return h('a', { href: '#/album/' + a.id }, cover(a, 'xs'), h('span', { class: 'qt' }, h('span', {}, a.title))); });
     if (!items.length) list.append(h('h4', {}, 'לא נמצאו תוצאות'));
     else list.append(h('a', { href: '#/search?q=' + encodeURIComponent(q), class: 'q-all' }, 'כל התוצאות עבור "' + q + '"'));
     list.hidden = false; inp.setAttribute('aria-expanded', 'true'); sel = -1;
@@ -117,7 +118,7 @@ async function main() {
   initBar(); initSearch(); initKeys();
   S.on((k) => {
     if (k === 'favs') refreshLikes();
-    if (k === 'settings') applySettings();
+    if (k === 'settings') { const m = S.imgMode(); const changed = m !== document.documentElement.dataset.img; applySettings(); if (changed) refresh(); }
   });
   Pl.onChange(() => {
     const cur = Pl.current();

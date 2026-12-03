@@ -80,7 +80,7 @@ function check() {
   const t = yt.getCurrentTime ? yt.getCurrentTime() : 0;
   if (P.playing && st !== 1 && st !== 2) {
     if (st !== 3 && !P.tap) P.tap = true;
-    if (++stallN >= 2 && t === lastT && !P.stall) { P.stall = true; notify('הסרטון לא נטען (ייתכן שהוא חסום ברשת שלכם). אפשר לצפות ביוטיוב או לדלג לשיר הבא.'); }
+    if (++stallN >= 2 && t === lastT && !P.stall) { P.stall = true; notify('הסרטון עדיין לא נטען (רשת איטית או מסנן תוכן?). אפשר להמתין, לצפות ביוטיוב או לדלג.'); }
     emit();
   }
   lastT = t; if (P.playing) wd = setTimeout(check, 10000);

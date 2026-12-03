@@ -3,7 +3,7 @@ import * as S from '../store.js';
 import { C, KIND, GROUP, artistSongs, catSongs } from '../catalog.js';
 import { search } from '../search.js';
 import { navigate } from '../router.js';
-import { section, songCard, songList, artistCard, albumCard, playlistCard, catCard, crumbs, empty, playButtons, href } from './common.js';
+import { section, songCard, songList, artistCard, albumCard, playlistCard, catCard, crumbs, empty, playButtons, href, pic, catArt, nSongs, nArtists, nAlbums } from './common.js';
 
 export const pageHead = (cr, title, sub, actions) => h('div', {}, cr && crumbs(cr), h('div', { class: 'page-head' }, h('div', {}, h('h1', {}, title), sub && h('p', { class: 'muted' }, sub)), actions));
 const byNew = (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || (b.year || 0) - (a.year || 0);
@@ -11,7 +11,8 @@ const byNew = (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || (b.y
 export function home() {
   const root = h('div', {});
   const inp = h('input', { type: 'search', placeholder: 'חפשו שיר, זמר או אלבום', 'aria-label': 'חיפוש' });
-  root.append(h('section', { class: 'hero' }, h('h1', {}, 'מוזיקה חסידית וחרדית, מסודר ונקי'),
+  root.append(h('section', { class: 'hero' + (S.imgMode() === 'off' ? ' plain' : '') }, S.imgMode() !== 'off' && pic('assets/img/hero-home.jpg', { w: 1600, h: 640, eager: true, cls: 'hero-bg' }),
+    h('h1', {}, 'מוזיקה חסידית וחרדית, מסודר ונקי'),
     h('p', { class: 'muted' }, `${C.songs.length} שירים · ${C.artists.length} זמרים · בלי פרסומות ובלי הפרעות`),
     h('form', { onsubmit: (e) => { e.preventDefault(); if (inp.value.trim()) location.hash = '#/search?q=' + encodeURIComponent(inp.value.trim()); } }, inp, h('button', { class: 'btn primary', type: 'submit' }, 'חיפוש'))));
   const hist = S.get('hist', []).map((id) => C.by.song.get(id)).filter(Boolean).slice(0, 6);
@@ -56,7 +57,7 @@ export function songsPage(_, q) {
     h('div', { class: 'row' }, sel('זמר', 'artist', arts, q), sel('שנה', 'year', years, q),
       h('div', { class: 'grp' }, h('label', { for: 'f-sort', class: 'muted' }, 'מיון'), h('select', { id: 'f-sort', onchange: (e) => setQ(q, 'sort', e.target.value) },
         [['new', 'חדשים'], ['title', 'א-ת לפי שיר'], ['artist', 'לפי זמר']].map(([v, n]) => h('option', { value: v, selected: sort === v }, n))))));
-  const el = h('div', {}, pageHead([['בית', '#/'], ['שירים']], 'כל השירים', `${list.length} שירים`, list.length ? playButtons(list.map((s) => s.id)) : null), filters,
+  const el = h('div', {}, pageHead([['בית', '#/'], ['שירים']], 'כל השירים', nSongs(list.length), list.length ? playButtons(list.map((s) => s.id)) : null), filters,
     list.length ? songList(list) : empty('לא נמצאו שירים לפי הסינון הנוכחי.', h('a', { class: 'btn', href: '#/songs' }, 'ניקוי סינון')));
   return { title: 'שירים', desc: 'כל השירים בקטלוג, עם סינון לפי קטגוריה, אירוע, סוג וזמר.', el };
 }
@@ -84,11 +85,11 @@ export function artistsPage() {
   draw('');
   const f = h('input', { type: 'search', 'aria-label': 'סינון זמרים', placeholder: 'סינון זמרים' });
   f.addEventListener('input', () => draw(f.value.trim()));
-  return { title: 'זמרים', desc: 'כל הזמרים והמקהלות בקטלוג.', el: h('div', {}, pageHead([['בית', '#/'], ['זמרים']], 'זמרים', `${list.length} זמרים ומקהלות`), h('div', { class: 'field' }, f), grid) };
+  return { title: 'זמרים', desc: 'כל הזמרים והמקהלות בקטלוג.', el: h('div', {}, pageHead([['בית', '#/'], ['זמרים']], 'זמרים', nArtists(list.length) + (list.length === 1 ? '' : ' ומקהלות')), h('div', { class: 'field' }, f), grid) };
 }
 export function albumsPage() {
   const list = [...C.albums].sort((a, b) => (b.year || 0) - (a.year || 0));
-  return { title: 'אלבומים', desc: 'אלבומים בקטלוג.', el: h('div', {}, pageHead([['בית', '#/'], ['אלבומים']], 'אלבומים', `${list.length} אלבומים`), list.length ? h('div', { class: 'grid' }, list.map(albumCard)) : empty('עדיין אין אלבומים בקטלוג.')) };
+  return { title: 'אלבומים', desc: 'אלבומים בקטלוג.', el: h('div', {}, pageHead([['בית', '#/'], ['אלבומים']], 'אלבומים', nAlbums(list.length)), list.length ? h('div', { class: 'grid' }, list.map(albumCard)) : empty('עדיין אין אלבומים בקטלוג.')) };
 }
 export function playlistsPage() {
   const mine = S.pls();
@@ -110,14 +111,15 @@ export function browsePage({ id }) {
   if (!c) return notFound('הקטגוריה לא נמצאה');
   const songs = [...catSongs(id)].sort(byNew), ids = songs.map((s) => s.id);
   const arts = C.artists.filter((a) => artistSongs(a.id).some((s) => (s.categories || []).includes(id) || (s.occasions || []).includes(id)));
-  const el = h('div', {}, pageHead([['בית', '#/'], ['קטגוריות', '#/browse'], [c.name]], c.name, `${GROUP[c.group] || ''} · ${songs.length} שירים`, songs.length ? playButtons(ids) : null));
+  const banner = catArt(h('header', { class: 'cat-banner' }, h('div', { class: 'cat-in' }, h('h1', {}, c.name), h('p', { class: 'muted' }, `${GROUP[c.group] || ''} · ${nSongs(songs.length)}`))), id);
+  const el = h('div', {}, crumbs([['בית', '#/'], ['קטגוריות', '#/browse'], [c.name]]), banner, songs.length ? h('div', { class: 'page-head' }, playButtons(ids)) : null);
   if (arts.length) el.append(section('זמרים', h('div', { class: 'grid' }, arts.slice(0, 8).map(artistCard))));
   el.append(section('שירים', songs.length ? songList(songs, { from: 'cat:' + id }) : empty('עדיין אין שירים בקטגוריה הזו.')));
   return { title: c.name, desc: `שירים בקטגוריה ${c.name}`, el };
 }
 export function favoritesPage() {
   const songs = S.favs().map((i) => C.by.song.get(i)).filter(Boolean);
-  return { title: 'מועדפים', el: h('div', {}, pageHead([['בית', '#/'], ['מועדפים']], 'מועדפים', `${songs.length} שירים`, songs.length ? playButtons(songs.map((s) => s.id)) : null),
+  return { title: 'מועדפים', el: h('div', {}, pageHead([['בית', '#/'], ['מועדפים']], 'מועדפים', nSongs(songs.length), songs.length ? playButtons(songs.map((s) => s.id)) : null),
     songs.length ? songList(songs, { from: 'fav' }) : empty('עוד לא סימנתם מועדפים. לחצו על הלב ליד כל שיר.', h('a', { class: 'btn', href: '#/songs' }, 'לכל השירים'))) };
 }
 export function historyPage() {

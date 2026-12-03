@@ -73,7 +73,7 @@ function update() {
   if (P.blocked) el.msg.replaceChildren(h('b', {}, 'נגן יוטיוב נחסם'), h('span', {}, 'ייתכן שסינון תוכן או חוסם פרסומות חוסם הטמעות יוטיוב.'),
     h('a', { class: 'btn sm', href: Pl.getOpenUrl(s), target: '_blank', rel: 'noopener noreferrer' }, 'צפייה ביוטיוב'),
     h('button', { type: 'button', class: 'btn sm', onclick: Pl.retry }, 'נסו שוב'));
-  else if (P.stall) el.msg.replaceChildren(h('b', {}, 'הסרטון לא נטען'), h('span', {}, 'ייתכן שהוא חסום ברשת שלכם.'),
+  else if (P.stall) el.msg.replaceChildren(h('b', {}, 'הסרטון עדיין לא נטען'), h('span', {}, 'ייתכן שרשת/מסנן חוסמים או מעכבים אותו. אפשר להמתין.'),
     h('a', { class: 'btn sm', href: Pl.getOpenUrl(s), target: '_blank', rel: 'noopener noreferrer' }, 'צפייה ביוטיוב'),
     h('button', { type: 'button', class: 'btn sm', onclick: () => Pl.next(false) }, 'השיר הבא'));
   else if (P.tap) el.msg.replaceChildren(h('button', { type: 'button', class: 'btn', onclick: Pl.kick }, 'לחצו כדי להתחיל'));
