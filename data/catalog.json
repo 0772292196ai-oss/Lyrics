@@ -59,7 +59,7 @@
   },
   {
    "id": "chazzanut",
-   "name": "חזנות",
+   "name": "ח~~~~",
    "group": "kind"
   },
   {
@@ -3296,6 +3296,19 @@
    "type": "solo",
    "tags": [
     "chassidic"
+   ]
+  },
+  {
+   "id": "eden-hason",
+   "name": "עדן חסון",
+   "nameEn": "Eden Hason",
+   "aliases": [
+    "עדן חסון",
+    "Eden Hason"
+   ],
+   "type": "solo",
+   "tags": [
+    "contemporary"
    ]
   }
  ],
@@ -30936,6 +30949,34 @@
     "ytChannel": "shiezoli",
     "checkedAt": "2026-12-02"
    }
+  },
+  {
+   "id": "meydad-tasa-kuli-tefila",
+   "title": "כולי תפילה",
+   "titleEn": "Kuli Tefila",
+   "artistIds": [
+    "meydad-tasa",
+    "eden-hason",
+    "pirchei-yerushalayim-choir"
+   ],
+   "albumId": null,
+   "categories": [
+    "contemporary",
+    "sephardi"
+   ],
+   "occasions": [],
+   "kind": "studio",
+   "year": 2026,
+   "youtubeId": "c_5XL5SRF9g",
+   "durationSec": null,
+   "credits": {},
+   "featured": false,
+   "addedAt": "2026-12-03",
+   "verified": {
+    "ytTitle": "עדן חסון & מידד טסה - כולי תפילה (מארחים את פרחי ירושלים)",
+    "ytChannel": "עדן חסון - Eden Hason",
+    "checkedAt": "2026-12-03"
+   }
   }
  ],
  "playlists": [
@@ -31411,7 +31452,7 @@
   },
   {
    "id": "sephardi-haredi-piyut-habusha",
-   "title": "פיוט וחזנות — משה חבושה",
+   "title": "פיוט וח~~~~ — משה חבושה",
    "description": "פיוטים ושירי קודש בנוסח ספרדי ירושלמי בקולו של החזן משה חבושה.",
    "songIds": [
     "moshe-habusha-shir-hashirim",
@@ -32068,8 +32109,8 @@
   },
   {
    "id": "auto-cat-chazzanut",
-   "title": "מיטב: חזנות",
-   "description": "חזנות ותפילה בקולם של חזנים גדולים.",
+   "title": "מיטב: ח~~~~",
+   "description": "ח~~~~ ותפילה בקולם של חזנים גדולים.",
    "songIds": [
     "moshe-habusha-shir-hashirim",
     "moshe-habusha-az-yashir-moshe",
